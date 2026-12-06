@@ -139,8 +139,8 @@ class PULPredictor:
         self.classes_ = list(pipeline.named_steps["vr"].classes_)
         self._vocab = set(pipeline.named_steps["cv"].vocabulary_.keys())
         self.canon = build_canon(lit_tsv_path) if lit_tsv_path else None
-        # Use whichever tokenizer the CountVectorizer was fit with (v2 bundles
-        # are fit with tok_cpu_v2; original bundles use tok_cpu). Fallback to
+        # Use whichever tokenizer the CountVectorizer was fit with (the May 2026
+        # v2 bundle uses tok_cpu_v2; the December 2026 v3 bundle uses tok_cpu). Fallback to
         # tok_cpu for older pickles that don't carry a tokenizer attribute.
         self._tokenize = pipeline.named_steps["cv"].tokenizer or tok_cpu
 
@@ -242,8 +242,8 @@ def load_predictor(model_pkl_path: str | Path,
     ``cv`` (CountVectorizer) and ``vr`` (OvR(ExtraTrees)) so ``PULPredictor``
     can treat it uniformly.
     """
-    # The deployed pickles were saved from scripts where ``tok_cpu`` (or the
-    # v2 refinement ``tok_cpu_v2``) lived in ``__main__``. Inject both so
+    # Some bundles were saved from scripts where ``tok_cpu`` (or the May 2026
+    # ``tok_cpu_v2``) lived in ``__main__``. Inject both so
     # unpickling resolves the reference regardless of which script (or notebook)
     # is loading the model. We use joblib.load so it also transparently
     # decompresses the xz-compressed v2 bundles.

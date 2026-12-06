@@ -11,8 +11,8 @@ One line per gene. Genes are grouped by ``(Contig ID, CGC#)``. Output is
 a comma-joined annotation string per CGC, ready to feed to ``tok_cpu`` /
 ``CountVectorizer``.
 
-Per-gene rules (mirror ``/Users/ved/subFinder/inference/cgc_loader.py``)
--------------------------------------------------------------------------
+Per-gene rules
+--------------
 ============  ============================================================
 gene_type     transformation on the ``Protein Family`` column
 ============  ============================================================
@@ -20,43 +20,25 @@ gene_type     transformation on the ``Protein Family`` column
 ``TF``        replace ``+`` (multi-domain separator) with ``|`` so that
 ``STP``       ``tok_cpu`` later splits the domains into separate tokens
 ``CAZyme``    keep as-is, just strip whitespace
-``TC``        controlled by ``tc_mode`` (see below)
+``TC``        keep the identifier as written, e.g. ``1.B.14.12.1``
 *(other)*     keep as-is
 ============  ============================================================
 
-TC handling — why ``tc_mode="full"`` is the default
----------------------------------------------------
-The deployed tokenizer ``tok_cpu_v2`` already reads a TC identifier at its
-3-level family, so ``1.B.14.12.1`` and ``1.B.14`` become the same feature no
-matter which form arrives. The reader therefore passes TC annotations through
-untouched and lets the tokenizer do the truncation once.
+Transporters
+------------
+The reader passes TC identifiers through unchanged (``tc_mode="full"``, the
+default), so a locus gives the same tokens, and the same predictions, whether
+it arrives as a CGC table or as a token string.
+``tests/verify_input_formats_agree.py`` checks this.
 
-An earlier default emitted BOTH forms separated by ``|`` (``"1.B.14.12.1" ->
-"1.B.14.12.1|1.B.14"``). That was correct for the older ``tok_cpu``, which kept
-the full identifier verbatim and so genuinely needed the truncated form spelled
-out to match the training vocabulary's 3-level half. Under ``tok_cpu_v2`` it is
-actively wrong: both halves collapse to ``1.B.14``, and because the featurizer
-counts tokens, every transporter is counted twice. The same locus then produces
-a different feature vector depending on whether it arrived as a token string or
-as a CGC table -- measured at up to 0.251 of probability mass on the deployed
-model. ``tests/verify_input_formats_agree.py`` pins this down.
-
-``tc_mode`` options
--------------------
-* ``"full"`` (default): pass the TC annotation through unchanged and let
-  ``tok_cpu_v2`` read it at the family level. Predictions then match the
-  token-string path exactly.
-* ``"truncate"`` : emit only the 3-part form. Equivalent under ``tok_cpu_v2``;
-  retained because it matches the legacy ``import_data.py`` convention.
-* ``"both"``     : emit full + 3-part. Only correct for the older ``tok_cpu``;
-  double-counts every transporter under ``tok_cpu_v2``.
-
-This loader does **not** modify the legacy script; it's an inference-only
-convention.
+``tc_mode`` also keeps two input conventions of the May 2026 model's scripts,
+``"truncate"`` and ``"both"``. Nothing in the December 2026 release uses them.
+``"both"`` writes every transporter twice, and a counting featurizer then
+counts it twice: when it was the default, it moved predictions by up to 0.251.
 
 Featurizer gotcha to know
 -------------------------
-``tok_cpu_v2`` splits on ``,``, ``|`` and ``_``, so a subfamily index like
+``tok_cpu`` splits on ``,``, ``|`` and ``_``, so a subfamily index like
 ``GH43_34`` becomes ``[GH43, 34]``. That applies equally to the token-string
 input and the CGC-parsed input, and the model learnt the convention at training
 time. What matters is that the *multiset* of tokens matches: because the

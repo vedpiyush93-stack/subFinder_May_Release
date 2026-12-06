@@ -19,9 +19,9 @@ class CountVecFeaturizer:
     """Sparse bag-of-tokens featurizer wrapping sklearn's ``CountVectorizer``.
 
     Args:
-        tokenizer: "cpu" (split on `,|_`), "comma_pipe" (split on `,|`), or
-            "cpu_v2" (as "cpu", plus TC numbers truncated to their 3-level
-            family and CAZy tokens augmented with a family-only fallback).
+        tokenizer: "cpu" (split on `,|_`; the December 2026 model),
+            "comma_pipe" (split on `,|`), or "cpu_v2" (``tok_cpu_v2``, the
+            May 2026 model's tokenizer).
     """
     def __init__(self, tokenizer: str = "cpu"):
         tk = {"cpu": tok_cpu, "comma_pipe": tok_comma_pipe, "cpu_v2": tok_cpu_v2}[tokenizer]
