@@ -22,9 +22,8 @@ Input formats supported
          null         → "null"
          TF / STP     → '+' → '|'   (so the tokenizer splits domains apart)
          CAZyme/other → as-is
-         TC           → as-is by default. The deployed model (final_model_v3.pkl,
-                        tokenizer tok_cpu) reads full TC identifiers, so give all
-                        five levels. See --tc-mode.
+         TC           → as-is. The model reads full five-level TC identifiers
+                        (1.B.14.6.1), as current dbCAN writes them.
 
      Both input paths are held to produce identical predictions by
      tests/verify_input_formats_agree.py.
@@ -53,8 +52,6 @@ Examples
     # bulk directly from dbCAN cgc_standard.out
     python scripts/06_inference.py --cgc-standard data/example_cgc_standard.out --out predictions.csv
 
-    # bulk from dbCAN but use the legacy 3-part TC convention for reproducibility
-    python scripts/06_inference.py --cgc-standard data/example_cgc_standard.out --tc-mode truncate --out predictions.csv
 """
 from __future__ import annotations
 import argparse, json, sys
@@ -106,12 +103,6 @@ def main():
                     help="Inference on a dbCAN cgc_standard.out (8-col TSV).")
     ap.add_argument("--col", default="sig_gene_seq",
                      help="CSV column with PUL sequences (for --in-csv only).")
-    ap.add_argument("--tc-mode", default="full",
-                     choices=["full", "truncate", "both"],
-                     help="How to render TC numbers (for --cgc-standard only). "
-                          "Default 'full' leaves them alone, which is what the deployed "
-                          "model (tok_cpu) expects. 'truncate' and 'both' are kept for the "
-                          "older May-2026 models (final_model.pkl / final_model_v2.pkl).")
     ap.add_argument("--model", default=str(ROOT/"artifacts/final_model_v3.pkl"))
     ap.add_argument("--lit",   default=str(ROOT/"data/Literature_Data_fam_substrate_mapping.tsv"))
     ap.add_argument("--top-k", type=int, default=5)
@@ -133,12 +124,11 @@ def main():
 
     # ---- bulk via cgc_standard.out (dbCAN output) ----
     if args.cgc_standard:
-        cgc_map = cgc_to_pul_strings(args.cgc_standard, tc_mode=args.tc_mode)
+        cgc_map = cgc_to_pul_strings(args.cgc_standard)   # TC identifiers kept whole
         if not cgc_map:
             sys.exit(f"[06-inference] no CGCs parsed from {args.cgc_standard}; "
                       "check the file is a valid dbCAN cgc_standard.out")
-        print(f"[06-inference] parsed {len(cgc_map)} CGCs from {args.cgc_standard} "
-              f"(tc_mode={args.tc_mode!r})")
+        print(f"[06-inference] parsed {len(cgc_map)} CGCs from {args.cgc_standard}")
         rows = []
         for cgc_id, pul_string in cgc_map.items():
             r = pred.predict(pul_string, top_k=args.top_k)

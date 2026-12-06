@@ -1,16 +1,16 @@
-"""Shared settings for regenerating the paper's tables, figures and numbers on the Dec-6 data.
+"""Shared settings for regenerating the tables, figures and numbers of the Dec-2026 release.
 
 Every script in this folder imports this module, so the data, the artifact root, the output
 root and the deployed configuration are decided in exactly one place.
 
-    inputs   artifacts/dec2026/artifacts/predictions/<config>/r<seed>_f<fold>/{probs_test.npz, meta.json}
-             artifacts/dec2026/artifacts/independent_test/<config>.npz
+    inputs   artifacts/dec2026/predictions/<config>/r<seed>_f<fold>/{probs_test.npz, meta.json}
+             artifacts/dec2026/independent_test/<config>.npz
     outputs  artifacts/dec2026/{Fig, generated, tables, ablation, cache}/ and *.csv
 
 Environment overrides (all optional):
-    PP_ART       artifact root            (default artifacts/dec2026/artifacts)
+    PP_ART       artifact root            (default artifacts/dec2026)
     PP_OUT       output root              (default artifacts/dec2026)
-    PP_DEPLOYED  force the deployed config (default: rank 1 of paper_out/leaderboard.csv)
+    PP_DEPLOYED  force the deployed config (default: rank 1 of leaderboard.csv by CV)
     PP_JOBS      worker processes, capped at 8
 """
 from __future__ import annotations
@@ -26,7 +26,7 @@ sys.path.insert(0, str(ROOT))
 os.environ["PYTHONPATH"] = os.pathsep.join([str(HERE), str(ROOT)] +
                                            [p for p in os.environ.get("PYTHONPATH", "").split(os.pathsep) if p])
 
-from src.preprocessing.tokenizers import tok_cpu, tok_cpu_v2, tok_comma_pipe  # noqa: E402
+from src.preprocessing.tokenizers import tok_cpu, tok_comma_pipe              # noqa: E402
 from src.lit_validation.alias_map import SUBSTRATE_ALIAS                      # noqa: E402
 
 TRAIN_TSV = ROOT / "data/Data_6_Dec/training_1069PULiPUL.tsv"
@@ -52,18 +52,18 @@ ALPHA = 0.05
 MIN_INFORM = 2                       # evidence guard: at least 2 readable, non-null genes
 FALLBACK_DEPLOYED = "cpu__ET500_log2"
 
-# The 26 configurations of the paper's benchmark (10 shallow + 16 deep).
-SHALLOW = ["cpuV2__ET500_log2", "cpu__ET500_log2", "cv__BRF100", "ftCbow_MM__ET500_sqrt",
+# The 25 configurations of the benchmark (9 shallow + 16 deep). Every one reads transporter
+# TC identifiers whole, at all five levels.
+SHALLOW = ["cpu__ET500_log2", "cv__BRF100", "ftCbow_MM__ET500_sqrt",
            "ftCbow__BRF100", "ftSg__BRF100", "w2vCbow__BRF100", "w2vSg__BRF100",
            "d2vDm__BRF100", "d2vDbow__BRF100"]
 DEEP = [f"{e}__{a}" for e in ("ftCbow", "ftSg", "w2vCbow", "w2vSg")
         for a in ("LSTM", "LSTMattn", "JustAttn", "Trans")]
 PAPER_CONFIGS = SHALLOW + DEEP
 
-# Which tokenizer each bag-of-tokens featurizer uses. TC is read at full depth everywhere
-# except cpuV2, whose 3-level transporter truncation is what defines it.
-TOKENIZER_OF = {"cpu": tok_cpu, "cpuV2": tok_cpu_v2, "cv": tok_comma_pipe}
-TOKENIZER_NAME = {"cpu": "tok_cpu", "cpuV2": "tok_cpu_v2", "cv": "tok_comma_pipe"}
+# Which tokenizer each bag-of-tokens featurizer uses.
+TOKENIZER_OF = {"cpu": tok_cpu, "cv": tok_comma_pipe}
+TOKENIZER_NAME = {"cpu": "tok_cpu", "cv": "tok_comma_pipe"}
 
 # The curated table's alias map covers the paper's 12 classes. Fucoidan is new in this
 # training set and the curated table lists it under exactly that name (GH107, GH168).

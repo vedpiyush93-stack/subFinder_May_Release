@@ -93,7 +93,7 @@ def test_features_are_fold_invariant(y):
 
 
 def test_dec2026_saved_folds_are_disjoint_and_match_the_split():
-    """Dec-2026 release: every committed fold of all 26 configs trained on exactly the outer-train
+    """Dec-2026 release: every committed fold of all 25 configs trained on exactly the outer-train
     rows of the stated split and was scored only on the held-out rows."""
     pred = ROOT / "artifacts/dec2026/predictions"
     if not pred.exists():
@@ -102,7 +102,7 @@ def test_dec2026_saved_folds_are_disjoint_and_match_the_split():
     splits = {s: list(StratifiedKFold(n_splits=5, shuffle=True, random_state=s).split(np.zeros(len(y26)), y26))
               for s in [42, 43, 44, 45, 46]}
     configs = sorted(d for d in pred.iterdir() if d.is_dir())
-    assert len(configs) == 26, f"expected the 26 paper configs, found {len(configs)}"
+    assert len(configs) == 25, f"expected the 25 benchmark configs, found {len(configs)}"
     for d in configs:
         for s, folds in splits.items():
             for f, (tr, te) in enumerate(folds):

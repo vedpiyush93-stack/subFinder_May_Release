@@ -2,12 +2,12 @@
 \toprule
 Configuration & Representation & Accuracy \\
 \midrule
-\textbf{Counts, whole transporter identifiers} $+$ \textbf{ExtraTrees} & counts & $\mathbf{0.8670\pm0.0235}$ \\
-Counts, transporters at family level $+$ ExtraTrees & counts & $0.8627\pm0.0198$ \\
+\textbf{Counts, split at commas, pipes and underscores} $+$ \textbf{ExtraTrees} & counts & $\mathbf{0.8670\pm0.0235}$ \\
 FastText CBOW mean$+$max $+$ ExtraTrees & embedding & $0.8194\pm0.0221$ \\
 FastText CBOW $+$ LSTM with attention & embedding & $0.7867\pm0.0270$ \\
 FastText CBOW $+$ LSTM & embedding & $0.7787\pm0.0219$ \\
 Counts, commas and pipes only $+$ Balanced Random Forest & counts & $0.7579\pm0.0228$ \\
 FastText skip-gram $+$ LSTM & embedding & $0.7528\pm0.0320$ \\
+FastText skip-gram $+$ LSTM with attention & embedding & $0.7467\pm0.0258$ \\
 \bottomrule
 \end{tabular}

@@ -15,7 +15,7 @@ and which genes decided the call.**
 
 > **December 2026 release.** The model has been retrained on a new training set of 1,069 PULs
 > covering 13 substrates, and tested once on 3,203 independent gene clusters it never trained on.
-> All 26 benchmark configurations were rerun. [What changed](#what-changed-in-december-2026) ·
+> All 25 benchmark configurations were rerun. [What changed](#what-changed-in-december-2026) ·
 > [the May 2026 release](#the-may-2026-release)
 
 ---
@@ -58,7 +58,7 @@ can act on:
 | **a *p*-value** | Each substrate's 500-tree panel is tested against a coin toss, Bonferroni-corrected across the 13. Below the bar the tool reports *no call* rather than guessing. |
 | **the genes that drove it** | These come from leave-one-token-out ablation. For **809 of the 929** held-out loci where the question can be asked (**87.1%**), at least one is an enzyme family the literature independently documents for that substrate. On the independent test it is **2,597 of 2,785** (**93.2%**). |
 
-<sub><b>Trained on</b> 1,069 labelled loci · <b>benchmarked</b> across 26 configurations and 650 cross-validation runs · <b>tested once</b> on 3,203 independent gene clusters (accuracy 0.8873, macro-F1 0.8587) · <b>ahead of</b> the published Balanced-Random-Forest baseline by 10.91 pp and of the best of 16 deep sequence models by 8.03 pp in cross-validation.</sub>
+<sub><b>Trained on</b> 1,069 labelled loci · <b>benchmarked</b> across 25 configurations and 625 cross-validation runs · <b>tested once</b> on 3,203 independent gene clusters (accuracy 0.8873, macro-F1 0.8587) · <b>ahead of</b> the published Balanced-Random-Forest baseline by 10.91 pp and of the best of 16 deep sequence models by 8.03 pp in cross-validation.</sub>
 
 ---
 
@@ -132,13 +132,11 @@ call, so read the top two or three together. In cross-validation the truth is wi
 > `GH43_34` gives `GH43` and `34`. Names with an underscore split the same way, so `HATPase_c`
 > gives `HATPase` and `c`, and such fragments can appear among the signature genes.
 >
-> Transporter identifiers are kept whole. Give the full TC number as current dbCAN writes it
-> (`1.B.14.6.1`); every transporter token the model learned has all five levels, so a shortened
-> `1.B.14` is one it has never seen.
+> Transporter identifiers are kept whole, at all five TC levels. Give the full TC number as
+> current dbCAN writes it (`1.B.14.6.1`): every transporter token the model learned has all five
+> levels, and the CGC reader passes them through unchanged.
 >
-> Keep the `null`s in: how many a locus has is itself evidence. On the CGC path leave `--tc-mode`
-> at its default, `full`. The other modes change the transporter tokens, so the predictions no
-> longer match the token string.
+> Keep the `null`s in: how many a locus has is itself evidence.
 
 ---
 
@@ -155,7 +153,7 @@ zsh scripts/dec2026/paper_pipeline/run_all.sh    # 6 min on a fresh clone, about
 | Step | Time | Writes to `artifacts/dec2026/` |
 |---|---|---|
 | `data_facts.py`, `shift_analysis.py` | 2 s | `results/`: class counts, duplicates, locus lengths, train-vs-test shift |
-| `p04_benchmark.py` | 1 s | `leaderboard.csv` (26 configs), `per_fold_metrics.csv` (650 rows) |
+| `p04_benchmark.py` | 1 s | `leaderboard.csv` (25 configs), `per_fold_metrics.csv` (625 rows) |
 | `p05_calibrate.py` | 4 min | `calibration_report.csv`, the 25 per-fold temperatures, and the deployed model refit on all 1,069 loci |
 | `p06_oof_refit.py` | 20 s | per-fold vote counts, signature-gene ablation |
 | `p07_figures.py` | 50 s | 12 figures, `generated/numbers.tex` (181 values) and the tables |
@@ -163,7 +161,7 @@ zsh scripts/dec2026/paper_pipeline/run_all.sh    # 6 min on a fresh clone, about
 | `p09_verify_numbers.py` | 10 s | nothing: **must pass** |
 
 That last step is the guarantee. `p09` does not reuse the code that wrote the numbers. It
-re-derives **68** values from the raw files: the data, the 650 fold predictions, the 26
+re-derives **66** values from the raw files: the data, the 625 fold predictions, the 25
 independent-test prediction sets and the refit model. It requires each one to equal the macro the
 pipeline wrote, and the headline values to appear in this README, and it fails loudly on any that
 has gone stale. Along the way it checks:
@@ -187,7 +185,7 @@ M4 Max, with scikit-learn 1.8.0, NumPy 2.0.2 and Matplotlib 3.10.9.
 pytest tests/leak_audit.py -v          # every committed fold trained and scored on the stated split;
                                        # embeddings never see a label
 
-python3 scripts/dec2026/train_shallow.py                                         # 10 shallow configs, ~12 min
+python3 scripts/dec2026/train_shallow.py                                         # 9 shallow configs, ~12 min
 python3 scripts/dec2026/train_deep.py --archs LSTM LSTMattn --variants fullpre:25   # 8 deep configs
 python3 scripts/dec2026/train_deep.py --archs JustAttn Trans --variants full:25     # 8 deep configs
 python3 scripts/dec2026/make_deploy_bundle.py                                    # -> artifacts/final_model_v3.pkl
@@ -219,23 +217,24 @@ runs do differently from the May 2026 driver.
     metagenome-assembled genomes, covering 12 substrates.
 
   The May 2026 training set (`data/Train_data.csv`, 1,030 loci, 12 substrates) is kept.
-- **Everything retrained.** All 26 configurations were rerun with the same protocol:
-  - 10 shallow configurations, and 16 deep ones built from the frozen embeddings, unchanged;
+- **Everything retrained.** All 25 configurations were rerun with the same protocol:
+  - 9 shallow configurations, and 16 deep ones built from the frozen embeddings, unchanged;
   - 5×5 repeated stratified K-fold;
   - each configuration also scored once on the independent test set.
 
   Results are in `artifacts/dec2026/`, and the code is in `scripts/dec2026/`.
 - **The deployed model is still chosen by cross-validation rank.** On the new data rank 1 is
   `cpu__ET500_log2`: gene-label counts with `tok_cpu`, and one-vs-rest ExtraTrees. Its CV accuracy
-  is 0.8670 ± 0.0235. The May 2026 deployed configuration, `cpuV2__ET500_log2`, ranks second
-  (0.8627 ± 0.0198).
+  is 0.8670 ± 0.0235.
+- **Full five-level TC identifiers, in every model.** All 25 configurations read transporter
+  identifiers whole, at all five levels, as current dbCAN writes them (`1.B.14.6.1`).
 - **Deep models read the whole locus.** Input length is now the longest training locus (72
   tokens), not 30. Recurrent models receive their padding before the genes.
 - **New model bundle.** `artifacts/final_model_v3.pkl` is the default for the CLI and the web
   app. `artifacts/final_model_v2.pkl` remains for the May 2026 release.
-- **Give full transporter numbers.** The new model reads TC identifiers whole, as current dbCAN
-  writes them. It keeps bare subfamily numbers as tokens, but they do not count as readable genes
-  for the evidence rule.
+- **Give full five-level transporter numbers.** The deployed model reads TC identifiers whole,
+  as current dbCAN writes them. It keeps bare subfamily numbers as tokens, but they do not count
+  as readable genes for the evidence rule.
 - **Numbers are not comparable across releases.** The two releases use different training sets
   and different numbers of substrates. The new release is also checked against an independent
   test set, which the May release did not have.
@@ -310,8 +309,7 @@ pytest                                  # ~2.5 min
 | `verify_reduced_embedding_files.py` | the compacted FastText matches the full gensim model |
 
 The format test earns its keep. A previous CGC default double-counted transporters and moved
-predictions by up to 0.251 without raising anything. Two of its cases are marked as expected
-failures: they document that the non-default `--tc-mode` settings change what the model sees.
+predictions by up to 0.251 without raising anything.
 
 ---
 

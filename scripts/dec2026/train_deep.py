@@ -44,7 +44,6 @@ import keras
 
 SHORT = {"fasttext_cbow": "ftCbow", "fasttext_sg": "ftSg", "word2vec_cbow": "w2vCbow", "word2vec_sg": "w2vSg"}
 _SPLIT = re.compile(r"[,|]")
-_TC = re.compile(r"^[0-9]+\.[A-Z](\.|$)")
 
 
 def toks(s, canon=False):
@@ -53,7 +52,7 @@ def toks(s, canon=False):
         doms = [d for d in g.split("|") if d]
         if canon: doms = sorted(doms)
         for t in doms:
-            out.append(".".join(t.split(".")[:3]) if (args.tc == "3" and _TC.match(t)) else t)
+            out.append(t)          # TC identifiers kept whole
     return out
 
 
@@ -85,7 +84,7 @@ done = set()
 log = OUT / "s4_deep.jsonl"
 if log.exists():
     for l in open(log):
-        r = json.loads(l); done.add((r["config"], r["variant"], r.get("n_folds", 5), r.get("tc", "3")))
+        r = json.loads(l); done.add((r["config"], r["variant"], r.get("n_folds", 5), r.get("tc", "full")))
 
 
 def fit_predict(arch, wv, Xtr_s, ytr, Xte_s, variant):
@@ -110,7 +109,7 @@ for emb in args.embs:
             if (cfg, variant, nf, args.tc) in done:
                 print(f"skip {cfg} {variant} ({nf} folds): finished", flush=True); continue
             t0 = time.time(); cvm = []; eps = []
-            fc = OUT / "cache" / (f"deep_{cfg}_{variant}.jsonl" if args.tc == "3" else f"deep_{cfg}_{variant}_tcfull.jsonl")
+            fc = OUT / "cache" / f"deep_{cfg}_{variant}_tcfull.jsonl"
             fc.parent.mkdir(exist_ok=True)
             got = {json.loads(l)["fold"]: json.loads(l) for l in open(fc)} if fc.exists() else {}
             # Paper artifact layout (same as scripts/03_train_deep.py) so 04/05/07c can read it.

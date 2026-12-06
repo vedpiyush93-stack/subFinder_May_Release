@@ -25,13 +25,14 @@ L = lambda S: max(len(tok_comma_pipe(s)) for s in S)
 G = lambda S: max(len(s.split(",")) for s in S)
 w(f"longest locus: train {L(X)} tokens / {G(X)} genes; test {L(Xt)} tokens / {G(Xt)} genes (deep input length = {max(L(X), L(Xt))})")
 
-tc3 = lambda t: ".".join(t.split(".")[:3]) if re.match(r"^\d+\.[A-Z]\.\d+", t) else t
+# the corpus records each transporter by its TC family, so labelled loci are compared in that form
+corpus_form = lambda t: ".".join(t.split(".")[:3]) if re.match(r"^\d+\.[A-Z]\.\d+", t) else t
 with gzip.open(ROOT / "data/unsupervised_corpus.txt.gz", "rt") as f:
     corpus = set(l.strip() for l in f)
 for nm, split in [("genes split on ',' and '|'", r"[,|]")]:
-    key = lambda s: " ".join(tc3(t) for t in re.split(split, s) if t)
+    key = lambda s: " ".join(corpus_form(t) for t in re.split(split, s) if t)
     n = sum(key(s) in corpus for s in Xt)
-    w(f"test loci found verbatim in the unsupervised corpus ({nm}, TC cut to 3 levels as the corpus is written): {n} of {len(Xt)}")
+    w(f"test loci found as the same gene list in the unsupervised corpus ({nm}, in the corpus's own form): {n} of {len(Xt)}")
     n = sum(key(s) in corpus for s in X)
-    w(f"train loci found verbatim in the unsupervised corpus (same rule): {n} of {len(X)}")
+    w(f"train loci found as the same gene list in the unsupervised corpus (same rule): {n} of {len(X)}")
 txt = "\n".join(out); (OUT / "data_facts.txt").write_text(txt + "\n"); print(txt)

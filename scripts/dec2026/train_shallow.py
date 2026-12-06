@@ -1,11 +1,11 @@
-"""The paper's 10 shallow configs on the Dec-2026 data, written in the May-2026 artifact layout so
+"""The 9 shallow configs of the benchmark on the Dec-2026 data, written in the May-2026 artifact layout so
 scripts/dec2026/paper_pipeline/run_all.sh can rebuild every table and figure from them.
 
   artifacts/dec2026/predictions/<config>/r<seed>_f<fold>/{probs_test.npz, probs_train.npz, meta.json}
   artifacts/dec2026/independent_test/<config>.npz      (fit on all 1,069 -> 3,203 test CGCs)
 
-Splits: src.splits.rskf_splits (5x5 RSKF, seeds 42-46) exactly as the paper. TC at full depth
-(the paper's own tokenizers; cpuV2 keeps its 3-level tok_cpu_v2 by definition). Model seed 42.
+Splits: src.splits.rskf_splits (5x5 RSKF, seeds 42-46) exactly as the paper. Transporter TC
+identifiers are read whole, at all five levels (the paper's own tokenizers). Model seed 42.
 Resumable: a fold with meta.json is skipped.
 """
 import re, json, time, sys
@@ -23,8 +23,7 @@ from imblearn.ensemble import BalancedRandomForestClassifier
 
 X, y, Xt, yt, _, _ = load()
 ET = dict(clf="ET", n=500, mf="log2", cw="balanced", msl=1, ovr=True)
-BAG = {"cpuV2__ET500_log2": dict(tok="cpu_v2", vec="count", **ET),
-       "cpu__ET500_log2": dict(tok="cpu", vec="count", **ET),
+BAG = {"cpu__ET500_log2": dict(tok="cpu", vec="count", **ET),
        "cv__BRF100": dict(tok="comma_pipe", vec="count", clf="BRF", n=100, ovr=True)}
 EMB = {"ftCbow_MM__ET500_sqrt": ("fasttext_cbow", "meanmax", "ET500_sqrt"),
        "ftCbow__BRF100": ("fasttext_cbow", "mean", "BRF100"), "ftSg__BRF100": ("fasttext_sg", "mean", "BRF100"),

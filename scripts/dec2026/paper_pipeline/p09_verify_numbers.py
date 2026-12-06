@@ -45,7 +45,7 @@ CLS = sorted(set(y)); K = len(CLS)
 SEEDS = [42, 43, 44, 45, 46]
 V: dict[str, str] = {}                      # macro name -> value as printed
 
-# ---------------------------------------------------------------- the 26-config benchmark
+# ---------------------------------------------------------------- the 25-config benchmark
 accs = {}
 for d in sorted((A / "predictions").iterdir()):
     a = []
@@ -65,7 +65,6 @@ V.update(NConfigs=str(len(lb)), NRuns=str(int(lb.n.sum())), NPuls=f"{len(X):,}".
          NClasses=str(K), NReps=str(len(SEEDS)),
          DepAcc=f"{lb['mean'][DEP]:.4f}", DepStd=f"{lb['sd'][DEP]:.4f}",
          HeldOutAcc=f"{lb['mean'][DEP]:.4f}", HeldOutSd=f"{lb['sd'][DEP]:.4f}",
-         CpuVTwoAcc=f"{lb['mean']['cpuV2__ET500_log2']:.4f}", CpuVTwoStd=f"{lb['sd']['cpuV2__ET500_log2']:.4f}",
          BrfAcc=f"{lb['mean']['cv__BRF100']:.4f}", BrfStd=f"{lb['sd']['cv__BRF100']:.4f}",
          DlAcc=f"{lb['mean'][deep[0]]:.4f}", DlStd=f"{lb['sd'][deep[0]]:.4f}", DlWorst=f"{lb['mean'][deep[-1]]:.4f}",
          GapBrf=f"{100 * (lb['mean'][DEP] - lb['mean']['cv__BRF100']):.2f}",

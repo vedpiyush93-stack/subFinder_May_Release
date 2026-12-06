@@ -47,7 +47,7 @@ FIG, TAB, GEN = cfg.FIG, cfg.TAB, cfg.GEN
 DEPLOYED = cfg.deployed()
 TOK = cfg.tokenizer(DEPLOYED)
 # how the deployed tokenizer reads a transporter, for the workflow figure's subtitle
-TOK_TC = {"cpuV2": "transporters at family level"}.get(cfg.featurizer(DEPLOYED), "transporters read in full")
+TOK_TC = "transporters at all five TC levels"
 SKIP = {"null", ""}   # never shown to a user, in any displayed gene list
 
 INK, MUTED, RULE = "#111820", "#3f4c59", "#c9d2da"
@@ -83,7 +83,7 @@ def family_of(short):
     baseline cv__BRF100 in the embedding group -- mislabelling both boxes of the
     benchmark figure.
     """
-    rep = "Counts" if short.split("__")[0] in ("cpu", "cpuV2", "cv") else "Embedding"
+    rep = "Counts" if short.split("__")[0] in ("cpu", "cv") else "Embedding"
     if "__LSTMattn" in short: return "Deep: LSTM + attention"
     if "__LSTM" in short:    return "Deep: LSTM"
     if "__JustAttn" in short: return "Deep: attention"
@@ -669,7 +669,6 @@ def main():
     # the count-based ExtraTrees row, quoted in the text as the before-and-after of
     # swapping the classifier (Balanced Random Forest -> ExtraTrees on counts)
     cpu_a, _ = row("cpu__ET500_log2"); macro("CpuAcc", f"{cpu_a:.4f}")
-    v2_a, v2_s = row("cpuV2__ET500_log2"); macro("CpuVTwoAcc", f"{v2_a:.4f}"); macro("CpuVTwoStd", f"{v2_s:.4f}")
     _deep = lb[lb.shorthand.str.contains("__LSTM|__Trans|__JustAttn")]
     if len(_deep):
         dl = _deep.iloc[0]
@@ -710,8 +709,7 @@ def main():
     lead = lb.head(7).copy()
     # Human-readable names, derived rather than looked up, so a configuration
     # entering the top of the leaderboard can never appear as a raw shorthand.
-    FEAT = {"cpuV2": ("Counts, transporters at family level", "counts"),
-            "cpu": ("Counts, whole transporter identifiers", "counts"),
+    FEAT = {"cpu": ("Counts, split at commas, pipes and underscores", "counts"),
             "cv": ("Counts, commas and pipes only", "counts"),
             "ftCbow_MM": ("FastText CBOW mean$+$max", "embedding"),
             "ftCbow": ("FastText CBOW", "embedding"),

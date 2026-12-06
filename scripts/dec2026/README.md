@@ -28,7 +28,7 @@ otherwise `.venv/bin/python`, otherwise `python3`.
 |---|---|
 | `data_facts.py` | `results/data_facts.txt`: class counts, duplicates, locus lengths, corpus overlap |
 | `shift_analysis.py` | `results/s7_shift_analysis.txt`: how the test set differs from the training set |
-| `p04_benchmark.py` | `leaderboard.csv` (26 configs ranked by 5×5 CV accuracy), `per_fold_metrics.csv` (650 rows) |
+| `p04_benchmark.py` | `leaderboard.csv` (25 configs ranked by 5×5 CV accuracy), `per_fold_metrics.csv` (625 rows) |
 | `p05_calibrate.py` | `calibration_report.csv`, `calibration_T_per_fold.csv`, `final_model.pkl` (the rank-1 config refit on all 1,069 loci with its temperature) |
 | `p06_oof_refit.py` | `oof_vote_fractions.npz` (per-fold tree votes), `ablation/`, `tables/table12_*` |
 | `p07_figures.py` | `Fig/fig0–5, figS1–S5`, `generated/numbers.tex` and `table_*.tex`, `tables/*.csv` |
@@ -37,8 +37,8 @@ otherwise `.venv/bin/python`, otherwise `python3`.
 | `p09_verify_numbers.py` | nothing: it checks, and exits non-zero on any mismatch |
 
 `p09_verify_numbers.py` is the guarantee. It does not reuse the code that wrote the numbers. It
-starts again from the data files, the 650 committed fold predictions, the 26 independent-test
-prediction sets and the refit model, and re-derives 68 values. It requires every one to equal the
+starts again from the data files, the 625 committed fold predictions, the 25 independent-test
+prediction sets and the refit model, and re-derives 66 values. It requires every one to equal the
 macro the pipeline wrote, the headline values to appear in the top-level `README.md`, and, where
 the LaTeX sources are present, every cited value to appear in the compiled manuscript (`--pdf`).
 Along the way it checks that:
@@ -52,10 +52,10 @@ Along the way it checks that:
 
 `--full` also refits the deployment temperature from scratch.
 
-## 2. Retrain the 26 configurations
+## 2. Retrain the 25 configurations
 
 ```zsh
-python3 scripts/dec2026/train_shallow.py          # 10 shallow configs: 5x5 CV + test, ~12 min on 16 cores
+python3 scripts/dec2026/train_shallow.py          # 9 shallow configs: 5x5 CV + test, ~12 min on 16 cores
 python3 scripts/dec2026/train_deep.py --archs LSTM LSTMattn --variants fullpre:25
 python3 scripts/dec2026/train_deep.py --archs JustAttn Trans  --variants full:25
 ```
@@ -68,8 +68,10 @@ Both resume: a finished fold is skipped on relaunch.
   configuration is then fit once on all 1,069 training loci and scored once on the 3,203 test loci.
 - **Selection:** the deployed configuration is rank 1 by mean CV accuracy. Test labels play no
   part in it.
-- **Shallow:** the same 10 configurations and hyperparameters as the May 2026 release, with model
-  seed 42. Refitting the count-based configurations (`cpu`, `cpuV2`, `cv`) reproduces the
+- **Transporters:** every configuration reads TC identifiers whole, at all five levels, as
+  current dbCAN writes them.
+- **Shallow:** 9 configurations with the May 2026 hyperparameters, and model seed 42. Refitting
+  the count-based configurations (`cpu`, `cv`) reproduces the
   committed fold probabilities to within 3e-8. Doc2Vec's `infer_vector` depends on
   `PYTHONHASHSEED`, so the two `d2v` configurations reproduce exactly only under a fixed hash
   seed.

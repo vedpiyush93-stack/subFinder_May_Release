@@ -11,7 +11,7 @@ only as quietly different predictions.
 
 This test round-trips real labelled loci: it renders each one as a CGC table,
 reads it back through the production reader, and compares against the original
-string at three levels -- tokens, feature counts, and final probabilities.
+string on three counts -- tokens, feature counts, and final probabilities.
 """
 from __future__ import annotations
 import sys
@@ -73,51 +73,31 @@ def predictor():
     return f
 
 
-@pytest.mark.parametrize("tc_mode", ["full", "truncate", "both"])
-def test_tokens_match(loci, tmp_path, tc_mode):
+def test_tokens_match(loci, tmp_path):
     """Each locus must tokenize identically whichever file it arrived in."""
-    p = tmp_path/f"cgc_{tc_mode}.out"; _write_cgc(loci, p)
-    back = cgc_to_pul_strings(p, tc_mode=tc_mode)
+    p = tmp_path/"cgc.out"; _write_cgc(loci, p)
+    back = cgc_to_pul_strings(p)          # the reader exactly as the CLI and the app call it
     mismatch = []
     for i, original in enumerate(loci):
-        got = back[f"contig{i+1}|CGC{i+1}"]
-        a, b = tok_cpu(original), tok_cpu(got)
+        a, b = tok_cpu(original), tok_cpu(back[f"contig{i+1}|CGC{i+1}"])
         if sorted(a) != sorted(b):
             mismatch.append((i, sorted(a), sorted(b)))
-    print(f"\n  tc_mode={tc_mode!r}: {len(loci)-len(mismatch)}/{len(loci)} loci tokenize identically")
+    print(f"\n  {len(loci)-len(mismatch)}/{len(loci)} loci tokenize identically")
     if mismatch:
         i, a, b = mismatch[0]
         extra = [t for t in b if b.count(t) > a.count(t)]
         print(f"    first mismatch (locus {i}): CGC path has extra {sorted(set(extra))}")
-    if tc_mode in ("truncate", "both") and mismatch:
-        pytest.xfail(f"tc_mode={tc_mode!r} rewrites transporter IDs; the deployed tokenizer reads "
-                     "them whole, so only the default 'full' mode round-trips exactly")
-    assert not mismatch, f"{len(mismatch)} loci tokenize differently under tc_mode={tc_mode!r}"
+    assert not mismatch, f"{len(mismatch)} loci tokenize differently on the CGC path"
 
 
-@pytest.mark.parametrize("tc_mode", ["full"])
-def test_predictions_match(loci, tmp_path, predictor, tc_mode):
+def test_predictions_match(loci, tmp_path, predictor):
     """Identical tokens must give identical probabilities, to machine precision."""
-    p = tmp_path/f"cgc_pred_{tc_mode}.out"; _write_cgc(loci, p)
-    back = cgc_to_pul_strings(p, tc_mode=tc_mode)
+    p = tmp_path/"cgc_pred.out"; _write_cgc(loci, p)
+    back = cgc_to_pul_strings(p)
     worst = 0.0
     for i, original in enumerate(loci):
         pa, _ = predictor(original)
         pb, _ = predictor(back[f"contig{i+1}|CGC{i+1}"])
         worst = max(worst, float(np.abs(pa - pb).max()))
-    print(f"  tc_mode={tc_mode!r}: max |probability difference| over {len(loci)} loci = {worst:.2e}")
+    print(f"  max |probability difference| over {len(loci)} loci = {worst:.2e}")
     assert worst == 0.0, f"probabilities differ by up to {worst}"
-
-
-def test_default_mode_is_safe_for_the_deployed_tokenizer(loci, tmp_path, predictor):
-    """The reader's default must not change a prediction relative to the string path."""
-    import inspect
-    default = inspect.signature(cgc_to_pul_strings).parameters["tc_mode"].default
-    p = tmp_path/"cgc_default.out"; _write_cgc(loci, p)
-    back = cgc_to_pul_strings(p)
-    worst = max(float(np.abs(predictor(o)[0] - predictor(back[f"contig{i+1}|CGC{i+1}"])[0]).max())
-                for i, o in enumerate(loci))
-    print(f"  default tc_mode={default!r}: max |probability difference| = {worst:.2e}")
-    assert worst == 0.0, (
-        f"the default tc_mode={default!r} changes predictions by up to {worst:.3f} "
-        "relative to the token-string path")

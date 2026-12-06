@@ -1,7 +1,6 @@
 # ---------------------------------------------------------------------------
 # Held back from the public repo (Aug 2026) — still being worked on locally.
-# unravel/      pre-rendered views; the v2 set needs regenerating under the
-#               3-level TC tokenizer before it is fit to publish
+# unravel/      pre-rendered views; not yet regenerated for the current model
 # paper/        manuscript sources + tables
 # presentations/ slide sources
 # A backup of all three sits at /Users/ved/subfinder_held_back/

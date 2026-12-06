@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""The 26-configuration benchmark on the Dec-2026 data (port of scripts/04_benchmark.py + 04b).
+"""The 25-configuration benchmark on the Dec-2026 data (port of scripts/04_benchmark.py + 04b).
 
 Reads every artifacts/dec2026/predictions/<config>/r<seed>_f<fold>/{meta.json, probs_test.npz}
 and writes
 
     artifacts/dec2026/per_fold_metrics.csv   one row per (config, seed, fold), paper columns
-    artifacts/dec2026/leaderboard.csv        the 26 paper configs, ranked by 5x5 mean accuracy
+    artifacts/dec2026/leaderboard.csv        the 25 configs, ranked by 5x5 mean accuracy
 
 Rows are keyed by the prediction directory's name. Accuracy is recomputed from probs_test.npz
 against the training labels and checked against meta.json. Configurations with fewer than 25
@@ -23,7 +23,6 @@ COLS = ["config", "shorthand", "family", "role", "featurizer", "classifier", "de
         "best_substrate", "worst_substrate", "wall_sec", "epochs", "variant"]
 
 FEAT_DESC = {"cpu": "CountVec tok_cpu (split , | _; full TC; subfamily index kept)",
-             "cpuV2": "CountVec tok_cpu_v2 (split , | _; TC->3 levels; subfamily index dropped)",
              "cv": "CountVec tok_comma_pipe (split , |; full TC)"}
 CLF_DESC = {"ET500_log2": "OvR(ExtraTrees n=500 log2 balanced bootstrap=False)",
             "ET500_sqrt": "OvR(ExtraTrees n=500 sqrt balanced bootstrap=False)",
@@ -31,7 +30,7 @@ CLF_DESC = {"ET500_log2": "OvR(ExtraTrees n=500 log2 balanced bootstrap=False)",
 
 
 def family_of(short):
-    rep = "Counts" if short.split("__")[0] in ("cpu", "cpuV2", "cv") else "Embedding"
+    rep = "Counts" if short.split("__")[0] in ("cpu", "cv") else "Embedding"
     if "__LSTMattn" in short: return "Deep: LSTM + attention"
     if "__LSTM" in short: return "Deep: LSTM"
     if "__JustAttn" in short: return "Deep: attention"
@@ -77,7 +76,7 @@ def main():
     paper = pfm[pfm.shorthand.isin(cfg.PAPER_CONFIGS)]
     extra = sorted(set(pfm.shorthand) - set(cfg.PAPER_CONFIGS))
     if extra:
-        print(f"[p04] ignoring prediction folders outside the 26 paper configs: {', '.join(extra)}")
+        print(f"[p04] ignoring prediction folders outside the {len(cfg.PAPER_CONFIGS)} configs: {', '.join(extra)}")
     paper.to_csv(cfg.OUT / "per_fold_metrics.csv", index=False)
 
     def board(df):
@@ -98,7 +97,7 @@ def main():
     lb.to_csv(cfg.OUT / "leaderboard.csv", index=False)
 
     print(f"[p04] {len(paper)} fold rows over {paper.shorthand.nunique()} configs; "
-          f"paper configs present {lb.shape[0]}/26, complete {int(lb.complete.sum())}")
+          f"configs present {lb.shape[0]}/{len(cfg.PAPER_CONFIGS)}, complete {int(lb.complete.sum())}")
     if missing:
         print(f"[p04] not started: {', '.join(missing)}")
     show = lb[["rank", "shorthand", "n_trials", "mean_acc", "std_acc", "min_acc", "max_acc"]]
