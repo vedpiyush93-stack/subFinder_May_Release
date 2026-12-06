@@ -10,6 +10,7 @@ gensim>=4.3
 
 # Class-imbalance baseline (paper's BRF)
 imbalanced-learn>=0.11
+matplotlib>=3.7    # figures (scripts/07c, scripts/dec2026/paper_pipeline)
 
 # Deep architectures (paper-verbatim). PIN tensorflow==2.18.0 because the
 # Apple-Silicon Metal plugin (tensorflow-metal==1.2.0) is only compatible with

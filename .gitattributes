@@ -6,8 +6,9 @@
 # weights are no longer shipped because every downstream artifact reads the
 # probability matrices (probs_*.npz) and meta.json instead, which are small.
 #
-# The two deployed models are xz-compressed at save time, which puts both under
+# The deployed models are xz-compressed at save time, which puts them under
 # GitHub's 100 MB per-file limit:
-#   artifacts/final_model.pkl      173 MB -> 24 MB
-#   artifacts/final_model_v2.pkl   144 MB -> 21 MB
+#   artifacts/final_model.pkl      173 MB -> 24 MB   (May 2026, v1)
+#   artifacts/final_model_v2.pkl   144 MB -> 21 MB   (May 2026)
+#   artifacts/final_model_v3.pkl            36 MB   (December 2026; scripts/dec2026/make_deploy_bundle.py)
 # joblib.load() auto-detects the wrapper, so no inference code changes.

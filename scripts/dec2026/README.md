@@ -18,8 +18,10 @@ artifacts are left as they were.
 zsh scripts/dec2026/paper_pipeline/run_all.sh
 ```
 
-This runs the steps below in order, logging to `artifacts/dec2026/logs/`. Expensive work is cached
-in `artifacts/dec2026/cache/`, so a second run takes about a minute. The script uses `$PY` if set,
+This runs the steps below in order, logging to `artifacts/dec2026/logs/`. On a fresh clone it takes
+about 6 minutes on 16 cores, most of it in p05. Expensive work is cached in
+`artifacts/dec2026/cache/`, so a second run takes about a minute. On a fresh clone the run
+regenerates every committed output in `artifacts/dec2026/` byte-for-byte. The script uses `$PY` if set,
 otherwise `.venv/bin/python`, otherwise `python3`.
 
 | Step | Writes to `artifacts/dec2026/` |
