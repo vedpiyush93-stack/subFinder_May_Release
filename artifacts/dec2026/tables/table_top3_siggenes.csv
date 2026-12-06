@@ -1,0 +1,40 @@
+substrate,rank,token,n,status
+alginate,1,PL6,24,listed
+alginate,2,PL17,20,listed
+alginate,3,2.A.1.14.25,13,non-cazy
+alpha-glucan,1,GH13,60,listed
+alpha-glucan,2,LacI,32,non-cazy
+alpha-glucan,3,GH97,24,listed
+alpha-mannan,1,GH125,7,listed
+alpha-mannan,2,GH76,3,listed
+alpha-mannan,3,GH92,3,cazy-not-listed
+arabinogalactan,1,GH51,18,listed
+arabinogalactan,2,GH43,16,listed
+arabinogalactan,3,HTH,11,non-cazy
+beta-glucan,1,GH5,38,listed
+beta-glucan,2,GH31,27,listed
+beta-glucan,3,GH3,25,listed
+beta-mannan,1,GH130,35,listed
+beta-mannan,2,GH26,25,listed
+beta-mannan,3,2.A.2.3.6,7,non-cazy
+chitin,1,CHBR,13,non-cazy
+chitin,2,GH4,12,cazy-not-listed
+chitin,3,ECOLI,10,non-cazy
+fructan,1,GH32,58,listed
+fructan,2,LacI,16,non-cazy
+fructan,3,PfkB,12,non-cazy
+fucoidan,1,GH29,14,cazy-not-listed
+fucoidan,2,GH168,3,listed
+fucoidan,3,GH116,3,cazy-not-listed
+galactan,1,GH42,29,cazy-not-listed
+galactan,2,LacI,26,non-cazy
+galactan,3,GH36,22,listed
+host glycan,1,GH88,30,listed
+host glycan,2,1.B.14.6.13,30,non-cazy
+host glycan,3,GH33,30,listed
+pectin,1,GH28,46,listed
+pectin,2,GH105,34,listed
+pectin,3,CE12,19,listed
+xylan,1,GH10,37,listed
+xylan,2,CBM91,29,listed
+xylan,3,GH43,28,listed

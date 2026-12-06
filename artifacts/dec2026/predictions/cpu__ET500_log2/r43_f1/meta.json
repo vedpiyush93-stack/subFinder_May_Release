@@ -1,0 +1,9 @@
+{
+  "shorthand": "cpu__ET500_log2",
+  "seed": 43,
+  "fold": 1,
+  "test_acc": 0.794392523364486,
+  "wall_sec": 78.1584460735321,
+  "n_test": 214,
+  "n_train": 855
+}

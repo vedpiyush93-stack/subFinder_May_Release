@@ -1,0 +1,12 @@
+{
+  "shorthand": "w2vCbow__Trans",
+  "variant": "full",
+  "tc": "full",
+  "seed": 43,
+  "fold": 0,
+  "test_acc": 0.6869158878504673,
+  "wall_sec": 134.15121507644653,
+  "epochs": 42,
+  "n_test": 214,
+  "n_train": 855
+}

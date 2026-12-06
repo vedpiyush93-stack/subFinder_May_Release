@@ -1,0 +1,9 @@
+{
+  "shorthand": "d2vDm__BRF100",
+  "seed": 42,
+  "fold": 4,
+  "test_acc": 0.5633802816901409,
+  "wall_sec": 25.648982763290405,
+  "n_test": 213,
+  "n_train": 856
+}

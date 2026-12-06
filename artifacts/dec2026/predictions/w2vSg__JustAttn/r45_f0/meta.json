@@ -1,0 +1,12 @@
+{
+  "shorthand": "w2vSg__JustAttn",
+  "variant": "full",
+  "tc": "full",
+  "seed": 45,
+  "fold": 0,
+  "test_acc": 0.6915887850467289,
+  "wall_sec": 253.33065390586853,
+  "epochs": 407,
+  "n_test": 214,
+  "n_train": 855
+}

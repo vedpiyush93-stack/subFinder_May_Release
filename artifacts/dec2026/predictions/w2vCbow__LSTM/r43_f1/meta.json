@@ -1,0 +1,12 @@
+{
+  "shorthand": "w2vCbow__LSTM",
+  "variant": "fullpre",
+  "tc": "full",
+  "seed": 43,
+  "fold": 1,
+  "test_acc": 0.705607476635514,
+  "wall_sec": 116.86489701271057,
+  "epochs": 191,
+  "n_test": 214,
+  "n_train": 855
+}

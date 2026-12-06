@@ -1,0 +1,1070 @@
+pul_name	substrate	seq
+PUL0001	beta-mannan	GH1,GH1,CBM35inCE17|CE17,CE2,CE2,GH130_2,GH130_1,null,3.A.1.1.27,3.A.1.1.23,SBP_bac_1,LacI,GH36,null,GH113
+PUL0006	galactan	GH1,HTH_6,GH4,null,3.A.1.2.20,8.A.59.2.1,HTH_AraC|HTH_AraC,3.A.1.1.24,3.A.1.1.30,3.A.1.1.24,null
+PUL0007	galactan	HTH_7,null,null,null,GH53,2.A.2.2.2,GH42,LacI
+PUL0008	fructan	HTH_AraC,null,null,PfkB,2.A.1.7.17,GH32,GH32,null,null,1.B.14.6.1,null,GH32
+PUL0009	host glycan	LacI,PfkB,null,PL8,null,null,3.A.1.1.6,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10,PL12_1,PL8,PglZ,GH88,null
+PUL0010	xylan	null,null,CBM91|GH43_11,null,null,GH10,9.B.28.1.5,null,null,null,GntR,null,PfkB,GH39,GH67,3.A.1.1.9,3.A.1.1.9,3.A.1.1.9,GH10,GH52,CE4,null,3.A.1.1.41,3.A.1.1.18,SBP_bac_1,HTH_AraC|HTH_AraC,8.A.59.2.1,null,null,null,null,GH51_1,3.A.1.1.34,3.A.1.1.34,3.A.1.1.34,null,null,null,GntR,3.A.1.2.5,3.A.1.2.5,3.A.1.2.5
+PUL0012	chitin	null,GH94,GH20,null,GH9,3.A.1.5.20,3.A.1.5.15,3.A.1.5.14,3.A.1.5.16,3.A.1.5.7,HATPase_c|HisKA|PAS|Response_reg
+PUL0014	pectin	null,null,HTH_DeoR,HTH_AraC|HTH_AraC,8.A.59.2.1,PL1_6,GH105,SBP_bac_1,3.A.1.1.41
+PUL0015	beta-glucan	SIS,GH9,4.A.3.2.9,null
+PUL0016	beta-glucan	4.A.3.2.4,4.A.3.2.4,HTH_6,4.A.3.2.2,GH1
+PUL0017	beta-glucan	null,GH94,3.A.1.1.34,3.A.1.1.34,SBP_bac_1,HTH_AraC|HTH_AraC,8.A.59.2.1,SBP_bac_1,3.A.9.1.2
+PUL0018	host glycan	CBM70|PL8_1,null,PfkB,null,null,4.A.6.1.14,GH88,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,null,PL12_1,LacI
+PUL0019	beta-glucan	HTH_11|Mga,4.A.3.2.2,4.A.3.2.2,4.A.3.2.2,GH4,null
+PUL0020	host glycan	null,PL12_1,null,null,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,GH88,null,TrmB,null,null,null,PfkB,null,PL8
+PUL0021	host glycan	null,PL12_1,null,null,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,GH88,null,MarR,null,CHASE2,PfkB,null,DeoRC,null
+PUL0022	beta-glucan	HTH_11|Mga,GH1,4.A.3.2.8,null,4.A.3.2.6,4.A.3.2.2
+PUL0023	beta-glucan	GH1,4.A.3.2.8,null,4.A.3.2.6,4.A.3.2.2
+PUL0024	fructan	null,PfkB,GH32,4.A.1.2.12,LacI,3.A.1.135.5,3.A.1.135.5,HTH_1,null,HTH_3,2.A.40.2.1,HTH_7|HTH_7
+PUL0027	alginate	null,null,PL5_1,2.A.50.2.1,null
+PUL0028	host glycan	MerR,null,null,null,CBM40|GH33,GH177,3.A.1.1.25,3.A.1.1.25,SBP_bac_1,HTH_AraC|HTH_AraC,null,null,GH1,GH140
+PUL0029	arabinogalactan	3.A.1.135.6,3.A.1.135.6,MarR,null,GH43_24,GH30_5,0045030,2.A.3.1.20,null,3.A.1.122.8,HTH_11,2.A.3.1.3,GH146,null,GH43_22|GH43_34,GH43_22|GH43_26,GH43_27,GH43_22,GH43_22,9.B.28.1.3,3.A.1.1.45,3.A.1.1.45,LacI,3.A.1.1.45
+PUL0030	beta-mannan	GH130_2,LacI,GH130_1,SBP_bac_1,null,GH27,3.A.1.1.28,3.A.1.1.20,GH113,null,CE7,CBM59|GH5_8
+PUL0031	alpha-glucan	GH32,2.A.1.5.3,LacI
+PUL0032	alpha-glucan	LacI,null,GH13_18
+PUL0033	alpha-glucan	null,null,null,LacI,4.A.1.2.13,GH13_29
+PUL0035	pectin	3.A.1.1.11,3.A.1.1.11,3.A.1.1.11,3.A.1.1.11,PL2_2
+PUL0037	galactan	9.B.67.1.2,GH13_18,3.A.1.1.28,3.A.1.1.28,3.A.1.1.28,GH36,HTH_AraC|HTH_AraC,HTH_11
+PUL0038	galactan	SBP_bac_1,3.A.1.1.4,3.A.1.1.34,GH42,GH36,null,null,null
+PUL0039	galactan	null,GH36,null
+PUL0040	beta-glucan	GH9,CBM3|GH9,GH5_17,GH9,PL11,GH5_1
+PUL0041	beta-glucan	null,4.A.1.2.2,GH1
+PUL0042	alpha-glucan	2.A.1.7.6,null,GH13_4,null,LacI
+PUL0044	xylan	null,CBM91|GH43_10,GH3,null,CBM91|GH43_12,GH31_4,GH97,CBM6|GH43_29,CBM91|GH43_12,1.B.14.6.1,null,1.B.14.6.1,null,null,GH10,GH30_8,CBM35|GH98,GH115,CE1|CE6,CBM6|GH43_29,HTH_AraC|HTH_AraC,GH95,null,null,HTH_8|HTH_AraC,GH30,1.B.14.6.1,null,null,null,null,null,GH115,CE20|CE20
+PUL0045	xylan	null,GH67,GH43_1,GH10,2.A.2.3.2,CE20|CE20,CBM4|GH10,null,null,1.B.14.6.1,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0048	alpha-glucan	GH13_29,4.A.1.2.13,GntR
+PUL0049	beta-glucan	null,null,null,null,null,GH43_17,Aminotran_1_2,PALP,null,null,null,null,GH26,GH5_8,null,GH16_3,CE20,null,null,null,null,HTH_psq,null,null,null,3.A.1.2.5,null,null,null
+PUL0050	beta-glucan	CE7,GH5_4,GH26,GH130_1,2.A.2.3.5,null,null,GH3,GH94,null,null,null,null,null,null,null,null,null,null,null
+PUL0051	alginate	2.A.28.3.4,null,PL6|PL6_1,PL17|PL17_2,1.B.14.6.1,null
+PUL0052	alginate	1.B.14.12.1,GntR,PL6|PL6_1,PL17|PL17_2,AraC_binding,2.A.1.14.25,null,PfkB,null,null
+PUL0053	alginate	null,GntR,null,PL6,PL17|PL17_2,2.A.1.14.25,null,null
+PUL0054	alginate	null,null,null,PL6|PL6_1,PL17|PL17_2,AraC_binding,2.A.1.14.25,PfkB,null
+PUL0055	alginate	PL17|PL17_2,PL6|PL6_1,null,8.A.46.1.5,1.B.14.6.1,null,GntR
+PUL0056	alginate	PL6|PL6_1,CE20,8.A.46.1.2,1.B.14.6.1,PL17|PL17_2
+PUL0058	alpha-glucan	CBM48|GH13_9,null,null,GT5,GT35
+PUL0063	beta-glucan	GH3,GH2,GH31_4,HTH_AraC|HTH_AraC,null,GH9,null,null,1.B.14.6.1,GH5_4,CBM91|GH43_12,null,CBM91|GH43_12,null,null,GH3
+PUL0064	beta-glucan	1.B.14.6.1,null,null,null,null,null,GH5_4,Reg_prop|Reg_prop|Reg_prop|Reg_prop|Reg_prop|Reg_prop|Reg_prop|Reg_prop,HTH_AraC|HTH_AraC,GH31_4,GH2,GH3
+PUL0065	beta-glucan	1.B.14.6.1,8.A.46.1.2,null,null,CBM91|GH43_12,null,GH5_4,HTH_AraC|HTH_AraC,GH31_4,GH2,GH3,null,GH95
+PUL0066	beta-glucan	null,1.B.14.6.1,null,null,CBM91|GH43_12,GH5_4,null,HTH_AraC|HTH_AraC,GH31_4,GH2,GH3,null,GH95
+PUL0067	beta-glucan	GH2,GH5_4,null,8.A.46.1.4,1.B.14.6.1,GH31_4,HTH_AraC|HTH_AraC,GH95,null,GH3,CBM91|GH43_12
+PUL0068	galactan	LacI,GH36,2.A.1.5.2,GH32
+PUL0078	xylan	3.A.1.1.25,3.A.1.1.41,MarR,CBM22|CBM22|GH10,null,null
+PUL0081	pectin	MarR,PfkB,null,AraC_binding,null,null,PfkB,null,2.A.21.3.12,1.B.35.1.7,PL9_1,2.A.21.3.12,PL22|PL22
+PUL0082	galactan	CE19,LacI,SBP_bac_1,3.A.1.1.7,3.A.1.1.41,GH4
+PUL0083	beta-glucan	CBM3|cohesin|cohesin|cohesin|cohesin|cohesin|cohesin,GH48,GH8,CBM3|GH9,CBM4|GH9,null,GH9,CBM3|GH9,GH5_17,GH9,GH5_7,GH5_1
+PUL0084	beta-glucan	CBM6|GH10,CBM6|GH43_29,CBM6|CE1,CBM6|CBM91|GH43_10,CBM6|GH62,CBM6|GH43_29,CBM6|GH27,CBM6|GH59,CBM6|CE6|GH62,CBM32|GH95,CBM6|CE1,CBM6|GH30_8
+PUL0085	beta-glucan	CBM35|GH26,GH9,GH9
+PUL0086	pectin	PL10_1,CE8,PL11
+PUL0088	galactan	HTH_AraC|HTH_AraC|HTH_AraC,GH36,3.A.1.1.28,3.A.1.1.28,3.A.1.1.28,GH13_18,3.A.1.1.28,GH13_31
+PUL0091	host glycan	CE9,GH2,GH92,GH20,null,CBM32|GH20,GH2,CE20|CE3
+PUL0092	host glycan	null,CBM32|GH20,GH2,CE20|CE3,null,GH20,CBM93|GH33,8.A.46.1.4,1.B.14.6.1,null
+PUL0093	host glycan	2.A.1.14.14,null,PIG-L,null,HTH_AraC,null,2.A.6.2.37,null,null,null,null,3.A.1.128.2,1.C.105.2.12,null,HATPase_c,Trans_reg_C,CE9,GH2,GH92,GH20,null,GH20,GH2,CE20
+PUL0094	host glycan	null,null,null,null,null,3.A.1.106.15,null,null,GH171,HD,1.B.42.1.8,null,1.B.14.6.1,null,null,GH27,null,1.B.14.6.1,8.A.46.1.4,CBM93|GH33,GH20,null,CE20|CE3,GH2,GH20
+PUL0095	host glycan	null,1.B.42.1.8,null,1.B.14.6.1,null,null,GH27,null,null,1.B.14.6.1,8.A.46.1.4,CBM93|GH33,GH20,null,CE20|CE3,GH2,CBM32|GH20
+PUL0096	host glycan	1.B.14.6.1,8.A.46.1.4,CBM93|GH33,GH20,CE3,CE20|CE3,GH2,GH20,null,GH20,GH92,GH2,CE9,3.A.1.128.2,null,null,HTH_AraC|HTH_AraC,null,null,GH29,GH97,null
+PUL0097	host glycan	1.B.14.6.1,8.A.46.1.4,CBM93|GH33,GH20,CE3,CE20|CE3,GH2,GH20,null,GH20,GH92,GH2,CE9,3.A.1.128.2,null
+PUL0098	host glycan	8.A.46.1.4,1.B.14.6.1,CBM93|GH33,null,2.A.1.32.1,null,null,null,MarR,HTH_3,null,null
+PUL0099	beta-mannan	CBM23|CBM27|GH26,GH3,GH3
+PUL0100	chitin	null,GH4,HTH_AraC|HTH_AraC,4.A.3.2.1,4.A.3.2.1,4.A.3.2.1
+PUL0101	host glycan	CBM67|GH78,HTH_AraC|HTH_AraC,null,null,2.A.7.6.1,null,null,null,null,2.A.4.7.2,null,null,null,null,null,null,GH3,GH115,GH97
+PUL0102	host glycan	null,CE20,CE3,GH20,GH29,8.A.46.1.4,1.B.14.6.1,CBM93|GH33,null,2.A.1.32.1,null,null,null,MarR,HTH_3,null,null,null,null,9.B.2.1.5,null,CBM67|GH78,HTH_AraC|HTH_AraC,null,null
+PUL0103	host glycan	null,null,null,2.A.4.7.2,null,null,null,null,null,2.A.7.6.1,null,null,null,HTH_AraC|HTH_AraC,CBM67|GH78,null,9.B.2.1.5,null,null,null,null,HTH_3,MarR,null,null,null,2.A.1.32.1,null,CBM93|GH33,null,HTH_11
+PUL0104	host glycan	1.B.14.6.1,HTH_11,null,CBM93|GH33,null,2.A.1.32.1,null,null,null,MarR,HTH_3,null,null,null,null,9.B.2.1.5,null,CBM67|GH78,HTH_AraC|HTH_AraC,null,null,null,2.A.7.6.1,null,null,null,null,null,2.A.4.7.2,null,null,null,null
+PUL0105	host glycan	null,CBM93|GH33,null,2.A.1.32.1,null,null,null,MarR,HTH_3,null,null,null,null,9.B.2.1.5,null,CBM67|GH78,HTH_AraC|HTH_AraC,null,null,null,2.A.7.6.1,null,null,null,null,null,2.A.4.7.2,null,null,null,null,null,null,GH3,GH115,GH97
+PUL0106	host glycan	null,Pribosyltran,null,null,null,null,null,null,null,null,null,null,Trans_reg_C,null,1.B.14.6.1,null,CBM32|GH20,GH2,2.A.115.1.2,null,GH2,GH2
+PUL0107	host glycan	null,null,null,null,null,null,null,null,null,null,null,GerE,null,null,GH1,null,null,null,null,3.A.1.5.15,3.A.1.5.2,3.A.1.5.39,3.A.1.5.39,3.A.1.5.11,null,HTH_AraC|HTH_AraC,null
+PUL0108	host glycan	null,null,null,null,null,null,Trans_reg_C,HisKA,null,null,null,null,null,null,null,null,null,null,null,3.A.1.132.8,null,GH2,2.A.21.9.2,null,Sigma70_r2|Sigma70_r4_2,null,GH3
+PUL0109	host glycan	null,null,null,null,null,null,null,Trans_reg_C,HisKA,null,null,null,null,null,null,null,null,null,null,null,null,3.A.1.132.8,null,GH2,2.A.21.9.2,null,Sigma70_r2|Sigma70_r4_2,null
+PUL0111	galactan	HTH_AraC|HTH_AraC,GH4,2.A.2.1.1
+PUL0112	host glycan	9.B.156.3.1,null,1.C.39.4.5,Pribosyltran,null,null,null,null,null,null,null,null,null,null,null,Trans_reg_C,null,1.B.14.6.1,null,CBM32|GH20,GH2,2.A.115.1.2,null,GH2,GH2
+PUL0113	host glycan	null,null,null,null,null,null,null,null,GerE,null,GH1,null,null,null,null,3.A.1.5.15,3.A.1.5.41,3.A.1.5.39,3.A.1.5.39,3.A.1.5.11,null,HTH_AraC|HTH_AraC,HATPase_c
+PUL0114	arabinogalactan	CBM6|GH43_16,CBM6|GH10,CBM6|GH43_29,CBM6|CE1,CBM6|CBM91|GH43_10,CBM6|GH62,CBM6|GH43_29,CBM22|GH146,CBM6|GH27,CBM6|GH59,CBM6|GH2,CBM6|CE6|GH62,CBM32|CBM6|GH95,CBM6|GH30_8
+PUL0115	host glycan	CBM93|GH33,GH20,CE20|CE3,GH2,CBM32|GH20,GH20,GH2
+PUL0117	host glycan	GH92,GH130_2,null,GH163,null,null,GH18,8.A.46.2.1,1.B.14.6.13,null,1.B.14.6.13,8.A.46.2.2,GH18,null,1.B.14.6.13,8.A.46.2.1,GH18,null,null,GH20,FecR,GerE
+PUL0118	beta-glucan	GH3,GH158,GH16_3,Y_Y_Y,null,1.B.14.6.1,GerE
+PUL0120	host glycan	GerE,FecR,1.B.14.6.13,8.A.46.2.2,GH18,null
+PUL0122	galactan	GH42,3.A.1.5.13,GH2,GH36,null,null
+PUL0126	alginate	null,LacI,PL7_5,1.B.14.12.2,null,null,SKI,PL6|PL6_1
+PUL0127	alginate	GntR,CBM32|PL7_5,null,1.B.14.12.1,PL6_3,PL7_5,2.A.1.14.25,PL6|PL6_1,null,null,null,2.A.1.14.25
+PUL0129	beta-mannan	GH5_4,GH26,GH5_4,null,null,null,1.B.14.6.1,CE7,GH26,GH130_1,2.A.2.3.4,null
+PUL0132	beta-glucan	GH5_4,CBM4,null,null,1.B.14.6.1,null,1.B.14.6.1,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0135	pectin	CE12,1.B.14.12.1,null,GH28,null,null,GH105,GH105,CBM91|GH43_10,null,LacI,2.A.56.1.5,2.A.56.1.5,2.A.56.1.5,null,null,null,null,PfkB,CE8,PL1_2
+PUL0136	pectin	PfkB,null,null,null,null,2.A.56.1.5,2.A.56.1.5,2.A.56.1.5,LacI,null,CE8|PL1_5,null,PL1_2,null,null,null,null,GH105,GH105,null,null,GH28,null,null,1.B.14.12.2,CE12
+PUL0137	galactan	2.A.2.2.3,GH2,LacI
+PUL0138	galactan	null,GH36,3.A.1.1.28,3.A.1.1.28,3.A.1.1.3,0044258,GH36
+PUL0139	arabinogalactan	3.A.1.2.22,3.A.1.2.22,3.A.1.2.22,MarR,null,3.A.1.2.24,null,LacI,GH51_1,null,null,null
+PUL0140	xylan	null,GH43_12,LacI,SBP_bac_1,3.A.1.1.25,3.A.1.1.18,CBM91|GH43_11,CE20|CE20,null,CBM91|GH43_10,null
+PUL0141	alpha-glucan	LacI,null,GH13_18,2.A.1.2.93
+PUL0142	alpha-glucan	3.A.1.1.45,3.A.1.1.45,LacI,3.A.1.1.45,GH13_30
+PUL0144	chitin	GH35,SIS|SIS,3.A.1.5.6,3.A.1.5.6,3.A.1.5.6,3.A.1.5.6,3.A.1.5.6,GH1,null,null,CE14,GH18
+PUL0146	galactan	GH82,GH16_13,null,null,null,null,GH167,null,1.B.14.12.1,null,null,null,null,null,null,GntR,null,null,null,null,null,2.A.1.1.55,GntR
+PUL0147	galactan	GH167,GH16_17,null,null,null,null,null,null,GH82,GH16_13,null,null,null,null,null,2.A.1.1.55,null,null,null,null,null,null,GntR,GntR,1.B.14.12.2,HTH_AraC|HTH_AraC,GH16_17,null,null,GH150
+PUL0148	galactan	null,null,GH127,GH127,2.A.1.1.55,GH127,null,GH129,null,null,null,null,null,null,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0149	galactan	null,null,null,null,null,GH110,GH110,null,null,1.B.14.6.1
+PUL0150	alginate	null,PL6|PL6_1,PL17|PL17_2,null,2.A.1.14.25,PfkB,null,null,null,PL6_3,null,1.B.14.12.2,GerE,null
+PUL0151	alginate	null,PfkB,null,2.A.1.14.25,GntR,PL7,null,null,1.B.14.6.2,null,AraC_binding,PL17|PL17_2
+PUL0152	alginate	3.D.2.2.1,3.D.2.2.1,3.D.2.2.1,PfkB,2.A.1.14.25,PL6|PL6_1,GntR,null
+PUL0153	host glycan	null,GH1,4.A.3.1.3
+PUL0154	host glycan	4.A.3.1.1,4.A.3.1.3,GH1
+PUL0155	alginate	null,GntR,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10,PL15_1,null
+PUL0157	host glycan	4.A.3.1.1,null,4.A.3.1.3,GH1
+PUL0160	alpha-mannan	null,2.A.1.7.10,GH92,GH92,GH43_34,null,AA3,null,GH125,null,CBM32,8.A.46.1.1,1.B.14.6.1,GH92,null,GH92,null,null,null,null,null,null,null,null,GH92,GH76,LacI,null,null,null,null,GH2,null,GH92,2.A.1.7.16
+PUL0161	alpha-mannan	GH97,null,GH67,GH76,null,null,1.B.14.6.1,null,HTH_AraC,GH92,null,GH76,GH125,null,null,null,null,null,null,3.A.7.7.1,null,null,null,null,null,null
+PUL0162	alpha-mannan	null,1.B.14.6.1,null,null,null,GH92,null,null,null,GH99,9.B.14.1.10,null,null
+PUL0163	alpha-mannan	GH92,CBM32|GH38,GT32,GT32,null,null,null,GH130_3,GH125,GH76,null,GH92,HTH_AraC,null,1.B.14.6.1,null,null,null,GH76,null,null
+PUL0164	beta-mannan	CE2,CE20,GH3,GH5_7,GH26,null,GH130_1,2.A.21.3.8,GH26,HTH_AraC|HTH_AraC,GH5_2,1.B.14.6.1,null,CBM8,GH27,null,GH9,GH26,null
+PUL0165	beta-mannan	GH30,GH9,null,GH27,null,null,8.A.46.3.2,1.B.14.6.1,GH5_2,HTH_AraC|HTH_AraC,GH26,2.A.21.3.8,GH130_1,null,GH26,CE20
+PUL0166	alpha-glucan	GH13_10,null,8.A.46.1.1,1.B.14.6.1,LacI
+PUL0167	beta-mannan	null,null,2.A.2.3.6,GH130_1,GH36,GH26,GH26,null,null,1.B.14.6.1,HTH_AraC|HTH_AraC,null
+PUL0168	host glycan	null,null,GH2,null,null,null,null,HTH_6,8.A.5.1.6
+PUL0169	arabinogalactan	GH146,1.B.14.6.11,null,null,GH43_29,GH121,1.B.14.6.11,null,null
+PUL0171	host glycan	GerE,FecR,1.B.14.6.13,8.A.46.2.2,GH18,null,null
+PUL0174	alpha-glucan	CBM20|GH31_12,CBM35|GH31_7,Fe_dep_repress
+PUL0175	beta-mannan	GH130_1,null,GH5_7,GH27
+PUL0176	alpha-glucan	GH31_7,GH15,3.A.1.1.20,3.A.1.1.36,3.A.1.1.20,MarR
+PUL0178	beta-mannan	null,null,null,null,2.A.2.3.6,GH130_1,GH36,GH26,GH26,null,null,1.B.14.6.1,HTH_AraC|HTH_AraC,null
+PUL0179	beta-mannan	null,null,CE7,2.A.2.3.6,GH130_1,GH26,GH26,null,null,null,1.B.14.6.1,null,null,HTH_AraC|HTH_AraC,null
+PUL0180	beta-mannan	2.A.38.1.1,TrkA_C|TrkA_C,null,null,null,null,null,GH36,GH29,null,null,1.B.14.6.1,HTH_AraC|HTH_AraC,2.A.1.14.25,GH29,null,null,9.B.97.3.1,2.A.64.2.1
+PUL0186	beta-glucan	GH1,2.A.123.2.6,null,HTH_11|Mga,4.A.3.2.6,null,4.A.3.2.3
+PUL0187	beta-glucan	HTH_AraC|HTH_AraC,8.A.59.2.1,3.A.1.1.9,3.A.1.1.9,CBM4|CBM4|CBM4|CBM4|CBM54|CBM6|GH16_3|SLH,GH16_21,3.A.1.1.9
+PUL0189	pectin	GH95,null,GH140,CBM67|GH33|GH78,null,CE19,GH28,CBM67|GH78,GH43_18,null,PL1_2,null,null,null,1.B.14.6.1,null,GH92
+PUL0190	pectin	GH51_1,GH146,null,null,null,NUDIX,2.A.21.3.19,null,GH43_4,null,null,1.B.14.6.1,GH43_4,GH51_2,GH43_29
+PUL0191	pectin	GH105,CE8,null,CE12|CE8,AAA,HTH_AraC,null,null,1.B.14.6.1,PL1_2,PL1_2
+PUL0192	pectin	GH106,GH28,null,GH28,CE12,GH2,null,CBM32|GH43_18|GH43_34,GH42,GH28,null,null,1.B.14.6.1,null,null,1.B.14.6.1,null,1.B.14.6.1,null,PL11,PL26,CE12|CE12,GH105,PL11_1,GH105,null,HTH_AraC|HTH_AraC
+PUL0193	pectin	GH2,PL11,GH28,null,null,GH117|GH117,null,HTH_AraC,1.B.14.6.1,8.A.46.1.3,null,null,null,PL11,null,GH28,CE20|GH105,null,null,null,1.B.14.6.1,null,null,null,1.B.14.6.1,null,null,null,GH28,null
+PUL0194	host glycan	GH20,null,GH38,GH125,GH92,GH29
+PUL0195	beta-glucan	HTH_11,4.A.3.1.3,4.A.3.2.8,GH1,4.A.3.2.2
+PUL0196	host glycan	GH20,null,GntR,SIS|SIS,CE9,GH35,4.A.6.1.18,4.A.6.1.18,4.A.6.1.18,4.A.6.1.18
+PUL0197	alpha-glucan	GT35,GH77,LacI,3.A.1.1.27,3.A.1.1.27,3.A.1.1.27,3.A.1.1.27
+PUL0199	alginate	CBM16|CBM32|PL18,null,null,PL6,PL6,SBP_bac_3,null,null,null,PfkB,null,2.A.1.14.25,AraC_binding,PL17|PL17_2,PL6|PL6_1,PL7_5,GntR
+PUL0204	alpha-glucan	GH13_36,null,null,8.A.46.1.1,1.B.14.6.1,GH97,GH13_46
+PUL0205	alpha-glucan	GH31_14,GH31,GH66,null,8.A.46.1.5,1.B.14.6.1
+PUL0207	host glycan	PL12_1,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,GH88,4.A.6.1.14,null
+PUL0208	chitin	GH18,AA10|CBM5|CBM5,CBM5|CBM5|GH18
+PUL0209	galactan	LacI,1.B.3.1.1,GH42,GH53,3.A.1.1.2,3.A.1.1.2,3.A.1.1.2,3.A.1.1.4,null
+PUL0210	host glycan	PL8,null,null,null,PfkB,null,GH88,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,null,PL12_1
+PUL0211	host glycan	1.B.14.12.2,GH29,GH18,GH20,GH2,GH3,GH125,GH92,GH35
+PUL0212	galactan	3.A.3.2.21,GH2,9.B.36.1.3,LacI,SBP_bac_1,3.A.1.1.18,3.A.1.1.39,GH172
+PUL0213	galactan	2.A.2.2.3,GH2,LacI,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0214	galactan	LacI,GH42,GH35,3.A.1.1.39,3.A.1.1.20,SBP_bac_1,null,null,3.A.1.106.12
+PUL0215	beta-glucan	GH31_4,GH35,1.B.14.12.2,GH95
+PUL0216	alginate	AA2,null,PL5|PL7,LacI,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10,PL15_1
+PUL0217	beta-mannan	null,GH130_2,3.A.1.1.11,3.A.1.1.11,3.A.1.1.40,LacI,GH5_36
+PUL0218	arabinogalactan	null,GH51_1,GH146|GH97,null,null,null,NUDIX,2.A.21.3.19,null,GH43_4,null,null,1.B.14.6.2,null,1.B.14.6.1,null,null,HTH_AraC|HTH_AraC,GH43_4,GH43_29|GH51_2,null,AAA,null,null
+PUL0219	fructan	0037767,null,null,null,4.A.6.1.16,HTH_AraC|HTH_AraC,GH32
+PUL0220	beta-glucan	2.A.2.5.1,GH30_1,GH17,GH3,GH149,GH16_3,null,null,null,8.A.46.3.2,1.B.14.6.1
+PUL0221	beta-glucan	GH35,null,GH105,null,GH3,GH5_4,null,null,1.B.14.6.1,null
+PUL0222	beta-glucan	GH5_7,GH5_4,GH26,null,null,8.A.46.1.5,1.B.14.6.1
+PUL0224	beta-glucan	9.B.33.1.1,HTH_AraC|HTH_AraC,CBM6|GH43_16,CBM6|GH10,CBM6|GH43_29,CBM6|CE1,CBM6|CBM91|GH43_10,CBM6|GH62,CBM6|GH43_29,CBM22|GH146,CBM6|GH27,CBM6|GH59,CBM6|GH2,CBM6|CE6|GH62,CBM32|CBM6|GH95,CBM6|GH30_8
+PUL0225	galactan	HTH_8,GH16_16,GH117|GH117,GH2,GH2,null,null,null,2.A.1.7.1,null,null,null,null,null,GH50,GH105|GH154,null,null,null,GH16_12,null,null,GH86,GH86,null,null,null,1.B.14.6.1,HTH_AraC,null,null,GH29,GH16_14,null,1.B.14.6.1,GH2
+PUL0227	xylan	null,GH67,GH3,null,null,null,8.A.59.2.1,HTH_AraC,SBP_bac_1,3.A.1.1.7,3.A.1.1.41,CE4
+PUL0229	xylan	HTH_AraC|HTH_AraC,0040366,3.A.1.1.29,3.A.1.1.29,3.A.1.1.29,GH67,GH10,CBM91|GH43_12
+PUL0230	alpha-glucan	3.A.1.1.27,3.A.1.1.27,3.A.1.1.27,3.A.1.1.20,HTH_12,null,GH65,CBM34|GH13_20,GH13_31,null,LacI,null
+PUL0232	galactan	3.A.1.1.28,3.A.1.1.28,SBP_bac_1,MarR,GH36,null
+PUL0233	fructan	GH36,GH13_30,3.A.1.1.24,3.A.1.1.37,SBP_bac_1
+PUL0234	beta-glucan	GerE,1.B.14.6.1,8.A.46.1.3,null,GH16_3,GH3,GH16_3
+PUL0235	alginate	PL7_5,null,PL6|PL6_1,PL7_5,null,null,PL17|PL17_2,AraC_binding,1.B.14.6.1,null,null,PL7,PL7,GntR,2.A.1.14.25,null,PfkB,null,null,LacI
+PUL0236	alpha-glucan	null,null,null,GH13,GH13_46,GH65,null,2.A.2.6.3,LacI,1.B.14.6.1,null,null,GH13_7
+PUL0238	beta-mannan	4.A.3.2.6,4.A.3.2.8,4.A.3.2.8,GH1,GntR,null,null,GH26
+PUL0239	beta-glucan	GH26|GH5_4,null,null,null,null,1.B.14.6.1,HTH_AraC|HTH_AraC,null,2.A.2.3.4,GH130_1,GH26,CE7,CE20,GH36,GH3,GH5_7
+PUL0240	beta-glucan	GH31_3,GH5_4,GH26,null,null,null,1.B.14.6.1,GH9,Aminotran_1_2,null
+PUL0241	beta-glucan	null,null,1.B.14.6.2,GH5_4,HTH_AraC|HTH_AraC,GH36,GH36
+PUL0242	beta-glucan	GH31_3,GH5_4,GH26,null,null,null,null,1.B.14.6.1
+PUL0243	beta-glucan	HTH_AraC|HTH_AraC,GH5_4,GH5_38,null,GH94,2.A.2.3.4,1.B.14.6.2,8.A.46.2.2,null,null,null,GH36
+PUL0244	host glycan	null,CE20,GH20,CBM93|GH33,8.A.46.1.4,1.B.14.6.2,2.A.1.14.25,null,null
+PUL0245	host glycan	null,CBM47|CBM47|CBM47|GH98,GH95,4.A.6.1.9,4.A.6.1.9,4.A.6.1.9,4.A.6.1.9,null,null,null,HTH_DeoR
+PUL0246	host glycan	null,null,CBM51|CBM51|GH98,GH36,GH36,GH29,3.A.1.1.47,3.A.1.1.47,3.A.1.1.47,null,HTH_DeoR
+PUL0249	pectin	SBP_bac_1,3.A.1.1.11,3.A.1.1.11,GH105,HTH_AraC|HTH_AraC,CE12,null,9.B.28.1.5,PL11,PL11,CE12,GH42
+PUL0251	host glycan	null,CBM32,null,null,1.B.14.6.1,null,0037767|0038753
+PUL0252	host glycan	CBM32,null,null,1.B.14.6.1,CBM32|GH29,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0262	xylan	1.B.14.6.1,null,null,null,null,GH10,GH10,GH5_21,CE1,CE6|GH95,GH8,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0263	xylan	GH10,null,null,1.B.14.6.1,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0264	galactan	null,null,GH16_17,HTH_AraC|HTH_AraC,1.B.14.12.2,GntR,GntR,null,null,null,null,null,null,2.A.1.1.55,null,null,null,null,null,null,GH16_13,null,null,null,null,null,null,GH16_17,GH167
+PUL0266	host glycan	null,null,null,HTH_5,3.A.1.1.4,3.A.1.1.4,3.A.1.1.4,3.A.1.1.16,null,null,GH42,GH36,PfkB,null,null
+PUL0267	alpha-glucan	Pyr_redox_2,CBM48|GH13_9,null,null,GT5,GT35,GH13_39,null,null,null
+PUL0268	alpha-glucan	3.A.1.1.2,3.A.1.1.2,3.A.1.1.2,GH13_45,LacI
+PUL0269	chitin	3.A.1.1.16,null,CE14,null,GH3,3.A.1.1.41,3.A.1.1.7,SBP_bac_1,null,HTH_5,null,null,CBM5|GH18,CBM5,CBM5|GH18,CBM5|GH18
+PUL0271	beta-glucan	GH30_1,GH42,2.A.1.2.93,0043143
+PUL0273	galactan	3.A.1.1.44,GH42,3.A.1.1.48,3.A.1.1.48,LacI
+PUL0274	xylan	null,GH43_12,LacI,SBP_bac_1,3.A.1.1.7,3.A.1.1.18,CBM91|GH43_11,CE20|CE20,null,CBM91|GH43_10,null,HTH_IclR
+PUL0275	alpha-glucan	GH13_44,GH77,9.B.28.1.3,3.A.1.1.45,3.A.1.1.45,LacI,3.A.1.1.45,GH13_30
+PUL0276	alpha-glucan	GH13_31,null,null,GH36,3.A.1.1.28,3.A.1.1.28,3.A.1.1.3,null,GH36
+PUL0277	fructan	null,4.A.1.2.12,null,GH32,LacI
+PUL0278	fructan	GH32,3.A.1.1.9,3.A.1.1.29,3.A.1.1.10,LacI,HTH_Mga|Mga|PRD_Mga
+PUL0279	fructan	GH32,3.A.1.1.20,3.A.1.1.20,3.A.1.1.20,LacI,HTH_Mga|Mga|PRD_Mga
+PUL0282	galactan	1.B.52.2.1,LacI,3.A.1.1.2,3.A.1.1.2,3.A.1.1.2,GH42,CBM61|CBM61|GH53
+PUL0283	galactan	SBP_bac_1,3.A.1.1.48,3.A.1.1.48,GH42,LacI,CBM61|GH53
+PUL0285	galactan	null,LacI,3.A.1.1.48,3.A.1.1.48,GH42,3.A.1.1.34
+PUL0289	xylan	1.B.14.6.1,HTH_AraC|HTH_AraC,GH97,GH3,CBM91|GH43_10,GH146,GH115,CE1|CE6,null,CBM91|GH43_12,null,1.B.14.6.1
+PUL0291	host glycan	1.B.35.2.2,2.A.2.3.9,2.A.2.3.9,GH31_13,null,null,null,null,PfkB,HTH_DeoR
+PUL0292	chitin	CBM5,null,GH18,GH16,null,GH3,SIS|SIS,GntR,null,1.A.30.2.7,1.A.30.2.7,1.A.30.2.2,null,1.B.14.12.1
+PUL0294	xylan	null,null,GH120,null,GH43_12,CBM91|GH43_11,3.A.1.1.25,3.A.1.1.25,3.A.1.1.21,LacI,null,null
+PUL0295	arabinogalactan	2.A.3.1.3,null,null,GH43_22|GH43_34,GH43_22|GH43_26,GH43_27,GH43_22,GH43_22,9.B.28.1.3
+PUL0296	arabinogalactan	2.A.3.1.3,HTH_5,GH43_22,9.B.28.1.3
+PUL0297	galactan	SBP_bac_1,3.A.1.1.48,3.A.1.1.48,GH42,LacI,CBM61|GH53,null,null,null
+PUL0298	galactan	SBP_bac_1,3.A.1.1.48,3.A.1.1.48,GH42,LacI,2.A.2.2.3,null,null,null,null
+PUL0299	host glycan	null,LacI,3.A.1.1.48,3.A.1.1.48,SBP_bac_1,null,null,null,null,null,GH29,GH95,null
+PUL0300	xylan	null,null,3.A.1.1.36,3.A.1.1.36,SBP_bac_1,GH43_26,null,LacI,GH43_27,GH43_4,GH43_4,null,GH51_2,3.A.1.106.3
+PUL0302	arabinogalactan	GH51_1,GH146,null,null,null,null,NUDIX,2.A.21.3.19,null,null,null,null,GH43_4,null,1.B.14.6.1,null,1.B.14.6.1,null,HTH_AraC|HTH_AraC,GH43_4,GH51_2,GH43_29
+PUL0303	chitin	SBP_bac_1,null,3.A.1.1.18,3.A.1.1.12,null,CE9,SIS|SIS,GH179,null
+PUL0304	galactan	GH2,GH53,null,8.A.46.1.1,1.B.14.6.1,null,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0305	pectin	GH105,CE8,CE12|CE8,HTH_AraC,null,null,1.B.14.6.1,PL1_2,PL1_2,9.B.116.3.2,LytTR,PL1_2,null,1.B.14.6.1,null,GH28,HTH_AraC|HTH_AraC
+PUL0306	pectin	GH2,GH53,null,8.A.46.1.1,1.B.14.6.1,GH147,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0307	chitin	null,1.E.2.1.11,1.E.2.1.11,GH18,HTH_1,AA10
+PUL0309	arabinogalactan	SBP_bac_3,3.A.1.16.2,3.A.1.17.2,GH43_4,GH127,GH51_1,GH27,GH51_1,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10,GH146
+PUL0311	beta-glucan	GT2,4.D.3.1.6,GH8,1.B.55.3.1
+PUL0313	alginate	PL6|PL6_1,PL7_5,PL6|PL6_1
+PUL0314	beta-glucan	GH5_42,null,null,null,GT4,GT2
+PUL0315	galactan	1.B.14.6.1,null,null,GH16_16
+PUL0316	galactan	GH2,null,null,null,null,null,null,null,GH117|GH117,HTH_AraC|HTH_AraC,MarR,GerE,null,null,1.B.14.6.1
+PUL0317	galactan	null,null,GH16_16
+PUL0318	galactan	null,TetR_N,CBM16|GH16_17
+PUL0319	galactan	TPR_1|TPR_1,GH5_42,null,null
+PUL0320	beta-glucan	CBM3|PL11,CBM66|PL3_1,CBM66|PL9_1,HTH_AraC|HTH_AraC,CBM3|CBM3|GH10|GH48,null,CBM3|CBM3|GH44|GH5_8,CBM3|CBM3|GH48|GH74|GH74|GH74|GH74,null,null,null,GT39,CBM3|CBM3|CBM3|GH5_8|GH9,CBM3|CBM3|CBM3|GH5_1|GH5_8,CBM3|CBM3|CBM3|GH48|GH9,null,null,null,null
+PUL0321	beta-glucan	GH1,1.B.3.1.3,4.A.3.2.9,4.A.3.2.7,4.A.3.2.9,GntR
+PUL0322	beta-glucan	CBM3|PL11,CBM66|PL3_1,CBM66|PL9_1,CBM66|PL9_1,CBM66|PL9_1,HTH_AraC|HTH_AraC,CBM3|CBM3|GH48|GH74|GH74|GH74|GH74,null,null,null,GT39,CBM3|CBM3|CBM3|GH5_8|GH9,CBM22|CBM22|CBM3|CBM3|GH10|GH5_1,CBM3|GH10|GH12|GH48,CBM3|CBM3|GH44|GH5_8,CBM3|CBM3|CBM3|GH48|GH9,null,null,null
+PUL0323	galactan	GH53,GH42,3.A.1.1.2,3.A.1.1.2,3.A.1.1.2,LacI
+PUL0325	beta-glucan	HTH_7,1.B.14.6.1,null,GH30_3,null,GH3
+PUL0326	beta-glucan	null,null,null,GH73,null,null,null,Peptidase_M23,null,null,null,9.B.154.1.2,null
+PUL0327	alpha-glucan	GH13_31,CBM34|GH13_20,null,3.A.1.1.27,3.A.1.1.27,3.A.1.1.27
+PUL0328	xylan	null,GH127,GH43,null,GH43_26,GH2,GH5_13,null,null,1.B.14.6.1
+PUL0329	xylan	CBM91|GH43_10,CBM91|GH43_12,null,CE20|CE20,GH43_1,1.B.14.6.1,null,null,null,null,null,null,null,LacI,null,GH3,GH67,null,null,GH10,GH115,CE15,null,null,2.A.21.3.19
+PUL0330	pectin	1.B.14.6.1,8.A.46.1.3,null,CE8,PL9_1,null,null,null,null,null,PfkB,null,2.A.56.1.5,2.A.56.1.5,2.A.56.1.5,null,null,null,LacI,GH28,null,GH105,CBM91|GH43_10,GH28|PL9_1,CE12,CE8,CE12,PL10_1
+PUL0331	beta-glucan	4.A.3.2.8,4.A.3.2.6,GH1,Glucokinase,4.A.3.2.7,LacI
+PUL0332	beta-glucan	GH5_2,GH5_7,CE7,HTH_AraC|HTH_AraC,GH2,GH94,8.A.5.1.3,GH97,null,null,null,NTP_transf_2,null,null,8.A.46.1.1,1.B.14.6.1,GH127,null,GH127
+PUL0333	beta-glucan	null,null,PALP,null,null,null,null,null,9.B.27.3.1,null,null,3.A.1.15.15,null,GH9,null,null,1.B.14.6.1,GH31_3,HTH_AraC|HTH_AraC,GH9,GH30,null
+PUL0334	beta-glucan	GH9,null,null,1.B.14.6.1,GH31_3,HTH_AraC|HTH_AraC,GH9,GH30,null,GH9,CE20,ATPase_2,null,null,null,CE4,null,HATPase_c,GerE,null,null,null,null
+PUL0335	xylan	null,HTH_8,null,Glyoxalase,3.B.1.1.2,null,null,3.B.1.1.2,TPR_1|TPR_2,GH13_46,null,null,null,null,null,null,null,Pribosyltran,HTH_AraC,Fer4,GH97,null,1.A.43.1.1,null,null,GH3,GH158,GH16_3,null,null,null
+PUL0336	xylan	1.A.43.1.1,null,null,GH3,GH158,GH16_3,null,null,1.B.14.6.1,GerE,null,GT2,null,null,2.A.107.1.2,null,2.A.7.34.3,null,TPR_2,null,null,null,null,HTH_AraC|HTH_AraC,2.A.1.36.3
+PUL0337	xylan	null,Aminotran_1_2,null,GerE,null,2.A.35.1.6,2.A.1.36.3,HTH_AraC|HTH_AraC,null,null,null,null,TPR_2,null,2.A.7.34.3,null,2.A.107.1.2,null,null,GT2,null,GerE,1.B.14.6.1,null,null,GH16_3,GH158,GH3,null
+PUL0338	xylan	2.A.1.36.3,HTH_AraC|HTH_AraC,null,null,null,null,TPR_2,null,2.A.7.34.3,null,2.A.107.1.2,null,null,GT2,null,GerE,1.B.14.6.1,null,null,GH16_3,GH158,GH3,null,null,1.A.43.1.1,null,GH97,Fer4,HTH_AraC,Pribosyltran,null,null,null,null
+PUL0339	xylan	null,null,null,null,null,null,null,GH97,1.A.43.1.13,null,GH3,null,GH16_3,null,null,1.B.14.6.1,null,null,0038753,GH20,Pyr_redox_2,null,3.A.12.1.1,0043669
+PUL0340	beta-glucan	HTH_psq,GH5_2,3.A.3.5.15,HMA,null,Aminotran_1_2,HTH_3,null,null,null,null,null,Trans_reg_C,HATPase_c|HisKA,null,MerR,null,null,null,null,null,null,null,Sigma70_r4_2,HTH_3,HTH_3,HTH_3,null,null,null,null,null,null,null,null,null,null
+PUL0341	beta-glucan	GH32,GH91,3.A.1.1.25,3.A.1.1.37,SBP_bac_1,LacI,3.A.1.135.7,null,null,null,0039384,null,2.A.115.2.14,HTH_psq,GH5_2,3.A.3.5.15,HMA,null,3.A.7.17.1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null
+PUL0342	xylan	CE1|GH10,GH95,GH3,SBP_bac_1,HTH_AraC|HTH_AraC
+PUL0343	beta-glucan	null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,3.A.7.17.1,null,null,HMA,3.A.3.5.15,GH5_2,HTH_psq,2.A.115.2.14,null,0039384,null,null,null,3.A.1.135.7,LacI,SBP_bac_1,3.A.1.1.37,3.A.1.1.25
+PUL0344	chitin	GH18|GH18,GH20,PIG-L,8.A.46.2.1,1.B.14.6.13,GH18,8.A.46.2.2,1.B.14.6.2,null,LytTR,2.A.1.7.2
+PUL0345	xylan	HTH_AraC|HTH_AraC,1.B.14.6.1,null,null,GH10,null,GH35,CE20|CE20,2.A.2.3.4,CBM91|GH10|GH43_12,GH43_1,null,GH67,null,null,HTH_AraC|HTH_AraC,null,GH8,CE6|GH95,CE1,GH5_21,null,GH10,null,null,null,null,1.B.14.6.1,null,CE20|CE20,GH115
+PUL0346	xylan	GH43_29,HTH_AraC|HTH_AraC,null,null,null,null,null,1.B.14.6.1,CBM91|GH43_12,GH43_1,GH10,null,2.A.2.3.4,null,GH16_3
+PUL0347	alpha-glucan	null,null,null,null,HTH_AraC|HTH_AraC,null,2.A.1.18.1,MarR,Glyoxalase,2.A.1.18.2,null,GH13_11,null
+PUL0348	host glycan	CBM93|GH33,GH20,null,CE20|CE3,GH2,CBM32|GH20,null,GH20,GH92,GH2,1.B.14.6.1,null,GH2
+PUL0349	alpha-glucan	GH4,GntR,4.A.1.1.16
+PUL0351	alpha-glucan	2.A.1.5.3,PfkB,GH32,LacI
+PUL0352	host glycan	GerE,FecR,1.B.14.6.1,null,GH20,null
+PUL0354	host glycan	GH93,null,1.B.14.6.1,GH43_31,null,HTH_AraC|HTH_AraC,GH43_31,GH182
+PUL0356	host glycan	null,GerE,FecR,1.B.14.6.13,8.A.46.2.2,GH18,null,null,null
+PUL0357	host glycan	CBM32,null,1.B.14.6.1
+PUL0361	alpha-glucan	GH13_36,3.A.1.1.22,3.A.1.1.22,3.A.1.1.22,GH13_20,GH4
+PUL0362	alpha-glucan	LacI,2.A.2.6.3,null,GH13_4
+PUL0363	pectin	1.B.14.12.2,CE8,PL10_1
+PUL0364	xylan	GH10,GH2,null,GH10,2.A.1.14.25,null,2.A.2.3.6,GH43_1
+PUL0365	alpha-glucan	LacI,GH13_2,2.A.2.6.3,GH78,GH97,1.B.14.12.1,null,GH13_23
+PUL0366	host glycan	HTH_DeoR,null,4.A.6.1.4,4.A.6.1.4,4.A.6.1.4,4.A.6.1.16,CE9,SIS|SIS,null,4.A.6.1.5,4.A.6.1.5,4.A.6.1.5,null
+PUL0367	galactan	GH42,3.A.1.1.48,3.A.1.1.48
+PUL0368	host glycan	2.A.2.2.3,0039939,GH2,GH95,GH29,null,null,null,null,9.B.28.1.10,3.A.1.1.10,3.A.1.1.10,SBP_bac_1,3.A.1.1.10,3.A.1.1.10,SBP_bac_1,GH33,null,SBP_bac_1,SBP_bac_1,SBP_bac_1,null,SBP_bac_1,GH20,null,SBP_bac_1,null,3.A.1.1.36,3.A.1.1.4,3.A.1.1.22
+PUL0370	beta-glucan	null,null,null,GH1,4.A.1.2.5
+PUL0371	alpha-glucan	CBM34|GH13_20,CBM20|GH13_2,3.A.1.1.16,3.A.1.1.16,3.A.1.1.16
+PUL0373	alpha-glucan	LacI,GH32,4.A.1.2.1,1.B.3.1.2,PfkB
+PUL0374	galactan	LacI,GH36,2.A.1.5.4
+PUL0376	host glycan	1.B.14.6.1,null,1.B.14.6.2,null,null,null,GH16_3,GH18,HTH_AraC|HTH_AraC
+PUL0377	host glycan	PL8_2,null,null,0043935,PL29,null,null,8.A.46.1.3,1.B.14.6.1,null,HTH_AraC,null,null,2.A.6.2.25,2.A.6.2.22,8.A.1.6.3,GH2,null,null,null,null,null,1.B.14.6.1,null,GH88,null,PL8_2
+PUL0380	host glycan	1.B.14.6.13,8.A.46.2.2,null,null,GH18,null,null,GH92,GH92,FecR,GerE,GH92
+PUL0381	chitin	CE4,4.A.3.2.6,4.A.3.2.6,4.A.3.2.6,GH4,null
+PUL0382	host glycan	null,GH2,2.A.115.1.1,GH109,CBM32,CBM32,null,1.B.14.6.1,FecR,null,HTH_11
+PUL0383	host glycan	GerE,FecR,1.B.14.6.1,null,GH89
+PUL0384	host glycan	PL15_2,2.A.1.7.18,null,null,null,PL12_2,GH88,8.A.46.1.3,1.B.14.6.1,null,PL12_2,HTH_AraC|HTH_AraC
+PUL0385	beta-glucan	GH48,GH8,CBM3|GH9,CBM4|GH9,null,GH9,CBM3|GH9,GH5_17,GH9,null,PL11,GH5_1
+PUL0387	host glycan	1.B.14.12.2,null,CE9,SIS|SIS,LacI,2.A.1.7.9,GntR
+PUL0390	xylan	GH67,3.A.1.5.29,3.A.1.5.29,3.A.1.5.29,3.A.1.5.29,3.A.1.5.29,CBM22|CBM22|CBM9|CBM9|GH10,CBM22,null,null,HTH_11,null,PfkB,null,null,GH10,3.A.1.5.13,3.A.1.5.13,3.A.1.5.13,3.A.1.5.13,3.A.1.5.13,GH3,CE7,3.A.1.14.8
+PUL0392	xylan	null,null,1.B.14.6.1,GerE,GH67,2.A.2.3.6,CE20|CE20,GH13_14
+PUL0393	galactan	null,null,CBM6|CBM6|GH86|GH86,GH82|GH82,1.B.14.12.2,PfkB,null,null,1.B.14.12.1,CBM6|GH16_16
+PUL0394	fructan	LacI,3.A.1.1.10,3.A.1.1.29,null,GH32,PfkB
+PUL0395	arabinogalactan	3.A.1.2.20,8.A.59.2.1,HTH_AraC|HTH_AraC,3.A.1.2.5,null,null,3.A.1.2.5,3.A.1.2.5,GntR,null,null,null,null,GH43_5,SBP_bac_1,3.A.1.1.20,3.A.1.1.36,GH43_4,GH51_1,GH51_1,null,null,null,null,GH127
+PUL0396	host glycan	GntR,4.A.1.1.15,4.A.1.1.15,1.B.1.4.2,CE9,SIS|SIS,null
+PUL0397	host glycan	1.B.14.6.13,8.A.46.2.2,GH18,null,null
+PUL0398	host glycan	null,CBM32,CBM32,null,null,1.B.14.6.1,GH2,null,null
+PUL0399	galactan	null,null,null,null,TetR_N,GH42,2.A.2.2.2,null,LacI,GH2,null,null
+PUL0400	alginate	null,null,null,PL6|PL6_1,PL17|PL17_2,AraC_binding,2.A.1.14.25,PfkB,null,GntR,CBM32|PL7_5,1.B.14.12.1,PL6_3,PL7_5
+PUL0401	beta-glucan	GH16_3,1.B.14.12.2,9.B.34.1.3,2.A.35.1.1,GH3,2.A.1.7.2,GH1,LacI,2.A.1.1.3
+PUL0402	xylan	CBM91|GH43_11,2.A.2.3.2,null,null,null,HTH_AraC|HTH_AraC
+PUL0403	beta-glucan	1.B.14.12.1,GH1,2.A.2.3.5,LacI
+PUL0404	pectin	null,null,null,2.A.56.1.5,2.A.56.1.5,2.A.56.1.5,LacI,null,null,null,null,PfkB,CE12,null,1.B.14.12.2,GH105,GH28,CE8
+PUL0405	pectin	TrmB,PL1_2,null,PL1_5|PL1_5
+PUL0406	beta-glucan	null,3.A.1.147.9,null,null,LacI,GH16_3,GH3,GH18,1.E.19.1.7,null,null,null,null,null,HTH_5,3.A.3.6.10,9.B.105.1.5,null,null,null,null
+PUL0407	host glycan	null,4.A.3.1.3,GH1,4.A.3.1.3
+PUL0408	beta-mannan	GH26,GH130_1,2.A.2.3.6,null
+PUL0413	beta-glucan	3.A.1.1.10,GH1,3.A.1.1.10,3.A.1.1.29,null,null,null,null,null,null,null,AAA,8.A.59.4.1,null,3.A.12.1.1,null,null,GH44,null,null,null,1.C.39.4.5,null,2.A.21.9.2,null,null,null,null,null,null,null
+PUL0414	xylan	null,null,null,null,null,null,GH10,0044258,AAA,null,null,null,null,null,3.A.1.1.9,3.A.1.1.29,3.A.1.1.10,GH1,GH10,GH10,GH10,null,null,ATPase_2,GH94,null,null,Fer4
+PUL0415	xylan	8.A.46.1.1,1.B.14.6.1,GH20,CBM32|GH20
+PUL0416	pectin	null,null,2.A.1.1.55,null,1.B.14.6.2,null,null,null,null,null,CE20,null
+PUL0417	pectin	null,CE20,null,null,null,null,null,null,1.B.14.6.1,null,2.A.1.1.55,2.A.1.1.120,null
+PUL0418	pectin	1.B.14.6.1,null,null,null,null,CE1,CE1,null,null
+PUL0419	pectin	GH5_2,1.B.14.6.1,null,null,GH5_5,GH2,GH5_5,GH140,GH130_1,2.A.2.3.6,CBM67|GH78
+PUL0420	pectin	GH144,GH3,null,1.B.14.6.1
+PUL0421	alpha-glucan	GH13_10,null,null,8.A.46.1.1,1.B.14.6.1,GH97,GH13_46
+PUL0422	host glycan	1.B.14.6.13,8.A.46.2.2,GH18,null
+PUL0423	beta-glucan	GH94,GH1,null
+PUL0424	host glycan	null,null,null,GH18,8.A.46.2.1,1.B.14.6.13,null,null,null,1.B.14.6.13,8.A.46.2.2,GH18,null,null,GH163,null,GH130_2,GH92
+PUL0425	fructan	null,PfkB,2.A.1.7.17,null,GH32,GH91,GH91,null,1.B.14.6.1,null,GH32
+PUL0426	host glycan	null,GH18,null,null,8.A.46.2.2,1.B.14.6.13,null,null,GH18,null,GH92,GH92,FecR
+PUL0427	pectin	GH53,null,8.A.46.1.1,1.B.14.6.1,null,GH147
+PUL0434	beta-mannan	CBM4|GH9,null,GH9,GH5_17,CBM4|GH9,CBM4,null,2.A.69.4.5
+PUL0435	beta-glucan	GH43_34,GerE,FecR,1.B.14.6.13,8.A.46.2.2,GH30_1,GH30_3,GH16_3,null,null,1.B.14.6.1,FecR,0043095
+PUL0436	beta-mannan	GH65,null,GH13_46,null,8.A.46.1.1,1.B.14.6.1,LacI,CBM32|CBM32
+PUL0437	beta-mannan	null,GH51_5,null,null,1.B.14.6.1,HTH_AraC|HTH_AraC
+PUL0438	beta-mannan	1.B.14.6.1,8.A.46.1.3,GH89,DUF24,CE1,GH158|GH26|GT2,GH158
+PUL0439	beta-mannan	GH33,8.A.46.2.2,1.B.14.6.2,FecR
+PUL0440	beta-mannan	GH2,null,1.B.14.6.1,HTH_AraC|Mga,GH76
+PUL0441	beta-mannan	null,1.B.14.6.13,FecR,GerE,GH130_3,CBM13|GH43_26
+PUL0442	beta-mannan	CBM5|GH18|GH18,null,CBM6|GH18,CBM6|GH16_3,null,GerE,FecR,1.B.14.6.2,null
+PUL0443	beta-mannan	CBM92|GH16_3,GerE,Sigma70_r2|Sigma70_r4_2,FecR,1.B.14.6.1,8.A.46.1.5,null,CBM32|GH16_3,CBM6|CBM6
+PUL0444	beta-mannan	GH31_4,1.B.14.6.1,null,null,null,GH19_2
+PUL0445	alginate	PL5|PL7,LacI,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10,PL15_1
+PUL0454	alpha-glucan	CBM41|CBM41|GH13_13,null,null,3.A.1.141.1,null,null,GT5,null,NUDIX,GT5,null,GH77,PfkB|PfkB,null,null,null,null,null,null,null,CBM41|CBM41|GH13_13,CBM20|GH13_2
+PUL0455	alpha-glucan	2.A.1.2.93,GH13_18,LacI
+PUL0457	xylan	null,null,CBM91|GH43_11,2.A.2.3.2,2.A.1.1.41,null,null
+PUL0458	galactan	GH16_17,null,null,null,null,null,null,null,HTH_1,null,null,2.A.1.1.55,null,null,null,GntR,null,null,null,null,CBM16|CBM16|GH16_13,1.B.52.2.1,null,TrmB,null,GH16_3,2.A.21.3.7,null,null,null,null,null,null,null,null,null,GH16_17,GH16_13,null,GH16_13,null,null,GH167,GH82,GH82,GntR
+PUL0459	galactan	GH2,2.A.21.3.2,null,null,3.D.1.9.2,null,GH96,GH96,null,null,2.A.1.1.55,GH50,GH50,null,GH29,null,SBP_bac_1,TrmB,null,null,null,null,null,null,null,null,null,null,null,1.B.14.12.1,null,GH50,1.B.14.12.2,null,null,null,GH86,null,3.A.1.2.15,3.A.1.2.14,3.A.1.2.23,3.A.1.2.25,null,PfkB,GH117|GH117
+PUL0460	galactan	GH2,GH29,null,PfkB,GH63,null,2.A.21.5.1,null,Sigma70_r4,null,null,null,0035607,HTH_AraC|HTH_AraC,CE2,1.B.14.12.1,null,null,TrmB,CBM6|GH86|GH86,null,GntR,GH50
+PUL0463	host glycan	Fe_dep_repress,null,null,2.A.1.1.55,null,GH89,1.B.14.6.1,null,null,null,null,null,CE2
+PUL0464	host glycan	null,CE20,null,null,null,null,1.B.14.6.2,null,2.A.1.1.3,CBM93|GH33,GH20,CE20,GH2,CBM32|GH20,GH20,GH2
+PUL0465	host glycan	GerE,FecR,1.B.14.6.13,8.A.46.2.2,null,null,GH18,GH18
+PUL0466	arabinogalactan	GH51_1,3.A.1.1.34,3.A.1.1.34,3.A.1.1.34,null,null,null,null,null
+PUL0467	host glycan	1.A.23.4.5,null,CBM32|GH29,GH2,GH20,null,null,null,1.B.14.6.1,GH18,null,null,HTH_11|HTH_AraC,null
+PUL0468	host glycan	null,TPR_1|TPR_2|TPR_2,null,Peptidase_M23,HTH_AraC|HTH_AraC,null,GH43_26,null,null,GH109,null,GH177,null,null,1.B.14.6.1,null,null,null,null,null,null,null,1.B.14.6.1,null,null,null,null,null,null,ATPase_2,null,null,1.B.14.6.1,null,null,null,null,null,null,null,GH76,null,null,null,1.B.14.6.1,null,null
+PUL0470	host glycan	GerE,FecR,1.B.14.6.13,1.B.14.6.13,8.A.46.2.1,GH18,null
+PUL0471	host glycan	HTH_AraC|HTH_AraC,1.B.14.6.1,null,CBM32,null,GH92,GH92,null,GH92
+PUL0472	host glycan	null,GerE,null,GH38,GH92,GH2,null,CBM67|GH78,CE1,null,null,null,1.B.14.6.1,null,null,null,null,null,null,null,null,1.B.14.6.1,CE20|CE20,GH92,GH92,GH130_3,GH43_8,null
+PUL0473	alpha-glucan	CBM26|GH13,GH97,GH13,null,8.A.46.1.5,1.B.14.6.1,FecR,GerE
+PUL0474	xylan	GerE,1.B.14.6.1,8.A.46.1.5,GH30_1,GH30_1,GH3,null,GH30_3,GH3
+PUL0475	beta-glucan	null,LacI,3.A.1.1.23,3.A.1.1.23,3.A.1.1.23,GH1,CBM2|GH18
+PUL0476	pectin	HTH_11|HTH_AraC,1.B.14.6.1,null,GH5_13,GH43_18,GH2,GH43_26,null,GH43_31,CBM32|CBM32|GH29,PIG-L
+PUL0477	beta-glucan	GerE,1.B.14.6.1,8.A.46.1.3,null,GH16_3,GH16_3
+PUL0478	alpha-mannan	LacI,1.B.14.6.2,8.A.46.2.2,GH2,GH92,GH92,GH125,null
+PUL0479	pectin	GH43_19|GH43_34,GH27,GH2,GH95,GH51_2,GH28,GH28,2.A.21.3.2,null,GH2,null,HTH_AraC,null,null,null,GH92,GH92,null,1.B.14.6.1,GH89
+PUL0480	xylan	GH3,HTH_AraC|HTH_AraC,1.B.14.6.1,null,null,GH10,GH16,GH8,2.A.2.3.6
+PUL0482	pectin	CBM67|GH78,null,GH142,GH95,CE19,CBM67|GH78,GH143,GH43_18,GH28,GH140,PL29,PL1_2,null,PL1_2,null,1.B.14.6.1,CE8,GH127,PL1_2,GH139,CE20,GH106,GH2,GH137,null,GH78,HTH_AraC|HTH_AraC
+PUL0483	pectin	GH2,CE12|CE12,null,GH28,null,null,GH117,CE20,null,1.B.14.6.1,GH106,GH105
+PUL0484	pectin	CE12,GH28,CE8|PL10_1,CBM91|GH43_10,GH105,GH105,GH105,null,8.A.46.1.6,1.B.14.6.1,GH28,LacI
+PUL0485	alpha-glucan	GH65,GH97,GH31,GH66,null,8.A.46.1.3,1.B.14.6.1,TPR_2,CBM13|GH27
+PUL0488	beta-mannan	GH5_2,GH27,null,null,null,1.B.14.6.1,HTH_AraC|HTH_AraC,GH26,2.A.2.3.6,GH130_1,null,GH26,GH5_7,GH97
+PUL0497	chitin	GH18,AA10|CBM5,CBM5|GH18
+PUL0508	xylan	LacI,3.A.1.1.21,3.A.1.1.21,3.A.1.1.44,GH3
+PUL0519	alpha-glucan	GT35,GH77,3.A.1.1.26,3.A.1.1.26,3.A.1.1.26,null,LacI
+PUL0526	beta-glucan	HTH_7,1.B.14.6.1,null,GH30_3,Y_Y_Y,GH3
+PUL0527	beta-glucan	null,HATPase_c,null,9.B.174.1.1,GH3,GH2,GH31_4,HTH_AraC|HTH_AraC,GH9,null,null,1.B.14.6.1,GH5_4,CBM91|GH43_12,CBM91|GH43_12,GH3
+PUL0528	beta-glucan	GH3,HTH_AraC|HTH_AraC,GH16_3,1.B.14.6.2,8.A.46.2.1,null,GH3
+PUL0529	pectin	GH105,CE8,CE12|CE8,HTH_AraC,PL1_2,PL1_2,PL1_2,CE8,null,null,1.B.14.6.1,9.B.116.3.2,LytTR,PL1_2,null,null,PL1_2,1.B.14.6.1,8.A.46.1.3,null,null,CE8,GH28,GH3,CBM91|GH43_10,null,HTH_AraC|HTH_AraC
+PUL0531	chitin	4.A.3.2.5,4.A.3.2.5,GH1,HTH_AraC|HTH_AraC,null
+PUL0532	arabinogalactan	null,GH51_2,GH43_4,HTH_AraC|HTH_AraC,1.B.14.6.1,null,null,GH43_4,null,2.A.21.3.19,NUDIX,null,null,null,GH146,GH51_1,null
+PUL0533	xylan	HTH_AraC|HTH_AraC,GH115,1.B.14.6.1,null,1.B.14.6.1,null,null,GH10,GH30_8
+PUL0534	pectin	GH133,GH13_10,null,null,8.A.46.1.1,1.B.14.6.1,GH2,GH53,GH147
+PUL0535	arabinogalactan	GH16_3|GH43_24,GH16_3,CBM32,null,1.B.14.6.1,null,1.B.14.6.1,null,HTH_AraC
+PUL0536	host glycan	HTH_AraC|HTH_AraC,GH2,null,null,null,1.B.14.6.1
+PUL0537	beta-glucan	GH3,GH3,null,1.B.14.6.1,null,GH157,HTH_AraC
+PUL0538	beta-mannan	null,null,2.A.2.3.5,GH130_1,GH26,GH26|GH26,null,null,null,1.B.14.6.1,GH5_2,GH5_7,CE7,HTH_AraC|HTH_AraC,GH3
+PUL0539	pectin	PL1_2,null,null,1.B.14.6.1,null,GH28,HTH_AraC|HTH_AraC,GH105,null,2.A.7.6.1,null,null,GH28,PL11,GH106,CE20|GH105
+PUL0540	alpha-glucan	GH97,GH13,GH13,null,TPR_2,1.B.14.6.1
+PUL0541	host glycan	HTH_AraC,null,1.B.14.6.1,8.A.46.1.3,PL8_2
+PUL0542	xylan	8.A.59.2.1,HTH_AraC|HTH_AraC,SBP_bac_1,3.A.1.1.18,3.A.1.1.41,null,CE4,GH52,GH10,null,3.A.1.1.9,3.A.1.1.9,GH67,GH39,PfkB,null,GntR,null,null,null,9.B.28.1.5,null,null,AAA,GH10,null,null,CBM91|GH43_11,null,null
+PUL0543	beta-glucan	GH30_3,null,1.B.14.6.1,null,CBM57|GH2,GH88|PL38
+PUL0545	xylan	HTH_AraC,CBM6|GH43_2,GH3,GH43_17,GH9,null,1.B.14.6.1,GH43_7|GH43_7,null,CE1
+PUL0546	arabinogalactan	null,HTH_AraC|HTH_AraC,CBM13,GH2,1.B.14.6.1,null,CBM32,GH30_4,GH51_2
+PUL0547	beta-mannan	HTH_AraC|HTH_AraC,2.A.21.3.19,GH130_5,1.B.14.6.1,8.A.46.1.4,null,GH173,GH173,GH26,GH2,GH3
+PUL0548	pectin	GH28,GH92,GH92,null,1.B.14.6.1,FecR,GerE
+PUL0549	pectin	HTH_AraC,GH140,null,null,8.A.46.1.2,1.B.14.6.1
+PUL0550	host glycan	PL1_2,CE8,1.B.14.6.1,null,null,GH3,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0551	beta-glucan	1.B.14.6.1,null,null,GH16_3,null,GH3
+PUL0552	arabinogalactan	1.B.14.6.1,null,PL1_2,null,GH43_18,GH142|GH143,CBM67|GH78
+PUL0553	xylan	CBM91|GH43_10,GH3,null,CBM91|GH43_12,GH31_4,GH97,CBM6|GH43_29,CBM91|GH43_12,1.B.14.6.1,null,null,null,null,GH10,null,GH5_21,CE1|CE6,CBM6|GH43_29,HTH_AraC|HTH_AraC,GH95,GH115,null
+PUL0554	alpha-glucan	1.B.14.6.1,8.A.46.1.5,null,GH66,GH31,GH97
+PUL0555	host glycan	GH154,GH2,GH20,null,GH88,PL33_1,TPR_1,1.B.14.6.1,HTH_AraC|HTH_AraC
+PUL0556	host glycan	GH97,GerE,FecR,1.B.14.6.13,8.A.46.2.1,GH18,null,null
+PUL0558	pectin	HTH_AraC,null,GH2,GH139,CE20,GH106,null,3.A.3.4.1,HATPase_c|HisKA,Trans_reg_C,null,GH2,GH2,HATPase_c|HisKA,HTH_AraC,CBM57|CBM97|GH137|GH2,GH138,2.A.21.9.2,null,null,GH78,GH141,GH127,null,null,Nitroreductase,null,null,null,GH95,GH105,GH140,CBM67|GH33|GH78,null,null,null,CE19,GH28,CBM67|GH78,GH142|GH143,GH43_18,null,PL1_2,null,1.B.14.6.1,null,null,null,1.B.14.6.2,null
+PUL0559	pectin	CBM32|GH43_34,CBM91|GH43_10,GH97,GH29,null,HTH_AraC|HTH_AraC,null,null,1.B.14.6.1,null,null,null
+PUL0560	arabinogalactan	null,PL27,GH43_24,GH43_24,null,HTH_AraC|HTH_AraC,null,null,null,null,1.B.14.6.1,null,null,null,null,null,null,null,null,null,null,null,null,1.A.30.2.9,null,null,null,null,GH35,null
+PUL0561	galactan	null,2.A.2.2.1,GH36,null,GH2
+PUL0563	arabinogalactan	GH127,GH43_34,null,GH154,HTH_AraC,null,1.B.14.6.1,null,null,GH16_3|GH43_24,null,GH43_24,PL42,GH105,null
+PUL0564	pectin	GH106,GH28,null,null,GH28,CE12,GH2,GH42|GH43_18,GH28,CE4,GH28,GH2,GH27,null,null,GH35,null,null,null,1.B.14.6.1,8.A.46.1.4,null,null,1.B.14.6.2,null,PL9,null,PL26,CE12|CE12,GH105,PL11_1,GH105,null,HTH_AraC|HTH_AraC,CE4,CE6,GH2,HTH_AraC,PL9_1
+PUL0565	beta-mannan	null,2.A.2.3.6,GH130_1,GH36,GH26,GH26,null,null,1.B.14.6.1,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0568	alpha-glucan	PfkB,GH32,LacI,4.A.1.2.1
+PUL0569	fructan	GH68_1,GH32,2.A.3.11.1,TetR_N
+PUL0570	beta-glucan	4.A.1.2.5,GH1,null
+PUL0571	chitin	null,null,4.A.3.2.7,4.A.3.2.1,4.A.3.2.1,HTH_AraC|HTH_AraC,GH4,null
+PUL0572	alginate	AraC_binding,null,null,2.A.50.2.1,PL5_1,null,null,1.B.13.1.1,null,null,GT2,null
+PUL0573	beta-glucan	3.A.1.1.23,3.A.1.1.23,3.A.1.1.23,GH1,LacI
+PUL0574	alpha-mannan	3.A.1.1.29,3.A.1.1.9,null,GH1,GH84,GntR,GH125,GH38
+PUL0575	galactan	GH13_18,GH13_31,8.A.9.1.2,GH36,3.A.1.1.28,3.A.1.1.28,3.A.1.1.28,GH4,3.A.1.1.36,3.A.1.1.40,LacI
+PUL0576	host glycan	null,null,null,0043669,null,GH112,3.A.1.1.48,3.A.1.1.48,3.A.1.1.48
+PUL0577	chitin	null,GH94,GH20,null,GH9,3.A.1.5.8,3.A.1.5.15,3.A.1.5.14,3.A.1.5.6,3.A.1.5.6,HATPase_c|HisKA|PAS|Response_reg|dCache_1
+PUL0579	host glycan	MarR,CE9,4.A.1.1.2
+PUL0580	host glycan	null,Glucokinase,CE9
+PUL0581	fructan	GH32,PfkB,GH32
+PUL0582	host glycan	GH170,4.A.3.2.4,null,null,GH1
+PUL0584	galactan	GH13_18,3.A.1.1.28,3.A.1.1.28,3.A.1.1.28,HTH_AraC|HTH_AraC,null,null,null,GH36,LacI,null
+PUL0586	chitin	1.B.25.1.13,null,GH20
+PUL0587	fructan	PfkB,2.A.1.7.17,GH32
+PUL0588	chitin	3.A.1.1.33,3.A.1.1.33,3.A.1.1.33,GH3
+PUL0589	alpha-glucan	GT35,GH77,LacI
+PUL0590	alpha-glucan	null,3.A.1.1.26,3.A.1.1.26,3.A.1.1.26,CBM34|GH13_20
+PUL0591	host glycan	null,CE9,null,GntR
+PUL0593	alpha-glucan	null,CBM20|CBM34|GH13_39,3.A.1.1.45,3.A.1.1.45,3.A.1.1.45,CBM20|GH13_2
+PUL0594	xylan	HTH_AraC,8.A.59.2.1,3.A.1.1.46,HTH_5,GH51_1
+PUL0595	alpha-glucan	CBM82|CBM83|GH13_41,null,HTH_1,Pyr_redox_2
+PUL0596	alpha-glucan	SBP_bac_1,3.A.1.1.27,3.A.1.1.27,GH13_36
+PUL0597	xylan	LacI,SBP_bac_1,3.A.1.1.25,3.A.1.1.41,GH3
+PUL0598	xylan	GH95,null,null,null
+PUL0599	xylan	HTH_AraC|HTH_AraC,8.A.59.2.1,SBP_bac_1,CBM91|GH43_11,null,3.A.1.2.15,3.A.1.2.20
+PUL0600	beta-mannan	null,null,GH130_2,GH130_1,null,3.A.1.1.27,3.A.1.1.28,SBP_bac_1,HTH_AraC|HTH_AraC,8.A.59.2.1,null,GH2
+PUL0601	pectin	null,null,null,CE4,GntR,GH28,2.A.2.5.1,GH105,null,null,PfkB,null,null,null,TrmB
+PUL0602	xylan	null,null,null,null,GH10,9.B.28.1.5,null,null,null,GntR,null,PfkB,GH39,GH67,3.A.1.1.9,3.A.1.1.9,3.A.1.1.9,GH10,GH52,CE4,null,3.A.1.1.41,3.A.1.1.18,SBP_bac_1,HTH_AraC|HTH_AraC,8.A.59.2.1
+PUL0603	beta-mannan	4.A.3.2.4,4.A.3.2.8,GH1
+PUL0604	beta-mannan	null,4.A.1.2.12,GH32,LacI,GH13_31
+PUL0605	alpha-glucan	GT35,GT5,null,CBM48|GH13_11,CBM48|GH13_9
+PUL0606	galactan	LacI,2.A.2.3.2,GH2
+PUL0607	galactan	GH2,GH141,GH105|GH154,null,null,TPR_2,1.B.14.6.1,null,null,GH16_11,GH117,GH16_11,GH16_14,GH29,null,null,null,null,null,2.A.1.7.1,null,HTH_AraC|HTH_AraC
+PUL0608	host glycan	HTH_AraC|HTH_AraC,3.A.1.1.4,3.A.1.1.4,3.A.1.1.4,null,GH136,GH112,HTH_AraC|HTH_AraC,8.A.59.2.1
+PUL0609	host glycan	GH112,GH95,null,GH95,3.A.1.1.18,3.A.1.1.18,SBP_bac_1,8.A.59.2.1,HTH_AraC|HTH_AraC,CBM32|GH136,null
+PUL0610	xylan	LacI,CBM6|CBM91|GH43_15,CBM4|CBM4|GH10,null,null,null,null,GH10,GerE,FecR,1.B.14.6.1,8.A.46.1.5,GH67,GH3,GH3
+PUL0611	alpha-glucan	GH97,GH13_19,GH13_38,GH31,CE1,GH13_46,GH65,null,2.A.2.6.3,LacI,1.B.14.6.1,8.A.46.1.1,null,null
+PUL0612	alpha-glucan	2.A.21.3.21,8.A.46.1.1,1.B.14.6.1,LacI,GH65,GH13_38,null,null,Pyr_redox_2,1.A.8.2.9,null
+PUL0613	host glycan	1.B.14.6.1,8.A.46.1.2,null,GH88|PL38,CBM57|GH2
+PUL0614	pectin	null,1.B.14.6.1,PL1_2
+PUL0615	pectin	null,1.B.14.6.1,null,Pribosyltran,2.A.66.1.28,GH28,null
+PUL0616	pectin	null,1.B.14.6.1,null,null,PL1_2,null,null,1.B.14.6.2,null
+PUL0617	xylan	GH67,null,2.A.2.3.2,GH10,GH43_1,GH43_35,null,GH5_21,GH10,null,null,null,null,1.B.14.6.1
+PUL0618	pectin	null,GH36,null,1.B.14.6.1,null,PL1
+PUL0619	xylan	1.B.14.6.1,null,null,null,GH35
+PUL0620	xylan	GH128,null,null,GH43_19|GH51_2,null,1.B.14.6.1,null,null,null,null
+PUL0621	pectin	1.B.14.6.1,null,null,GH3,HTH_AraC|HTH_AraC,GH57,GT4,GH133
+PUL0622	xylan	CE2,null,1.B.14.6.1,null,null,null,1.B.14.6.1,null,null,null,PL11_1,GH3,GH43_7|GH43_7,PL11_1,GH2
+PUL0623	pectin	null,1.B.14.10.1,null,null,null,null,GH3,null,1.B.14.6.1,8.A.46.1.4,null,null,null,null,null
+PUL0624	xylan	GH43_24,null,GH43_19|GH51_2,null,1.B.14.6.1,8.A.46.1.4,null,null,1.B.14.6.1,null,GH128
+PUL0625	xylan	CBM91|GH43_12,GH115,CBM91|GH43_10,GH97,CBM6|GH43_29,CE1|CE1,GH95,GH115,null,HTH_8|HTH_AraC,CE1,GH30_8,null,null,null,null,TPR_1,1.B.14.6.1
+PUL0626	arabinogalactan	null,null,GH43_4,null,null,GntR,null,GH2,null,GH43_4,GH127,GH51_1,null,3.A.1.1.34,3.A.1.1.34,3.A.1.1.34,null,GH43_26,GH51_1,null,GH27,3.A.1.1.20,HTH_8,null
+PUL0630	xylan	1.B.14.6.1,null,null,GH10,GH115,CE20|CE20|GH11,2.A.2.3.2,GH10,GH43_1
+PUL0631	alginate	PfkB,AraC_binding,null,PL15_1,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10
+PUL0632	fructan	PfkB,GH32,null,3.A.1.1.10,LacI
+PUL0633	fructan	PfkB,GH32,null,3.A.1.1.29,LacI
+PUL0635	fructan	HTH_3,null,GH32,null,null,null,GerE
+PUL0636	fructan	null,null,GH32,null,3.A.2.2.2,3.A.2.2.2,3.A.2.3.2,null,null
+PUL0637	fructan	LacI,3.A.1.1.10,3.A.1.1.10,SBP_bac_1,GH32
+PUL0638	fructan	LacI,null,4.A.1.2.12,GH32,PfkB
+PUL0639	fructan	GH32,4.A.1.2.12,GH32,LacI
+PUL0640	fructan	3.A.1.2.1,HATPase_c,GerE,SBP_bac_1,null,null,4.A.6.1.19,4.A.6.1.15,null,CBM66|CBM66|GH32
+PUL0641	fructan	null,PadR,PfkB,GH32,4.A.1.2.12,null,GerE,LacI,MarR,null
+PUL0642	alpha-glucan	PfkB,GH36,GH13_31,LacI,GH32,GH13_18,3.A.1.1.45,3.A.1.1.45,null,CBM22|CBM86|CBM9|GH10,CBM61|GH53
+PUL0643	xylan	CE1,null,GH43_7|GH43_7,1.B.14.6.1,null,CE1|CE6,CE1,null,GH43_17,GH3,CBM6|GH43_2,HTH_AraC|HTH_AraC
+PUL0644	xylan	HTH_AraC,CBM6|GH43_2,GH3,GH43_17,CE1,CE1,GH9,null,1.B.14.6.1,GH43_7|GH43_7,null,CE1
+PUL0645	xylan	HTH_AraC,CBM6|GH43_2,GH3,GH43_17,null,GH43_7|GH43_7,null,CE1,null,1.B.14.6.1
+PUL0646	beta-glucan	GH3,GH158,null,null,1.B.14.6.1,GerE
+PUL0648	xylan	GH10,null,null,null,null,1.B.14.6.1,CBM91|GH43_12,GH43_1,GH10,HTH_AraC|HTH_AraC,null,GH146,NUDIX,CE1,GH8,CE6,CBM6|GH43_29,CBM6|GH43_29,GH97,GH31_4,HTH_AraC|HTH_AraC,NTP_transf_2,GH51_2,GH43_29,CE1|CE1,CBM91|GH43_10,GH115,CE20|CE20,2.A.2.3.2,GH10,GH43_1,GH67,null,null,HTH_AraC|HTH_AraC,1.B.14.6.1,8.A.46.1.6
+PUL0650	arabinogalactan	LacI,SBP_bac_1,3.A.1.1.7,3.A.1.1.45,GH36,CBM35|GH39,null
+PUL0651	galactan	CBM6|CBM6|GH16_16,3.D.1.9.2,GH50,null,null,null,null,1.B.14.12.2,null,null,null,CBM6,CBM13|GH16_16,2.A.98.1.3,HTH_1,GH50,FecR,Sigma70_r2|Sigma70_r4,Pyr_redox_2,GH117,2.A.21.3.11,GH16_3,null,null,GH2,null,null,null,null,SBP_bac_1,0040266,null,null,GH50,HATPase_c|SBP_bac_3,GerE,null,null,null,null,null,GH127,2.A.1.1.55,GntR,null,null,null,null,null,GH167,HTH_AraC|HTH_AraC,null,CE1,GntR,CBM6|CBM6|GH86|GH86,null,GH50,null,null,null,null,2.A.1.1.106,GH86
+PUL0653	galactan	GH16_16,HTH_8,null,PfkB,null,null,null,null,GH2,null,GH117|GH117,3.A.1.1.46,3.A.1.1.7,3.A.1.1.44,LacI,null,GH50
+PUL0654	alginate	GerE,1.B.14.6.1,null,null,GH144,GH144,null,GH3,null,BLUF,null,null,null,null,null,null,null,PL6|PL6_1,PL12,PL6|PL6_1,PL17|PL17_2,AraC_binding,null,null,1.B.14.6.1,8.A.46.1.3,GntR,2.A.1.14.25,null,LacI,PfkB,null,null,TPR_2,Response_reg,null,null,null
+PUL0655	alginate	null,null,1.B.14.6.1,null,null,PL7,PL7,GntR,null,null
+PUL0657	beta-glucan	null,Peripla_BP_1,GH179,3.A.1.2.19,null,3.A.1.2.1,GH109,null
+PUL0658	beta-mannan	null,null,GH36,9.B.28.1.2,GH130_1,null,GH130_2,3.A.1.1.34,3.A.1.1.28,SBP_bac_1,LacI,CE2,GH113,CBM35inCE17|CBM35inCE17|CE17
+PUL0662	beta-mannan	HTH_AraC|HTH_AraC|HTH_AraC,GH5_7,CE7,1.B.14.6.1,8.A.46.1.6,null,GH26,GH130_1
+PUL0663	arabinogalactan	null,1.B.14.6.1,HTH_AraC|Mga,GH43_24,GH43_17,GH154,PL42
+PUL0664	arabinogalactan	HTH_AraC,GH49,GH2,null,GH27,GH43,null,GH36,GH49,GH43,null,null,null,GH2,null,1.B.14.6.1
+PUL0665	pectin	GH30_4,null,null,1.B.14.6.1,null,null,HTH_AraC|Mga,GH18
+PUL0666	pectin	GH35,GH43_19,CBM91|GH43_19|GH43_9,GH51_2
+PUL0669	xylan	GH35,CE20|CE20,2.A.2.3.4,GH43_1,GH67,HTH_AraC|HTH_AraC,GH115,GH95,CE6,CE15|GH8,GH97,HTH_AraC,GH31_4,CBM91|GH43_10,CE1,0041905,null,null,GH5_21,GH10,null,null,null,null,1.B.14.6.1,CBM91|GH43_12
+PUL0673	host glycan	GH95,null,null,null,null,SBP_bac_1,3.A.1.1.48,3.A.1.1.48
+PUL0674	beta-glucan	GH3,HTH_AraC|HTH_AraC,GH16_3,1.B.14.6.2,8.A.46.2.1,null,GH3,null
+PUL0675	beta-glucan	null,Peripla_BP_1,GH179,3.A.1.2.20,3.A.1.2.15
+PUL0676	beta-glucan	null,3.A.1.2.27,3.A.1.2.20,GH179,Peripla_BP_1,null
+PUL0677	beta-glucan	3.A.1.2.19,3.A.1.2.20,GH179,Peripla_BP_3,null
+PUL0678	fructan	LacI,GH32,4.A.1.2.12,GH36,null
+PUL0679	fructan	0038753,null,null,4.A.6.1.24,4.A.6.1.17,HTH_AraC,GH32
+PUL0680	beta-glucan	GH43_33,GH2,HTH_AraC|HTH_AraC,1.B.14.6.1,null,null,GH5_4,GH97,GH2|GH2,GH42,GH2,GH29,GH31_4,CBM6|CE20|GH43_16,null
+PUL0681	pectin	GH2,null,GH173,GH2,GH5_57,null,null,1.B.14.6.1,null,GH78
+PUL0682	xylan	GH97,CBM89|GH10,CBM91|GH43_12
+PUL0683	alpha-glucan	LacI,GH31_15,null,3.A.1.1.10,0039939
+PUL0686	host glycan	PfkB,null,PL12_1,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,CBM70|PL8_1,GntR,null,null,null,null,null,4.A.5.1.2,4.A.5.1.2,4.A.5.1.7,HTH_11|Mga
+PUL0687	xylan	null,1.B.14.6.1,CBM91|GH43_12,GH43_1,GH10,null,2.A.2.3.4
+PUL0688	galactan	GH95,1.B.14.6.1,null,null,null
+PUL0689	galactan	GH36,CBM91|GH43_10,null,GH3,CBM32|GH2,null,null,null,1.B.14.6.1,HTH_8|HTH_AraC
+PUL0690	galactan	GH97,GH3,GH43_17,null,1.B.14.6.1,FecR,GerE,GH92
+PUL0691	alginate	null,null,PL7|PL7,CBM32|PL7_5,null,1.B.35.1.3,null,null,CBS|CBS|cNMP_binding,null,2.A.21.3.12,1.B.52.2.1
+PUL0692	alginate	2.A.1.81.1,HTH_1,2.A.21.3.13,1.B.35.1.4,GntR,GntR,null,null,3.A.1.14.7,3.A.1.14.18,3.A.1.14.21,Peripla_BP_2,null,PL17|PL17_2,PL17|PL17_2,AraC_binding,PfkB,null,2.A.21.3.11,null,null,2.A.6.1.4,2.A.6.1.8,null,null,1.B.52.2.1
+PUL0693	alginate	null,PL17_1,null,2.A.21.3.11,2.A.21.3.11,4.D.1.1.7,PL38,1.B.35.1.4,1.B.52.2.1,null,CBS|cNMP_binding,HTH_5,null,null,AraC_binding,null,null
+PUL0694	xylan	SBP_bac_1,3.A.1.1.34,3.A.1.1.39,TPR_2,null,3.A.1.1.11,3.A.1.1.20,SBP_bac_1,CBM22|CBM6|CBM91|GH43_10|GH43_16,CBM22|CBM22|GH10,GH39,GH10,CE1,GH39
+PUL0695	xylan	SBP_bac_1,3.A.1.1.4,3.A.1.1.18,Fe_dep_repress,CBM22|CBM22|GH10
+PUL0696	xylan	3.A.1.1.29,null,3.A.1.1.10,3.A.1.1.29,3.A.1.1.29,8.A.59.2.1,HTH_AraC|HTH_AraC,GH67,null,null,GH2
+PUL0697	xylan	CE20|CE20,CE4,GH10
+PUL0698	beta-mannan	null,null,null,GH5_26,GH27,2.A.21.3.8,null,GH26,8.A.5.1.1,CE2,HTH_AraC|HTH_AraC,null,GH9,GH26,null,GH130_1,GH26,null,TPR_1,1.B.14.6.1,HTH_AraC|HTH_AraC,null
+PUL0699	beta-mannan	GH3,GH1,CBM35inCE17|CE17,CE2,GH130_2,GH130_1,null,3.A.1.1.18,3.A.1.1.20,SBP_bac_1,HTH_AraC,LacI,GH36,null
+PUL0700	host glycan	GH88,1.B.14.6.1,8.A.46.1.3,null,null,null,PL33_1,PfkB,null,null,2.A.1.14.25
+PUL0701	beta-glucan	null,LacI,null,GH67,CE20|CE20,null,CBM91|GH43_12,GH3,null,Glyoxalase,null,null,null,TetR_N,null,null,null,null,null,null,null,null,null,GH10,GH2,null,GH10,2.A.1.14.25,null,2.A.2.3.6,GH43_1
+PUL0702	beta-glucan	1.B.14.12.1,1.B.14.12.2,GH74,CE20|CE20,GH35,GH31_4,GH95,null
+PUL0703	galactan	GH86,CBM6|GH16_16,CBM6|GH86|GH86,null,GH16_16,null,null,1.B.14.6.1,null,null,GH86,GH16_15,null,1.B.14.17.1,null,null,1.B.14.17.1,null,HTH_AraC|HTH_AraC,Pyr_redox_2,null,null,CE1,null,GerE,GH2,GH117|GH117,null,null,null,null,null,null,2.A.21.3.21,GH82,null
+PUL0704	xylan	8.A.46.1.3,1.B.14.6.1,null,LacI,GH67,GH10,GH115|GH115,GH10,null,null,1.B.14.6.1,CBM9|CE15,null,1.B.14.6.1,GH43_1,CE20|CE20,8.A.46.1.3,null
+PUL0705	xylan	CBM91|GH43_10,GH97,CBM91|GH43_12,CE1|CE1|CE6,GH8,GH95,HTH_AraC|HTH_AraC,GH10,GH10,null,null,1.B.14.6.1,null,1.B.14.6.1
+PUL0706	galactan	GH2,GH16_14,null,null,null,null,CBM6|GH43_2,null,GH117|GH117,null,null,1.B.14.17.1,null,null,HTH_AraC|HTH_AraC,null,null,GH2,null,GH29,GH16_12,GH3,null,HTH_AraC|HTH_AraC,null,null,CE20|CE20,GH29,GH2,GH140,null,2.A.21.3.2,PfkB,null,null,GH86,null,null,CBM91|GH43_12,GH16_14,null,GntR,HTH_1
+PUL0707	galactan	null,1.B.14.12.1,null,1.B.14.12.1,GH13_13,null,null,null,null,null,null,null,null,null,null,null,CHASE3,null,null,null,null,8.A.58.2.12,null,0040266,null,null,null,null,null,null,HTH_11|HTH_3,GH117|GH117,PfkB,2.A.1.1.55,GH50,null,Pkinase,null,AA2,null,null,null,2.A.8.1.13,1.B.14.8.2,GerE,null
+PUL0708	galactan	Pyr_redox_2,null,null,HTH_AraC|HTH_AraC,null,CE1,null,9.B.34.1.3,null,HTH_1,Trans_reg_C,null,null,null,null,9.B.153.3.16,1.B.14.8.2,null,Pyr_redox,null,null,null,null,MarR,null,null,2.A.1.3.17,1.I.1.1.3,HTH_1,null,null,null,HD,null,SBP_bac_3,GH31,CE1,GH13_38,GH86,null,GAF
+PUL0714	alpha-glucan	GH13_10,null,null,8.A.46.1.1,1.B.14.6.1,GH97,GH13_46,null
+PUL0715	alginate	null,2.A.1.14.25,GntR,PL7,PL7,null,null,1.B.14.6.1,null,AraC_binding,PL17|PL17_2,PL6|PL6_1
+PUL0716	arabinogalactan	1.B.14.6.1,null,GH51_1,GH43_4,GH43_29,GH43_5,GH127,2.A.2.3.7,GH43_26,GH51_2,null,null,null,null,2.A.21.3.19,GH97
+PUL0717	galactan	GH92,GH36,CE20|CE20,GH27,HTH_AraC|HTH_AraC
+PUL0718	alginate	null,null,PL38,null,2.A.1.14.25,AraC_binding,PL17|PL17_2,PL6|PL6_1,null,8.A.46.1.5,1.B.14.6.1,GntR
+PUL0719	alpha-glucan	LacI,GH13_2,2.A.2.6.3,null,GH97,1.B.14.12.1,GH13_23
+PUL0720	arabinogalactan	LacI,SBP_bac_1,3.A.1.1.7,3.A.1.1.25,GH127,GH121,GH43_29
+PUL0721	host glycan	CE9,GH2,GH92,GH20,null,GH20,GH2,CE20|CE3,null,GH20,CBM93|GH33,8.A.46.1.4,1.B.14.6.1
+PUL0722	xylan	GH43_1,2.A.2.3.4,GH10,null,null,null,9.B.107.1.4,null,DUF24,GH10,null,null,null,null,null,null,GH26,CBM91|GH43_12,GH10,GH10,CBM4|CBM4,8.A.46.1.3,1.B.14.6.1,GH3,HTH_AraC|HTH_AraC,null,null,null,null,null
+PUL0723	pectin	GH106,GH28,null,null,GH28,CE12,GH2,CBM32|GH43_18|GH43_34,GH42,GH105,GH106|GH28,PL11,CE15,GH78,null,null,1.B.14.6.1
+PUL0724	pectin	null,null,GH78,CE15,PL11,GH106|GH28,GH105,GH42,CBM32|GH43_18|GH43_34,GH2,CE12,GH28,null,null,GH28,GH106
+PUL0725	alpha-glucan	3.A.1.1.24,GH13_23,3.A.1.1.8,3.A.1.1.8,3.A.1.1.8,null,8.A.5.1.7,null,GntR
+PUL0727	fucoidan	GH107,GH107,GH141,GH43_2,null,GH141,null,null,GH141,GH29,GH95,null,GH168,GH29,GH117,GH29,null,8.A.46.1.3,1.B.14.6.1,null,null,GH29,null,GH107,GH107,null,null,null,null,GH29
+PUL0728	host glycan	null,CBM50,null,null,CBM32|GH2,null,null,GH29,GH33,null,HATPase_c|HisKA,Trans_reg_C,1.B.71.1.5,3.A.3.7.2,3.A.3.7.2,3.A.3.7.2,GH27,3.A.9.1.2
+PUL0729	beta-glucan	MarR,null,2.A.51.1.3,null,GH4,4.A.3.2.8,4.A.3.2.2,4.A.3.2.8,4.A.3.2.8
+PUL0730	galactan	null,null,null,null,null,null,2.A.1.14.7,null,null,null,GH127,2.A.1.1.55,GH16_13,GH127,null,null,null
+PUL0731	galactan	null,null,null,PfkB,GH2,HTH_AraC|HTH_AraC,1.B.14.6.1,null,GH127,GH127,null,null,GH167,GH110,1.B.14.6.1,null,null,null,null,null
+PUL0732	galactan	HTH_AraC|HTH_AraC,2.A.8.1.4,null,null,null,null,null,null,null,GH127,2.A.1.1.55,GH16_13,GH127,null,null,null,null,null,1.B.14.6.1
+PUL0733	galactan	null,8.A.46.1.5,1.B.14.6.1,GH129,null,null,GH127,2.A.1.1.55,null,null,null,null,null,2.A.7.6.1,2.A.8.1.6,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0734	galactan	null,GerE,null,1.B.14.6.1,null,null,null,null,GH127,null,null,GH2,GH129,null,null,null,null,2.A.7.6.1,2.A.8.1.6,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0735	arabinogalactan	GH127,HTH_AraC|HTH_AraC,LacI,GH27,3.A.1.106.3,3.A.1.106.3,GH51_2,null,GH43_4,GH43_4,GH43_27,LacI,null,GH43_26,SBP_bac_1,3.A.1.1.36,3.A.1.1.36
+PUL0736	alginate	GntR,null,null,2.A.1.14.25,null,PL17|PL17_2,1.B.14.6.1,8.A.46.1.2,CE20,PL6|PL6_1
+PUL0737	arabinogalactan	null,3.A.3.6.5,FUR,null,null,CE20|CE20,GH43_1,2.A.2.3.4,GH10,HTH_AraC|HTH_AraC,GH67,null,8.A.46.1.3,1.B.14.6.1,null,Aminotran_1_2
+PUL0738	arabinogalactan	null,null,null,null,Pribosyltran,GH33,GH29,null,null,null,LacI,8.A.46.1.6,1.B.14.6.1,null,null,null,HTH_AraC,SIS,null,null,null,null,2.A.39.5.1,null,null,null,null,GntR,CE12,GH2,CE12|CE12,GH115,null,GH28,null,null,GH105,null,null,8.A.46.1.6,1.B.14.6.1,null,1.B.14.6.1,null,GH31_9,GH106,GH105,GH43_18,CBM67|GH78,GH179
+PUL0739	arabinogalactan	null,null,null,null,PfkB,null,2.A.56.1.5,2.A.56.1.5,2.A.56.1.5,null,null,LacI,PL1_2,null,GH140,null,null,CBM91|GH43_10,GH28,1.B.14.6.1,8.A.46.1.6,null,GH105,GH105,GH179,CE8|PL10_1,AraC_binding|AraC_binding,CE12,null,NUDIX,GH43_19|GH43_34,GH51_1,null,null,null,null,2.A.21.3.19,null,null,null,2.A.7.28.11,HATPase_c|HisKA|TPR_1,null,null,LacI,1.B.14.6.1,8.A.46.1.6,null,GH177,null,null,null,2.A.56.1.5,2.A.56.1.5,2.A.56.1.5,null
+PUL0742	host glycan	3.A.1.1.48,3.A.1.1.48,SBP_bac_1,2.A.1.68.1,GH151
+PUL0743	xylan	8.A.59.2.1,HTH_AraC|HTH_AraC,3.A.1.1.9,3.A.1.1.9,3.A.1.1.9,GH51_1,null,CBM91|GH43_10,GH8,GH39,CE1,null,CE20|CE20
+PUL0744	host glycan	GH1,4.A.3.2.8,4.A.3.2.7,null,4.A.3.2.8
+PUL0745	pectin	HTH_AraC,null,GerE,1.B.14.6.1,null,null,null,GH30_2,GH28,GH146,null,PL12
+PUL0746	pectin	CBM93|GH33,GH2,CBM32|GH20,GH20,1.B.14.6.1,8.A.46.1.1,null
+PUL0747	pectin	1.A.23.4.5,CBM32|GH29,GH2,GH20,null,null,1.B.14.6.1,null,HATPase_c|HisKA|Response_reg
+PUL0748	alpha-glucan	null,1.B.14.6.1,null,null,GH13,GH13,GH97,CBM48|GH13_9,GH13_16,GH13_3,CBM48|GH13_10,GH57,GH13_26,GH77
+PUL0749	beta-glucan	GH3,GH16_3,null,null,null
+PUL0750	beta-glucan	HTH_AraC|HTH_AraC,GH5_4,1.B.14.6.2,8.A.46.2.2,null,GH3,null,null,null,null,GH94
+PUL0751	host glycan	LacI,GH2,2.A.1.5.1,null
+PUL0752	fructan	LacI,2.A.2.3.3,null,GH39,GH91,GH32,3.A.1.1.25,3.A.1.1.25,SBP_bac_1,LacI
+PUL0753	fructan	LacI,SBP_bac_1,3.A.1.1.25,3.A.1.1.41,GH32,PfkB,GH91,3.A.1.111.2,3.A.1.111.2,HATPase_c,LytTR|LytTR
+PUL0754	fructan	LacI,SBP_bac_1,3.A.1.1.37,3.A.1.1.25,GH32,PfkB,GH91,null,Aminotran_1_2
+PUL0755	fructan	GH120,null,null,GH91,GH32,3.A.1.1.25,3.A.1.1.37,3.A.1.1.7,LacI,null,null,2.A.66.1.26
+PUL0756	host glycan	1.B.14.6.2,8.A.46.2.1,GH85,null,CBM32|GH84,GH92,GH20,GH20,null,GH130_2,GH92
+PUL0757	host glycan	1.B.14.6.13,8.A.46.2.1,null,GH85,null
+PUL0758	host glycan	GH85,8.A.46.2.2,1.B.14.6.13
+PUL0759	beta-glucan	HTH_AraC|HTH_AraC,GH31_4,GH2
+PUL0760	beta-glucan	1.B.14.6.1,null,null,null,GH5_4,GH5_4,GH5_7
+PUL0761	beta-glucan	null,null,1.B.14.6.1,GH35,GH67,HTH_AraC|HTH_AraC,null,2.A.2.3.2,GH10,GH43_1
+PUL0762	beta-glucan	CBM91|GH43_12,HTH_AraC|HTH_AraC,GH5_21,1.B.14.6.1,null,1.B.14.6.1,null,null,GH10
+PUL0763	beta-glucan	CE1|CE6,null,CBM6|GH43_2|GH8,null,GH31_4
+PUL0764	beta-glucan	CBM6|GH43_29,CBM6|CBM91|GH43_10|GH43_29,GH95,CBM91|GH43_10
+PUL0765	fructan	HTH_AraC,null,null,null,HTH_AraC,1.B.14.6.1,null,GH32,2.A.1.7.17,PfkB
+PUL0766	alpha-glucan	GH13_44,GH97,8.A.46.1.1,1.B.14.6.1,HTH_7
+PUL0767	pectin	CBM91|GH43_10,GH28,8.A.46.1.3,1.B.14.6.1,null,null,null,1.B.14.6.1,CE8,GH95,null,PL1_2,GH105|GH28,Sigma70_r2|Sigma70_r4_2,null
+PUL0768	pectin	CBM77|PL1,1.B.14.6.1,8.A.46.1.1,null,GH53,GH2,HTH_AraC|HTH_AraC|HTH_AraC
+PUL0769	pectin	GH51_2,null,null,GH43_5,GH43_4,null,null,1.B.14.6.1,HTH_AraC|HTH_AraC
+PUL0770	pectin	null,GH51_1,null,null,null,NUDIX,2.A.21.3.19,null
+PUL0771	fucoidan	GH29,null,GH29,GH141,null,null,null,null,SBP_bac_10,null,null,null,null,GH29,null,null,null,null,null,null,GH168,GH29,GH29,null,null,null,GerE
+PUL0772	fucoidan	GH29,null,null,null,null,null,2.A.1.7.1,HTH_AraC|HTH_AraC,null
+PUL0773	fucoidan	GerE,null,null,null,null,null,null,null,null,null,null,null,null,null,GH97,null,null,null,GH29,GH116,null,null,9.B.20.3.3
+PUL0774	fucoidan	GH141,null,null,GH29,GH29,null,null,GH168,null,null,null,GH29,null,null,GH168,GH117,GerE,1.I.1.1.3,null,null,null,null,GH95
+PUL0775	fucoidan	1.A.30.2.9,null,null,HTH_AraC|HTH_AraC,CE14,null,null,GH29,null,null,GH29,null,GH128,GH141
+PUL0776	fucoidan	GH117|GH117,null,GH95,GH116,null,null,CE20,null,null,null,null,GH95,null,null,null,null,null,TetR_N,null,null,GH95,null,GH95,null,CBM51|CE19,null,null,GH29,null,GH115,null,SBP_bac_10
+PUL0777	fucoidan	null,2.A.1.82.4,HTH_1,null,null,null,null,null,null,null,null,GH29,null,null,null,null,GH29,null,SBP_bac_10,FecR,Sigma70_r2|Sigma70_r4_2,null,null,GH141,null,GerE|GerE
+PUL0778	fucoidan	null,SBP_bac_10,null,GH3,GH95,GH29,null,GH172,null,null,HTH_AraC|HTH_AraC,null,null,null,null,2.A.35.2.2,null,HTH_8
+PUL0779	fucoidan	null,null,GH168,GH141,GH29,null,GH141,null,GH107,null,GH29,null,GH141,null,null,GH29,GH29,null,SBP_bac_10
+PUL0780	fucoidan	GH95,Sigma70_r2|Sigma70_r4_2,FecR,CBM32,null,null,null,GH29,null,CE12,null,null,GH29,null,CE6,GH141,GH29,null,GerE,null,null,3.A.1.201.8,null,null
+PUL0781	fucoidan	null,null,null,null,SBP_bac_10,Pkinase,GerE,GH95,null,GH116,GH29,null,null,null,null,GH29,null
+PUL0782	fucoidan	null,null,null,null,null,null,GH29,GH117,null,GH109,null,null,null,FecR,Sigma70_r2|Sigma70_r4_2
+PUL0783	fucoidan	GerE,null,null,null,GH172,null,null,GH28,null,null,null,null,null,null,null,null,GH95,GH29,CBM51,GH115
+PUL0784	fucoidan	null,Hemerythrin,null,null,GH29,GH95,FecR,HTH_1
+PUL0785	fucoidan	null,null,null,GH117,CE20|GH95,null,null,CE7,CE20,null,null,null,GH168,null,null,null,9.B.97.5.2,null,null,null,null,null
+PUL0786	pectin	1.B.14.6.13,8.A.46.2.2,GH18,null,null,GH163,null,GH130_2,GH92,null,null,null,1.B.14.6.1,null,PL1_2,null,GH43_18,GH142|GH143,CBM67|GH78,GH28,CE19,null,CBM67|GH33|GH78,GH140,GH105,GH95
+PUL0787	pectin	GH106,GH28,null,GH28,CE12,GH2,GH43_18|GH43_34,GH42,null,GH28,null,null,1.B.14.6.1,null,null,null,1.B.14.6.1,null,1.B.14.6.1,null,PL11_1,PL26,null,CE12|CE12,GH105,PL11_1,GH105,null,HTH_AraC|HTH_AraC,CE4,GH105
+PUL0788	pectin	null,null,null,8.A.46.1.3,1.B.14.6.1,null,GH2,HTH_AraC,PL11,GH28,PL9_1,null,GH28,CE20|GH105,PL1_2,null,1.B.14.6.1,null,null,null,1.B.14.6.1,null,null,null,GH28,GerE
+PUL0789	pectin	GH28,CBM6,HTH_AraC,null,Sigma70_r2|Sigma70_r4_2,1.B.14.6.1,null,null,null
+PUL0790	pectin	GH127,GH141,GH78
+PUL0791	pectin	GH106,CE20,GH139,GH2,HTH_AraC|HTH_AraC,PL1_2
+PUL0792	xylan	null,null,3.A.1.1.21,3.A.1.1.21,3.A.1.1.28,GH120,CBM91|GH43_11,null,GH8,CBM9|GH10,null,CE20,null,null,MarR
+PUL0793	arabinogalactan	HTH_AraC,null,null,GH146,null,null,null,1.B.14.6.1,GH127,0043758,GH97,CBM32|GH43_34,GH127,CE1
+PUL0794	arabinogalactan	GH43_29,GH51_2,GH43_4,HTH_AraC|HTH_AraC,null,1.B.14.6.1,null,1.B.14.6.2,null,null,GH43_4,null,2.A.21.3.19,NUDIX,null,null,null,GH146,GH97,GH51_1,null,null,GH28
+PUL0795	beta-glucan	GH95,CE20|CE20,GH5_4,GH3,GH39,GH97,null,GH31_3,GH2,null,null,1.B.14.6.1
+PUL0796	galactan	GH16_13,null,null,null,GH127,null,null,null,null,null,GH16_13,GH167,null,GH82,null,Y_Y_Y,GH16_13,GH16_17,null,null,null,null,null,1.B.14.8.1,MarR,HTH_11,null,Crp,GH16_13,null,null,null,null,null,null
+PUL0008_GCMeta_00079453_C0	fructan	GH32_e132,null,1.B.14.6.17,1.B.38.1.10,null,GH32_e129,GH32_e16,2.A.1.7.17,PfkB,Peripla_BP_1|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0016_GCMeta_00051806_C0	beta-glucan	4.A.3.2.4,4.A.3.2.4,HTH_6|SIS,4.A.3.2.2|PTS_EIIC,GH1_e0
+PUL0017_GCMeta_02134145_C0	beta-glucan	3.A.9.1.2|AAA,3.A.1.1.57|SBP_bac_1,dCache_1|9.B.33.1.4|HATPase_c,Response_reg|HTH_18,SBP_bac_1,3.A.1.1.34,3.A.1.1.34,GH94_e12
+PUL0028_GCMeta_00038040_C0	host glycan	GH140_e0,GH1_e85,null,null,AraC_binding|RHAS_ECOLI|HTH_18,SBP_bac_1|3.A.1.1.25,3.A.1.1.25,3.A.1.1.25,GH188_e0,CBM40_e11|GH33_e171,null,null,null,MerR
+PUL0065_GCMeta_00096568_C0	beta-glucan	GH95_e19,GH3_e425,GH2_1,GH31_4,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH5_4,GH43_12|CBM91_e68,null,null,8.A.46.1.2,1.B.14.6.17
+PUL0066_GCMeta_00085185_C0	beta-glucan	1.B.14.6.17,null,null,GH43_12|CBM91_e68,GH5_4,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH31_4,GH2_1,GH3_e425,GH95_e19
+PUL0092_GCMeta_00089878_C0	host glycan	null,1.B.14.6.17,8.A.46.1.4,CBM93_e0|GH33_e121,GH20_e112,null,CE20_e48,GH2_13,GH20_e12,null
+PUL0093_GCMeta_00089878_C0	host glycan	CE20_e48,GH2_13,GH20_e12,null,GH20_e188|CBM32_e198,GH92_e13,GH2_1,CE9_e7|Peptidase|M38.UPW,WALR_BACSU|Response_reg|Trans_reg_C,HATPase_c,null,1.C.105.2.12,3.A.1.143.1,null,null,null,null,2.A.6.2.37,8.A.1.6.2,HTH_18,PIG-L,null,2.A.1.14.14
+PUL0097_GCMeta_00035461_C0	host glycan	1.B.14.6.1,8.A.46.1.4,CBM93_e0|GH33_e121,GH20_e112,null,CE20_e48,GH2_13,GH20_e12,null,GH20_e188|CBM32_e198,GH92_e13,GH2_1,CE9_e7|Peptidase|M38.UPW
+PUL0097_GCMeta_00037290_C1	host glycan	CE9_e7|Peptidase|M38.UPW,GH2_1,GH92_e13,GH20_e188|CBM32_e198,null,GH20_e12,GH2_13,CE3|CE20_e48,null,GH20_e112,CBM93_e0|GH33_e121,8.A.46.1.4,1.B.14.6.1
+PUL0098_GCMeta_00050396_C0	host glycan	9.B.223.1.4,null,HTH_3,MarR|NAGC_ECOLI,null,null,null,2.A.1.32.1,null,CBM93_e0|GH33_e121,1.B.14.6.17,8.A.46.1.4
+PUL0100_GCMeta_00078155_C0	chitin	null,GH4_e47,CHBR_ECOLI|HTH_18,4.A.3.2.1,4.A.3.2.1|PTS_EIIC
+PUL0102_GCMeta_00050396_C0	host glycan	null,Peptidase|G05.UPW|9.B.1.2.6,null,9.B.223.1.4,null,HTH_3,MarR|NAGC_ECOLI,null,null,null,2.A.1.32.1,null,CBM93_e0|GH33_e121,1.B.14.6.17,8.A.46.1.4,GH29_e149,GH20_e112,CE3_e38,CE20_e48,null
+PUL0106_GCMeta_00084999_C0	host glycan	GH2_21,GH2_1,null,2.A.115.1.2,GH2_13,GH20_e12,null,1.B.14.6.16,null,Trans_reg_C,null,null,null,null,null,5.B.14.1.1,null,null,null,null,Pribosyltran,Pyr_redox
+PUL0112_GCMeta_00084999_C0	host glycan	GH2_21,GH2_1,null,2.A.115.1.2,GH2_13,GH20_e12,null,1.B.14.6.16,null,Trans_reg_C,null,null,null,null,null,5.B.14.1.1,null,null,null,null,Pribosyltran,Pyr_redox,null,9.B.156.3.1
+PUL0117_GCMeta_00035507_C0	host glycan	Sigma70_r2|Sigma70_r4_2,FecR,GH20_e12,null,GH18_e37,8.A.46.2.1,1.B.14.6.13,null,GH18_e439|GH18_e203,8.A.46.2.2,1.B.14.6.13,1.B.14.6.13,8.A.46.2.1,GH18_e35|GH18_e50,null,null,GH163_e7,2.A.1.25.6,GH130_2
+PUL0118_GCMeta_00096568_C0	beta-glucan	GH158_e5,GH16_3,null,null,1.B.14.6.17,Y_Y_Y|GerE
+PUL0120_GCMeta_00035507_C0	host glycan	Sigma70_r2|Sigma70_r4_2,FecR,1.B.14.6.13,8.A.46.2.2,GH18_e214,null
+PUL0138_GCMeta_00102028_C0	galactan	null,GH36_e157,3.A.1.1.53,3.A.1.1.53,3.A.1.1.53|SBP_bac_1,null,GH36_e2
+PUL0140_GCMeta_00090191_C0	xylan	null,GH43_12,CYTR_ECOLI|LacI|Peripla_BP_3,SBP_bac_1,3.A.1.1.7,3.A.1.1.18,GH43_11|CBM91_e64,CE20_e27,Peptidase|S09.UPW|8.A.117.1.5,GH43_10|CBM91_e9,null
+PUL0140_GCMeta_00102028_C1	xylan	null,GH43_12,CCPA_PRIMG|LacI|Peripla_BP_3,SBP_bac_1,3.A.1.1.7,3.A.1.1.18,GH43_11|CBM91_e64,CE20_e27,Peptidase|S09.UPW|8.A.117.1.5,GH43_10|CBM91_e9,null
+PUL0162_GCMeta_00035507_C0	alpha-mannan	null,9.B.110.1.1,GH99_e9,null,null,null,GH92_e59,null,null,null,1.B.14.6.17,null
+PUL0166_GCMeta_00038052_C0	alpha-glucan	LacI|CYTR_ECOLI|Peripla_BP_3,1.B.14.6.1,8.A.46.1.1,1.B.38.4.3,CBM98_e0|CBM48_e54|GH13_47
+PUL0167_GCMeta_00079453_C0	beta-mannan	null,2.A.2.3.6,GH130_1,GH36_e36,GH26_e175,GH26_e114,null,null,1.B.14.6.17,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0168_GCMeta_00051806_C0	host glycan	null,GH2_10,null,null,null,null,HTH_6|SIS,8.A.5.1.3
+PUL0171_GCMeta_00038052_C0	host glycan	Sigma70_r2|Sigma70_r4_2,FecR,1.B.14.6.13,8.A.46.2.2,GH18_e35,null,null
+PUL0178_GCMeta_00079453_C0	beta-mannan	null,null,null,2.A.2.3.6,GH130_1,GH36_e36,GH26_e175,GH26_e114,null,null,1.B.14.6.17,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0180_GCMeta_00038052_C0	beta-mannan	2.A.38.1.1,TrkA_C,null,Peptidase|S09.UPC,null,null,Sulfatase|S1_16,GH36_e84,GH29_e37|CBM32_e126,Sulfatase|S1_27,8.A.46.3.4,1.B.14.6.17,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,2.A.1.14.25,GH29_e129,null,null,9.B.97.3.1,2.A.64.2.1
+PUL0180_GCMeta_00049777_C1	beta-mannan	2.A.38.1.1,TrkA_C,null,Peptidase|S09.UPC,null,null,Sulfatase|S1_16,GH29_e37,Sulfatase|S1_27,8.A.46.3.4,1.B.14.6.17,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,2.A.1.14.25,GH29_e129,null,null,2.A.64.2.1
+PUL0190_GCMeta_00079453_C0	pectin	GH51_1,GH146_e41,null,null,null,NUDIX,2.A.21.3.19,null,GH43_4,null,null,1.B.14.6.17,GH43_4,GH51_2,GH43_29
+PUL0191_GCMeta_00079453_C0	pectin	GH105_e116,CE8_e126|Peptidase|A02.UPW,CE12_e70|CE8_e211,AAA,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,null,1.B.14.6.1,PL1_2,PL1_2
+PUL0193_GCMeta_00085159_C0	pectin	GH2_21,PL11_e0,GH28_e223,null,null,GH117_e8|GH117_e23|GH117_e13,null,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,8.A.46.1.3,null,null,null,PL11_e12,null,GH28_e117,CE20_e13|GH105_e22,null,PL1_2,null,1.B.14.6.17,1.B.38.1.10,null,null,1.B.14.6.1,null,null,null,GH28_e80
+PUL0204_GCMeta_00035507_C0	alpha-glucan	GH13_46,GH97_e22,1.B.14.6.1,8.A.46.1.1,1.B.38.4.1,1.B.38.4.2,GH13_e47
+PUL0205_GCMeta_00035507_C0	alpha-glucan	1.B.14.6.17,1.B.38.1.10,null,GH66_e1,GH31_e40,GH31_14
+PUL0205_GCMeta_00079453_C1	alpha-glucan	GH31_e40,GH66_e1,null,1.B.38.1.10,1.B.14.6.17
+PUL0230_GCMeta_00035311_C0	alpha-glucan	null,LacI|CCPA_BACSU|Peripla_BP_3,null,GH13_31,CBM34_e15|GH13_20,GH65_e30,null,3.A.1.1.20|TOBE,3.A.1.1.27|SBP_bac_1,3.A.1.1.27,3.A.1.1.27
+PUL0230_GCMeta_00102082_C2	alpha-glucan	3.A.1.1.27,3.A.1.1.27,3.A.1.1.27|SBP_bac_1,3.A.1.1.20|TOBE,null,GH65_e30,CBM34_e15|GH13_20,GH13_31,LacI|CCPA_BACSU|Peripla_BP_3,null
+PUL0232_GCMeta_00037295_C0	galactan	3.A.1.1.53,3.A.1.1.53,3.A.1.1.53|SBP_bac_1,null,GH36_e2,null
+PUL0239_GCMeta_00033952_C0	beta-glucan	GH5_7,GH3_e165,GH36_e36,CE20_e44,CE7_e15|Peptidase|S09.UPW,GH26_e124,GH130_1,2.A.2.3.4,null,HTH_18,1.B.14.6.17,null,null,null,null,GH26_e120|GH5_4
+PUL0240_GCMeta_00103277_C0	beta-glucan	Peptidase|S09.UPW,null,GH9_e21,1.B.14.6.17,null,null,null,GH26_e61,GH5_4,GH31_3
+PUL0241_GCMeta_00010343_C0	beta-glucan	GH36_e36,Reg_prop|Y_Y_Y|HTH_18,GH5_4,1.B.14.6.2,null,null
+PUL0241_GCMeta_02916029_C4	beta-glucan	GH36_e36,Reg_prop|Y_Y_Y|HTH_18,GH5_4,1.B.14.6.2,null
+PUL0242_GCMeta_00030433_C0	beta-glucan	GH31_3,GH5_4,GH26_e64,null,null,null,null,1.B.14.6.17
+PUL0243_GCMeta_00089247_C0	beta-glucan	GH36_e36,null,null,8.A.46.2.2,1.B.14.6.2,2.A.2.3.4,GH94_e12,GH5_38,GH5_4,Reg_prop|Y_Y_Y|HTH_18
+PUL0251_GCMeta_00035507_C0	host glycan	null,CBM32_e83,null,null,1.B.14.6.17,null,cNMP_binding
+PUL0267_GCMeta_00035311_C0	alpha-glucan	Pyr_redox_2,CBM48_e87|GH13_9,null,GT5_e1,GT35_e9,null,null,null
+PUL0267_GCMeta_00079605_C1	alpha-glucan	Pyr_redox_2,CBM48_e169|GH13_9,null,null,GT5_e1,GT35_e9,CBM34_e20|GH13_39,null,null,null
+PUL0273_GCMeta_00102028_C0	galactan	LacI|CCPA_BACSU|Peripla_BP_3,3.A.1.1.48,3.A.1.1.48,GH42_e28,3.A.1.1.44|SBP_bac_1
+PUL0274_GCMeta_00102028_C1	xylan	null,GH43_12,CCPA_PRIMG|LacI|Peripla_BP_3,SBP_bac_1,3.A.1.1.7,3.A.1.1.18,GH43_11|CBM91_e64,CE20_e27,Peptidase|S09.UPW|8.A.117.1.5,GH43_10|CBM91_e9,null,XYLR_BACSH|HTH_IclR
+PUL0275_GCMeta_00102028_C0	alpha-glucan	CYTR_ECOLI|LacI|Peripla_BP_3,3.A.1.1.45,3.A.1.1.45,9.B.28.1.3,GH77_e2,GH13_44
+PUL0276_GCMeta_00102028_C0	alpha-glucan	GH13_31,null,null,GH36_e157,3.A.1.1.53,3.A.1.1.53,3.A.1.1.53|SBP_bac_1,null,GH36_e2
+PUL0283_GCMeta_00037295_C0	galactan	SBP_bac_1|3.A.1.1.61,3.A.1.1.48,GH42_e28,GALS_ECOLI|LacI|Peripla_BP_3,GH53_e14|CBM61_e15
+PUL0285_GCMeta_00037295_C0	galactan	null,CCPA_PRIMG|LacI|Peripla_BP_3,3.A.1.1.48,3.A.1.1.48,GH42_e28,3.A.1.1.44|SBP_bac_1
+PUL0294_GCMeta_00037295_C0	xylan	null,null,CYTR_ECOLI|LacI|Peripla_BP_3,3.A.1.1.21|SBP_bac_1,3.A.1.1.25,3.A.1.1.25,GH43_11|CBM91_e64,GH43_12,null,GH120_e3,null
+PUL0297_GCMeta_00037295_C0	galactan	SBP_bac_1|3.A.1.1.61,3.A.1.1.48,3.A.1.1.48,GH42_e28,GALS_ECOLI|LacI|Peripla_BP_3,GH53_e14|CBM61_e15,null,null
+PUL0306_GCMeta_00035504_C0	pectin	Reg_prop|Y_Y_Y|HisKA|HATPase_c|HTH_18,GH147_e2,1.B.14.6.1,8.A.46.1.1,GH53_e22,GH2_1
+PUL0321_GCMeta_00078155_C0	beta-glucan	MNGR_ECOLI|GntR,4.A.3.2.11,4.A.3.2.11|PTS_EIIC,4.A.3.2.9,GH1_e0
+PUL0325_GCMeta_00035507_C0	beta-glucan	GH3_e425,null,GH30_3,1.B.38.1.10,1.B.14.6.17,null
+PUL0325_GCMeta_00037229_C1	beta-glucan	GH3_e425,GH30_3,1.B.38.1.10,1.B.14.6.17,null
+PUL0333_GCMeta_00096568_C0	beta-glucan	PALP,null,null,Peptidase|S09.UPB,null,null,9.B.27.3.1,null,null,3.A.1.15.15,null,null,null,1.B.14.6.17,GH31_3,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH9_e31,GH30,null
+PUL0348_GCMeta_00038052_C0	host glycan	GH2_20,null,1.B.14.6.1,GH2_1,GH92_e13,GH20_e188|CBM32_e198,null,GH20_e12|CBM32,GH2_13,CE20_e48,null,GH20_e112,CBM93_e0|GH33_e121
+PUL0348_GCMeta_00049777_C1	host glycan	CBM93_e0|GH33_e121,GH20_e112,null,CE20_e48,GH2_13,GH20_e12|CBM32,null,GH20_e188|CBM32_e198,GH92_e13,GH2_1,1.B.14.6.1,null
+PUL0351_GCMeta_00078155_C0	alpha-glucan	LacI|CYTR_ECOLI|Peripla_BP_1,GH32_e0,PfkB,2.A.1.5.3
+PUL0352_GCMeta_00035507_C0	host glycan	Sigma70_r2|Sigma70_r4_2,FecR,1.B.14.6.17,null,GH20_e8,Sulfatase|S1_20
+PUL0354_GCMeta_00035507_C0	host glycan	GH182_e0,GH43_31,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,GH43_31,1.B.14.6.17,null,GH93_e16
+PUL0356_GCMeta_00035507_C0	host glycan	null,Sigma70_r2|Sigma70_r4_2,FecR,1.B.14.6.13,8.A.46.2.2,GH18_e24,null,null,null
+PUL0376_GCMeta_00035507_C0	host glycan	1.B.14.6.17,null,1.B.14.6.16,null,null,null,GH16_3,GH18_e33,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0377_GCMeta_00035507_C0	host glycan	null,null,8.A.46.1.3,1.B.14.6.1,Sulfatase|S1_15,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,null,2.A.6.2.25,2.A.6.2.22,8.A.1.6.3,GH2_10,1.B.93.3.1,null,null,null,1.B.38.1.10,1.B.14.6.17,null,GH88_e11,Sulfatase|S1_27,PL8_2
+PUL0380_GCMeta_00035507_C0	host glycan	GH92_e46,Sigma70_r2|Sigma70_r4_2,FecR,GH92_e0,GH92_e18,null,null,GH18_e216,null,null,8.A.46.2.2,1.B.14.6.13
+PUL0382_GCMeta_00035507_C0	host glycan	null,GH2_10,2.A.115.1.1,GH109_e5,CBM32_e256,null,null,1.B.14.6.17,FecR,Sigma70_r2|Sigma70_r4_2
+PUL0383_GCMeta_00035507_C0	host glycan	Sigma70_r2|Sigma70_r4_2,FecR,1.B.14.6.17,8.A.46.3.4,GH89_e7
+PUL0384_GCMeta_00035507_C0	host glycan	PL15_2,2.A.1.7.18,MLC_ECOLI,null,Sulfatase|S1_11,PL12_2,GH88_e34,8.A.46.1.3,1.B.14.6.1,null,PL12_2,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0402_GCMeta_00051806_C0	xylan	AraC_binding|HTH_18,null,null,null,2.A.2.3.2,GH43_11|CBM91_e64
+PUL0418_GCMeta_00079453_C0	pectin	1.B.14.6.1,null,null,null,null,CE1_e22|Peptidase|S09.UPA,CE1_e22|Peptidase|S09.UPW,2.A.7.8.3,null
+PUL0418_GCMeta_00086582_C1	pectin	null,2.A.7.8.3,CE1_e22|Peptidase|S09.UPA,CE1_e22|Peptidase|S09.UPA,null,null,null,null,1.B.14.6.1
+PUL0419_GCMeta_00079453_C0	pectin	CBM67_e3|GH78_e29,2.A.2.3.6,GH130_1,GH140_e4,GH5_5,GH2_13,GH5_5,null,1.B.38.1.10,1.B.14.6.17,GH5_2
+PUL0422_GCMeta_00079453_C0	host glycan	1.B.14.6.13,8.A.46.2.2,GH18_e243,null
+PUL0426_GCMeta_00079453_C0	host glycan	null,GH18_e718,null,null,8.A.46.2.2,1.B.14.6.13,null,null,GH18_e216,null
+PUL0465_GCMeta_00035507_C0	host glycan	GH18_e549,GH18_e101,null,null,8.A.46.2.2,1.B.14.6.13,FecR,Sigma70_r2|Sigma70_r4_2
+PUL0467_GCMeta_00035507_C0	host glycan	1.A.23.4.5,Sulfatase|S1_15,GH29_e124|CBM32_e372,GH2_10,GH20_e142,Sulfatase|S1_11,null,8.A.46.3.4,1.B.14.6.17,GH18_e598,null,null,Sulfatase|S1_20
+PUL0470_GCMeta_00035507_C0	host glycan	null,GH18_e432,8.A.46.2.1,1.B.14.6.13,FecR,Sigma70_r2|Sigma70_r4_2
+PUL0470_GCMeta_00086582_C1	host glycan	Sigma70_r2|Sigma70_r4_2,1.B.14.6.13,8.A.46.2.1,GH18_e432,null
+PUL0471_GCMeta_00035507_C0	host glycan	GH92_e46,null,GH92_e46,GH92_e84,null,CBM32_e462|Peptidase|C02.UPA,null,1.B.14.6.17,Reg_prop|Y_Y_Y|HTH_18
+PUL0528_GCMeta_00086582_C0	beta-glucan	GH3_e208,null,8.A.46.2.1,1.B.14.6.2,GH16_3,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH3_e98
+PUL0533_GCMeta_00085159_C0	xylan	GH30_8,GH10_e62,null,null,1.B.14.6.17,null,1.B.14.6.17,GH115_e7,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0540_GCMeta_00085159_C0	alpha-glucan	1.B.14.6.1,null,null,GH13_48,GH13_48,GH97_e22
+PUL0553_GCMeta_00079453_C0	xylan	GH43_12|CBM91_e49,GH31_4,GH97_e63,GH43_29|CBM6_e187,GH43_12|CBM91_e49,1.B.14.6.1,null,1.B.14.6.17,null,null,CBM4_e33|CBM4_e6|GH10_e5,null,GH5_21,CE6_e11|CBM48_e168|CE1_e22|Peptidase|S09.UNW,GH43_29|CBM6_e0,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH95_e1,GH115_e7
+PUL0554_GCMeta_00085159_C0	alpha-glucan	1.B.14.6.17,8.A.46.1.5,null,GH66_e1,GH31_e40,GH97_e36
+PUL0554_GCMeta_00096568_C1	alpha-glucan	1.B.14.6.17,8.A.46.1.5,null,GH31_e40,GH97_e36
+PUL0555_GCMeta_00049777_C0	host glycan	GH154_e28,GH2_2,GH20_e236,null,GH88_e11,PL33_1,null,1.B.14.6.17
+PUL0556_GCMeta_00038052_C0	host glycan	null,null,GH18_e37,8.A.46.2.1,1.B.14.6.13,FecR,Sigma70_r2|Sigma70_r4_2,GH97_e50
+PUL0559_GCMeta_00035507_C0	pectin	2.C.1.4.1,null,null,1.B.14.6.17,null,AraC_binding|HTH_18,null,GH29_e82,GH97_e16,GH43_10|CBM91_e53,GH43_34|CBM32_e389
+PUL0560_GCMeta_00035507_C0	arabinogalactan	null,GH35_e53|CBM32_e237,null,null,1.A.30.2.10,null,1.A.30.2.9,null,null,null,null,null,null,Peptidase|M98.UNW,null,null,null,null,1.B.14.6.17,null,null,null,1.B.14.6.17,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,GH43_24,GH43_24|CBM32_e51,PL27_e0,null
+PUL0563_GCMeta_00035507_C0	arabinogalactan	null,GH105_e39,PL42_e0,GH43_24,GH16_3|GH43_24,null,8.A.46.1.3,1.B.14.6.17,null,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH154_e20,null,GH43_34,GH127_e4
+PUL0571_GCMeta_00078155_C0	chitin	GH4_e47,CHBR_ECOLI|HTH_18,4.A.3.2.1,4.A.3.2.1|PTS_EIIC,4.A.3.2.1,null,null
+PUL0571_GCMeta_00079349_C1	chitin	GH4_e47,CHBR_ECOLI|HTH_18,4.A.3.2.1,4.A.3.2.1|PTS_EIIC,4.A.3.2.7,null,null
+PUL0572_GCMeta_02133838_C0	alginate	AraC_binding,null,null,2.A.50.2.3,PL5_1,null,null,1.B.13.1.1,null,null,GT2_e4333,null
+PUL0582_GCMeta_00051806_C0	host glycan	GH1_e115,null,null,4.A.3.2.4|PTS_EIIC,GH170_e10
+PUL0590_GCMeta_00085251_C0	alpha-glucan	null,3.A.1.1.26,3.A.1.1.26,3.A.1.1.26|SBP_bac_1,CBM34_e15|GH13_20
+PUL0637_GCMeta_00038034_C0	fructan	LacI|Peripla_BP_3,3.A.1.1.10,3.A.1.1.59,SBP_bac_1|3.A.1.1.59,GH32_e213
+PUL0637_GCMeta_00078606_C1	fructan	LacI|Peripla_BP_3,3.A.1.1.10,3.A.1.1.59,3.A.1.1.59|SBP_bac_1,GH32_e213
+PUL0637_GCMeta_00079093_C2	fructan	GH32_e213,SBP_bac_1|3.A.1.1.59,3.A.1.1.59,3.A.1.1.59
+PUL0637_GCMeta_02138039_C3	fructan	3.A.1.1.10,3.A.1.1.59,3.A.1.1.59|SBP_bac_1,GH32_e213
+PUL0638_GCMeta_00079688_C0	fructan	TRER_ECOLI|LacI|Peripla_BP_3,4.A.1.2.16|PTS_EIIC,GH32_e67,PfkB
+PUL0640_GCMeta_00079688_C0	fructan	3.A.1.2.1|Peripla_BP_1,9.B.238.3.5|HATPase_c,DEGU_BACSU|Response_reg|GerE,3.A.1.1.57|SBP_bac_1,4.A.6.1.9,4.A.6.1.27,4.A.6.1.19,4.A.6.1.6,null,CBM66_e32|GH32_e195|CBM66_e32
+PUL0641_GCMeta_00102024_C0	fructan	null,MarR,LacI|CYTR_ECOLI|Peripla_BP_3,4.A.1.2.16|PTS_EIIC|Peptidase_M23,GH32_e67,PfkB,PadR,null
+PUL0643_GCMeta_00085159_C0	xylan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH43_2|CBM6_e71,GH3_e232,GH43_17,Peptidase|S09.UPW|4.C.3.1.11,CBM48_e102|CE1_e22|Peptidase|S09.UNW,CE6_e11|CBM48_e168|CE1_e22|Peptidase|S09.UNW,1.B.38.1.10,1.B.14.6.17,GH43_7|CBM13_e223,null,CBM48_e68|CE1_e22|Peptidase|S09.UNW
+PUL0646_GCMeta_00085185_C0	beta-glucan	GH3_e420,GH158_e5,CBM103_e7,null,1.B.14.6.17,Y_Y_Y|GerE
+PUL0663_GCMeta_00050396_C0	arabinogalactan	PL42_e0,GH43_17,GH43_24,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,null
+PUL0664_GCMeta_00050396_C0	arabinogalactan	1.B.14.6.1,1.B.38.1.10,null,null,GH43_e240,GH28_e312,GH36_e127,Sulfatase|S1_14,GH43_e240,GH27_e28,Sulfatase|S1_8,GH2_18,GH28_e312,Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0665_GCMeta_00035507_C0	pectin	GH30_4,null,null,1.B.14.6.17,null,null,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH18_e39
+PUL0680_GCMeta_00096568_C0	beta-glucan	CE20_e14|GH43_16|CBM6_e42,GH31_4,GH2_10,GH42_e15,GH2_10,GH97_e64,GH5_4,null,null,1.B.14.6.17,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH2_2,GH43_33
+PUL0687_GCMeta_00089878_C0	xylan	2.A.2.3.4,null,GH10_e190,GH43_1,GH43_12|CBM91_e49,1.B.14.6.1,null
+PUL0688_GCMeta_00035507_C0	galactan	GH95_e15,1.B.14.6.17,null,null,null
+PUL0689_GCMeta_00035507_C0	galactan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,null,null,null,GH2_17|CBM32_e133,GH3_e340,null,GH43_10|CBM91_e12,GH36_e160
+PUL0690_GCMeta_00035507_C0	galactan	GH92_e46,Sigma70_r2|Sigma70_r4_2,FecR,1.B.14.6.1,null,GH43_17,GH3_e300,GH97_e64
+PUL0718_GCMeta_00037229_C0	alginate	null,Peptidase|S09.UPB,PL38_e24,1.A.115.1.5,2.A.1.14.25,AA18_e1,PL17_2,PL6_e36|PL6_1,8.A.46.1.5,1.B.14.6.17,GntR|UXUR_ECOLI
+PUL0721_GCMeta_00089878_C0	host glycan	1.B.14.6.17,8.A.46.1.4,CBM93_e0|GH33_e121,GH20_e112,null,CE20_e48,GH2_13,GH20_e12,null,GH20_e188|CBM32_e198,GH92_e13,GH2_1,CE9_e7|Peptidase|M38.UPW
+PUL0743_GCMeta_02134145_C0	xylan	9.B.33.1.1|HATPase_c,Response_reg|HTH_18,3.A.1.1.9|SBP_bac_1,3.A.1.1.9,3.A.1.1.9,GH51_1,null,GH43_10|CBM91_e32,GH39_e74,Peptidase|S09.UPW,GH182_e0
+PUL0745_GCMeta_00037229_C0	pectin	Reg_prop|Y_Y_Y|HTH_18,null,Sigma70_r2|Sigma70_r4_2,1.B.14.6.17,null,null,null,GH30_2,GH28_e276,GH146_e41,Peptidase|S12.UPW
+PUL0747_GCMeta_00079453_C0	pectin	1.A.23.4.5,GH29_e124|CBM32_e372,GH2_10,GH20_e142,Sulfatase|S1_11,null,1.B.14.6.17
+PUL0750_GCMeta_00050018_C0	beta-glucan	null,null,null,9.B.101.3.1,GH3_e208,null,1.B.14.6.2,GH5_4,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0751_GCMeta_00078155_C0	host glycan	LACI_ECOLI|LacI|Peripla_BP_3,GH2_10,2.A.1.5.1,null
+PUL0756_GCMeta_00050383_C0	host glycan	1.B.14.6.2,8.A.46.2.1,GH85_e14,null,GH84_e31|CBM32_e32,GH92_e0,GH20_e12,GH20_e188|CBM32_e198,2.A.1.25.6,GH130_2,GH92_e13
+PUL0757_GCMeta_00050383_C0	host glycan	null,GH85_e27,null,8.A.46.2.1,1.B.14.6.13
+PUL0768_GCMeta_00050018_C0	pectin	Reg_prop|Y_Y_Y|HTH_18,GH2_1,GH53_e35,8.A.46.1.1,1.B.14.6.1,PL1_e160
+PUL0789_GCMeta_00085159_C0	pectin	CBM6_e73,Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,SIGW_BACSU|Sigma70_r2|Sigma70_r4_2,1.B.14.6.17,null,null,null
+PUL0793_GCMeta_00085159_C0	arabinogalactan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,null,GH146_e18,null,null,null,1.B.14.6.1,GH127_e2,null,GH97_e64,GH43_34|CBM32_e8,GH127_e4,Peptidase|S09.UPB
+PUL0794_GCMeta_00085159_C0	arabinogalactan	GH43_29,GH51_2,GH43_4,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,1.B.14.6.17,null,1.B.14.6.16,null,null,GH43_4,null,2.A.21.3.19,NUDIX,null,null,null,GH146_e41,GH97_e18,GH51_1,null,null,GH28_e80
+PUL0017_GCMeta_02133603_C0	beta-glucan	GH94_e12,3.A.1.1.34,3.A.1.1.34,SBP_bac_1,Response_reg|HTH_18,dCache_1|9.B.33.1.2|HATPase_c,3.A.1.1.57|SBP_bac_1
+PUL0017_GCMeta_02134952_C2	beta-glucan	3.A.1.1.57|SBP_bac_1,dCache_1|9.B.33.1.4|HATPase_c,Response_reg|HTH_18,SBP_bac_1,3.A.1.1.34,3.A.1.1.34,GH94_e12
+PUL0045_GCMeta_00100573_C0	xylan	GH67_e0,GH43_1,GH10_e190,2.A.2.3.2,CE20_e27,CBM4_e49|CBM4_e26|GH10_e101,null,null,1.B.14.6.1,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0053_GCMeta_02133394_C0	alginate	null,null,2.A.1.14.25,PL17_2,PL6_e35,null,GntR
+PUL0064_GCMeta_02372264_C0	beta-glucan	1.B.14.6.17,null,null,null,null,GH5_4,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH31_4,GH2_1,GH3_e425
+PUL0093_GCMeta_00100086_C0	host glycan	2.A.1.14.14,null,PIG-L,null,HTH_18,8.A.1.6.2,2.A.6.2.37,null,null,null,null,3.A.1.126.5,1.C.105.2.12,null,HATPase_c,Response_reg|WALR_BACSU|Trans_reg_C,CE9_e7|Peptidase|M38.UPW,GH2_1,GH92_e13,GH20_e188|CBM32_e198,null,GH20_e12,GH2_13,CE20_e48
+PUL0101_GCMeta_00100639_C0	host glycan	GH97_e22,GH115_e10,GH3_e98,null,null,Peptidase|U32.001,null,null,null,2.A.4.7.2,null,null,null,null,2.A.7.6.2,null,null,AraC_binding|HTH_18,CBM67_e28|GH78_e85
+PUL0106_GCMeta_00101456_C1	host glycan	GH2_1,null,2.A.115.1.2,GH2_13,GH20_e12,null,1.B.14.6.16,null,null,null,null,null,null,5.B.14.1.1,null,null,null,null,Pribosyltran,Pyr_redox
+PUL0112_GCMeta_00101456_C1	host glycan	GH2_1,null,2.A.115.1.2,GH2_13,GH20_e12,null,1.B.14.6.16,null,null,null,null,null,null,5.B.14.1.1,null,null,null,null,Pribosyltran,Pyr_redox,null,9.B.156.3.1
+PUL0142_GCMeta_00101398_C0	alpha-glucan	GH13_30,3.A.1.1.45|SBP_bac_1,CYTR_ECOLI|LacI|Peripla_BP_3,3.A.1.1.45,3.A.1.1.45
+PUL0178_GCMeta_00100594_C0	beta-mannan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,null,GH26_e114,GH26_e175,GH36_e36,GH130_1,2.A.2.3.6,null,null,null
+PUL0179_GCMeta_00100543_C0	beta-mannan	null,null,CE7_e15|Peptidase|S09.UPW,2.A.2.3.6,GH130_1,GH26_e175,GH26_e89,Peptidase|S09.UNW,null,1.B.38.1.10,1.B.14.6.17,null,null,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0180_GCMeta_00100180_C0	beta-mannan	2.A.38.1.1,TrkA_C,null,Peptidase|S09.UPC,null,null,Sulfatase|S1_16,GH29_e37,Sulfatase|S1_27,8.A.46.3.4,1.B.14.6.17,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,2.A.1.14.25,GH29_e129,null
+PUL0180_GCMeta_00100749_C1	beta-mannan	2.A.64.2.1,9.B.97.3.1,null,null,GH29_e129,2.A.1.14.25,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,8.A.46.3.4,Sulfatase|S1_27,GH29_e37,GH36_e84,Sulfatase|S1_16,null,null,Peptidase|S09.UPC,null,TrkA_C,2.A.38.1.1
+PUL0189_GCMeta_00100543_C0	pectin	GH92_e13,null,1.B.14.6.17,null,PL1_2,null,GH43_18,CBM67_e80|GH78_e43,GH28_e278,CE19_e5|Peptidase|S09.UPW,null,CBM67_e35|GH78_e2|GH33_e82,GH140_e18,GH95_e26
+PUL0204_GCMeta_00100183_C0	alpha-glucan	GH13_36,1.B.38.4.2,1.B.38.4.1,8.A.46.1.1,1.B.14.6.1,GH97_e22,GH13_46
+PUL0251_GCMeta_00100183_C0	host glycan	null,1.B.14.6.17,null,null,CBM32_e83,null
+PUL0263_GCMeta_02372264_C0	xylan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.1,null,null,CBM4_e37|CBM22_e4|GH10_e28
+PUL0273_GCMeta_00101398_C0	galactan	CCPA_PRIMG|LacI|Peripla_BP_3,3.A.1.1.48,3.A.1.1.48,GH42_e28,3.A.1.1.44|SBP_bac_1
+PUL0275_GCMeta_00101398_C0	alpha-glucan	GH13_30,3.A.1.1.45|SBP_bac_1,CYTR_ECOLI|LacI|Peripla_BP_3,3.A.1.1.45,3.A.1.1.45,9.B.28.1.3,GH77_e2,GH13_44
+PUL0289_GCMeta_00101230_C0	xylan	1.B.14.6.17,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH97_e18,GH3_e232,GH43_10|CBM91_e72,GH146_e41,GH115_e7,CE6_e11|CE1_e22|Peptidase|S09.UPW,null,GH43_12|CBM91_e49,null,1.B.14.6.17
+PUL0291_GCMeta_00100636_C0	host glycan	HTH_DeoR|GLPR_ECOLI|DeoRC,PfkB,null,null,null,null,GH31_13,2.A.2.3.9,2.A.2.3.15,1.B.35.2.2
+PUL0306_GCMeta_00100573_C0	pectin	GH2_1,GH53_e22,null,8.A.46.1.1,1.B.14.6.1,GH147_e0,Reg_prop|Y_Y_Y|HisKA|HATPase_c|HTH_18
+PUL0327_GCMeta_00101038_C0	alpha-glucan	GH13_31,CBM34_e15|GH13_20,3.A.1.1.27|SBP_bac_1,3.A.1.1.27,3.A.1.1.27
+PUL0333_GCMeta_00101461_C0	beta-glucan	null,GH30,GH9_e31,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH31_3,1.B.14.6.17,null,null,null,3.A.1.15.15,null,null,9.B.27.3.1,null,null,Peptidase|S09.UPB,null,null,PALP,null,null
+PUL0334_GCMeta_00101461_C0	beta-glucan	null,1.A.115.1.5,null,Response_reg|EVGA_ECOLI|GerE,HATPase_c,null,CE4_e140,GT117_e5,ATPase_2,CE20_e2,null,null,GH30,GH9_e31,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH31_3,1.B.14.6.17,null,null
+PUL0335_GCMeta_00101461_C0	xylan	GH16_3,GH158_e5,GH3_e420,null,null,1.A.43.1.1,null,GH97_e22,Fer4,AraC_binding|HTH_18,Peptidase|C44.UNW|Pribosyltran,Peptidase|M20.003,null,Peptidase|M48.UNW,null,null,null,GH13_46,TPR_1,3.B.1.1.2,3.B.1.1.7,null,3.B.1.1.2,Glyoxalase,null,Response_reg|ZRAR_ECOLI|AAA|HTH_8
+PUL0356_GCMeta_02516152_C0	host glycan	null,null,GH18_e24,8.A.46.2.2,1.B.14.6.13,FecR,Sigma70_r2|Sigma70_r4_2
+PUL0382_GCMeta_02516152_C0	host glycan	null,GH2_10,2.A.115.1.1,GH109_e5,CBM32_e256,null,null,1.B.14.6.17,FecR,null,Sigma70_r2|Sigma70_r4_2
+PUL0384_GCMeta_02513055_C0	host glycan	PL15_2,2.A.1.7.18,MLC_ECOLI,null,Sulfatase|S1_11,PL12_2,GH88_e34,8.A.46.1.3,1.B.14.6.1,null,PL12_2
+PUL0392_GCMeta_00100594_C0	xylan	null,null,1.B.14.6.17,Sigma70_r2|Sigma70_r4_2,GH67_e0,2.A.2.3.6,CE20_e27,CBM48_e14|GH13_14
+PUL0416_GCMeta_00100594_C0	pectin	2.A.1.1.55,null,1.B.14.6.17,null,null,null,null,null,CE20_e13,null
+PUL0418_GCMeta_00100573_C0	pectin	null,null,CE1_e22|Peptidase|S09.UPW,CE1_e22|Peptidase|S09.UPA,null,null,null,null,1.B.14.6.1
+PUL0419_GCMeta_00100573_C0	pectin	CBM67_e3|GH78_e29,2.A.2.3.6,GH130_1,GH140_e4,GH5_5,GH2_13,GH5_5,null,null,1.B.14.6.17,GH5_2
+PUL0421_GCMeta_00100573_C0	alpha-glucan	GH13_46,GH97_e22,1.B.14.6.1,8.A.46.1.1,1.B.38.4.1,1.B.38.4.2,CBM98_e0|CBM48_e54|GH13_47
+PUL0424_GCMeta_00100573_C0	host glycan	null,null,GH18_e37,8.A.46.2.1,1.B.14.6.13,null,null,1.B.14.6.13,8.A.46.2.2,GH18_e37,null,null,GH163_e7,2.A.1.25.6,GH130_2,GH92_e13
+PUL0427_GCMeta_00100573_C0	pectin	GH53_e22,null,8.A.46.1.1,1.B.14.6.1,GH147_e0
+PUL0467_GCMeta_02516152_C0	host glycan	Sulfatase|S1_20,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,null,GH18_e598,1.B.14.6.17,8.A.46.3.4,null,Sulfatase|S1_11,GH20_e142,GH2_10,GH29_e124|CBM32_e372,Sulfatase|S1_15,1.A.23.4.5
+PUL0472_GCMeta_02516152_C0	host glycan	null,GH43_8|CBM91_e65,GH130_3,GH92_e26,GH92_e84,CE20_e27,1.B.14.6.1,null,null,null,null,null,null,null,null,1.B.14.6.17,null,null,null,CE1_e22|Peptidase|S09.UPW,CBM67_e56|GH78_e102,null,GH2_17|CBM32_e404,GH92_e20,GH38_e75,null,Sigma70_r2|Sigma70_r4_2,null
+PUL0473_GCMeta_00101230_C0	alpha-glucan	GH13_48|CBM56_e2|CBM56_e2|CBM26_e15|Peptidase|U69.UPW,GH97_e36,GH13_48,1.B.38.4.3,8.A.46.1.5,1.B.14.6.1,FecR,Sigma70_r2|Sigma70_r4_2
+PUL0474_GCMeta_00101230_C0	xylan	Y_Y_Y|GerE,1.B.14.6.17,8.A.46.1.5,GH30_1,GH30_1,GH3_e331,null,GH30_3,GH3_e252
+PUL0476_GCMeta_00101230_C0	pectin	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,1.B.38.1.7,GH5_13,GH43_18,GH2_18,GH43_26,null,GH43_31,GH29_e124|CBM32_e372|CBM32_e372,PIG-L
+PUL0477_GCMeta_00101230_C0	beta-glucan	Y_Y_Y|GerE,1.B.14.6.17,1.B.38.1.10,CBM102_e23|CBM102_e23,CBM103_e0|GH16_3,GH16_3
+PUL0478_GCMeta_00101230_C0	alpha-mannan	CCPA_PRIMG|LacI|Peripla_BP_3,1.B.14.6.2,8.A.46.2.2,GH2_e27|GH2_13,GH92_e46,GH92_e84,GH125_e1,null
+PUL0479_GCMeta_00101230_C0	pectin	GH89_e0,1.B.14.6.1,null,GH92_e24,GH92_e49,null,null,null,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,GH2_10,9.B.169.4.5,2.A.21.3.2,GH28_e78,GH28_e30,GH51_2,GH95_e1,GH2_1,GH36_e153|GH27_e67,GH43_19|GH43_34
+PUL0480_GCMeta_00101230_C0	xylan	GH3_e252,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,null,null,GH10_e139,GH16_e804,GH8_e49,2.A.2.3.6
+PUL0482_GCMeta_00101230_C0	pectin	CBM67_e35|GH78_e2,GH142_e6,GH95_e26,CE19_e6|Peptidase|S09.UPW,CBM67_e80|GH78_e86,GH143_e2,GH43_18,GH28_e278,GH140_e18,PL29_e7,PL1_2,null,PL1_2,null,1.B.14.6.1,CE8_e20,GH127_e16,PL1_2,GH139_e0,CE20_e13,GH106_e0|GH106_e50,GH2_10,GH137_e4,null,GH78_e1,AraC_binding|HTH_18
+PUL0483_GCMeta_00101230_C0	pectin	GH105_e17,GH106_e0,1.B.14.6.1,null,CE20_e18,GH117_e23|GH117_e23,null,null,GH28_e232,null,CE12_e99|CE12_e69,GH2_11
+PUL0484_GCMeta_00101230_C0	pectin	CE12_e38,GH28_e126,PL10_1|CE8_e200,GH43_10|CBM91_e12,GH105_e116,GH105_e116,GH105_e54,Peptidase|S09.UNW,8.A.46.1.6,1.B.14.6.1,GH28_e221,CCPA_PRIMG|LacI|Peripla_BP_1
+PUL0488_GCMeta_00101230_C0	beta-mannan	GH97_e64,GH5_7,GH26_e227,null,GH130_1,2.A.2.3.6,GH26_e234,AraC_binding|HTH_18,1.B.14.6.17,null,null,null,GH27_e32,GH5_2
+PUL0527_GCMeta_00100573_C0	beta-glucan	GH3_e208,GH43_12|CBM91_e19,GH43_12|CBM91_e68,GH5_4,1.B.14.6.17,1.B.38.1.10,null,GH9_e31,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH31_4,GH2_1,GH3_e425,9.B.174.1.1|Peptidase|S41.010,null,HATPase_c,null
+PUL0529_GCMeta_00100594_C0	pectin	GH105_e116,CE8_e126|Peptidase|A02.UPW,CE12_e70|CE8_e211,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,PL1_2,PL1_2,PL1_2,null,8.A.46.1.2,1.B.14.6.1,9.B.116.3.3,LytTR,PL1_2,null,null,PL1_2,1.B.14.6.17,8.A.46.1.3,null,null,CE8_e8,GH28_e300,GH3_e232
+PUL0532_GCMeta_02134938_C0	arabinogalactan	GH51_2,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,null,null,GH43_4,null,2.A.21.3.19,NUDIX,null,null,null,GH146_e41,GH51_1
+PUL0532_GCMeta_02372264_C1	arabinogalactan	GH51_1,GH146_e41,null,null,null,NUDIX,2.A.21.3.19,null,GH43_4,null,null,1.B.14.6.17,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH43_4,GH51_2,null
+PUL0534_GCMeta_02372264_C0	pectin	GH133_e11,CBM98_e3|CBM48_e187|GH13_47,1.B.38.4.2,null,8.A.46.1.1,1.B.14.6.1,GH2_1,GH53_e34,GH147_e2
+PUL0535_GCMeta_02134938_C0	arabinogalactan	GH43_24|GH16_3,GH16_3,CBM32_e406,null,1.B.14.6.17,null,1.B.14.6.17,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0535_GCMeta_02372264_C1	arabinogalactan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,1.B.14.6.17,null,1.B.14.6.17,null,CBM32_e406,GH16_3,GH43_24|GH16_3
+PUL0536_GCMeta_02372264_C0	host glycan	Peripla_BP_3|HTH_18,GH2_16,XYLR_BACSH,null,1.B.38.1.10,1.B.14.6.17
+PUL0537_GCMeta_02134938_C0	beta-glucan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH157_e1,null,1.B.14.6.17,null,GH3_e208,GH3_e300
+PUL0538_GCMeta_02372264_C0	beta-mannan	null,null,2.A.2.3.5,GH130_1,GH26_e175,GH26_e114|GH26_e114,null,null,null,1.B.14.6.17,GH5_2,GH5_7,CE7_e15|Peptidase|S09.UPW,HTH_18,GH3_e86
+PUL0539_GCMeta_02134938_C0	pectin	CE20_e13|GH105_e22,GH106_e0,PL11_e1,GH28_e300,null,null,2.A.7.6.2,null,GH105_e28,AraC_binding|HTH_18,1.B.14.6.1,null,PL1_2,Sulfatase|S1_20
+PUL0541_GCMeta_02134938_C0	host glycan	Sulfatase|S1_15,1.B.14.6.1,8.A.46.1.3,PL8_2
+PUL0543_GCMeta_02134938_C0	beta-glucan	PL38_e52|GH88_e11,GH2_2|CBM57_e50,null,1.B.14.6.16,null,GH30_3
+PUL0545_GCMeta_02372264_C0	xylan	CBM48_e68|CE1_e22|Peptidase|S09.UNW,null,GH43_7|CBM13_e223,1.B.14.6.17,null,GH9_e1,GH43_17,GH3_e232,GH43_2|CBM6_e71,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0546_GCMeta_02134938_C0	arabinogalactan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,CBM13_e382,GH2_1,1.B.14.6.1,null,CBM32_e183,GH30_4,GH51_2
+PUL0546_GCMeta_02372264_C1	arabinogalactan	GH51_2,GH30_4,CBM32_e183,null,1.B.14.6.1,GH2_1,CBM13_e382,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null
+PUL0547_GCMeta_02134938_C0	beta-mannan	GH3_e420,GH2_13,GH26_e119,GH173_e1,GH173_e5,null,1.B.14.6.17,GH130_5,2.A.21.3.19,HTH_18
+PUL0547_GCMeta_02372264_C1	beta-mannan	GH26_e119,GH173_e1,GH173_e5,null,8.A.46.1.4,1.B.14.6.1,GH130_5,2.A.21.3.19,HTH_18
+PUL0548_GCMeta_02372264_C0	pectin	GH28_e26,GH92_e46,GH92_e82,null,1.B.14.6.1,FecR,Sigma70_r2|Sigma70_r4_2
+PUL0550_GCMeta_02372264_C0	host glycan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH3_e232,null,null,1.B.14.6.1,CE8_e83,PL1_2
+PUL0552_GCMeta_02372264_C0	arabinogalactan	CBM67_e80|GH78_e43,GH143_e0|GH142_e6,GH43_18,null,PL1_2,null,1.B.14.6.17
+PUL0555_GCMeta_00100180_C0	host glycan	9.B.238.3.3|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,null,PL33_1,GH88_e11,null,GH20_e236,GH2_2,GH154_e28
+PUL0555_GCMeta_00100749_C1	host glycan	GH154_e28,GH2_2,GH20_e236,null,GH88_e11,PL33_e16,null,1.B.14.6.17,9.B.238.3.3|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0565_GCMeta_00100594_C0	beta-mannan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,null,GH26_e114,GH26_e175,GH36_e36,GH130_1,2.A.2.3.6,null
+PUL0571_GCMeta_00100438_C0	chitin	GH4_e47,CHBR_ECOLI|HTH_18,4.A.3.2.7|PTS_EIIC,4.A.3.2.7,null,null
+PUL0571_GCMeta_02010364_C3	chitin	null,GH4_e47,CHBR_ECOLI|HTH_18,4.A.3.2.1,4.A.3.2.1|PTS_EIIC,4.A.3.2.7
+PUL0646_GCMeta_02137664_C0	beta-glucan	Y_Y_Y|GerE,1.B.14.6.17,null,GH158_e5,GH3_e420
+PUL0662_GCMeta_00100086_C0	beta-mannan	GH130_1,GH26_e175,null,1.B.38.1.10,1.B.14.6.17,CE7_e15|Peptidase|S09.UPW,GH5_7,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0680_GCMeta_00101461_C0	beta-glucan	CE20_e14|GH43_16|CBM6_e42,GH31_4,GH29_e135,GH2_10,GH42_e15,GH2_10,GH97_e64,GH5_4,null,null,1.B.14.6.17,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH2_2,GH43_33
+PUL0687_GCMeta_00100086_C0	xylan	null,1.B.14.6.1,GH43_12|CBM91_e49,GH43_1,GH10_e190,2.A.2.3.4
+PUL0690_GCMeta_00100183_C0	galactan	GH97_e64,GH3_e300,GH43_17,null,1.B.14.6.1,FecR,Sigma70_r2|Sigma70_r4_2
+PUL0714_GCMeta_00100573_C0	alpha-glucan	null,GH13_46,GH97_e22,1.B.14.6.1,8.A.46.1.1,1.B.38.4.1,1.B.38.4.2,CBM98_e0|CBM48_e54|GH13_47
+PUL0718_GCMeta_00100573_C1	alginate	null,Peptidase|S09.UPB,PL38_e24,1.A.115.1.5,2.A.1.14.25,AA18_e1,PL17_2,PL6_e36|PL6_1,8.A.46.1.5,1.B.14.6.17
+PUL0723_GCMeta_00100086_C0	pectin	1.B.14.6.17,null,null,GH78_e142,CE15_e0|Peptidase|S09.UPW,PL11_e1,GH106_e94|GH28_e7,GH105_e17,GH42_e27,GH43_18|GH43_34|CBM32_e389,GH2_20,CE12_e76,GH28_e223,null,null,GH28_e34,GH106_e0
+PUL0724_GCMeta_00100086_C0	pectin	null,null,GH78_e142,CE15_e0|Peptidase|S09.UPW,PL11_e1,GH106_e94|GH28_e7,GH105_e17,GH42_e27,GH43_18|GH43_34|CBM32_e389,GH2_20,CE12_e76,GH28_e223,null,null,GH28_e34,GH106_e0
+PUL0743_GCMeta_02133603_C0	xylan	9.B.33.1.7|HATPase_c,Response_reg|HTH_18,3.A.1.1.9|SBP_bac_1,3.A.1.1.9,3.A.1.1.9,GH51_1,null,GH43_10|CBM91_e32,GH39_e74,Peptidase|S09.UPW,GH182_e0
+PUL0747_GCMeta_02513055_C0	pectin	1.A.23.4.5,GH29_e124|CBM32_e372|CBM32_e372,GH2_10,Sulfatase|S1_11,null,1.B.14.6.1,9.B.238.3.2|HisKA|HATPase_c|Response_reg
+PUL0756_GCMeta_00101195_C0	host glycan	1.B.14.6.2,8.A.46.2.1,GH85_e14,GH84_e31|CBM32_e32,GH92_e0,GH20_e12,GH20_e188|CBM32_e198,2.A.1.25.6,GH130_2,GH92_e13
+PUL0768_GCMeta_02374836_C0	pectin	PL1_e160|CBM77_e1,1.B.14.6.1,8.A.46.1.1,null,GH53_e35,GH2_1,Reg_prop|Y_Y_Y|HTH_18
+PUL0789_GCMeta_00100573_C0	pectin	null,null,null,1.B.14.6.17,SIGW_BACSU|Sigma70_r2|Sigma70_r4_2,null,Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,CBM6_e73,GH28_e57
+PUL0789_GCMeta_02513055_C1	pectin	null,null,null,1.B.14.6.17,SIGW_BACSU|Sigma70_r2|Sigma70_r4_2,null,Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH28_e57
+PUL0794_GCMeta_02390519_C0	arabinogalactan	GH28_e80,null,null,GH51_1,null,null,null,NUDIX,2.A.21.3.19,null,GH43_4,null,1.B.14.6.1,null,1.B.14.6.17,null,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH43_4,GH51_2,GH43_29
+PUL0795_GCMeta_00101230_C0	beta-glucan	GH95_e1,CE20_e27,GH5_4,GH3_e413,GH39_e131,GH97_e35,GH31_3,GH2_1,null,null,1.B.14.6.17
+PUL0163_GCMeta_00340095_C0	alpha-mannan	GH92_e46,GH76_e36,null,null,null,1.B.14.6.17,null,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH92_e84,null,GH76_e45,GH125_e1,GH130_3,null,null,null,GT32_e31,GT32_e206,GH38_e34|CBM32_e185
+PUL0207_GCMeta_00340340_C0	host glycan	PL12_1,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,GH88_e0,4.A.6.1.14,1.A.115.1.5
+PUL0376_GCMeta_00340095_C0	host glycan	1.B.14.6.17,null,1.B.14.6.16,null,GH16_3,GH18_e33,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0377_GCMeta_00340095_C0	host glycan	PL8_2,Sulfatase|S1_27,GH88_e11,null,1.B.14.6.17,1.B.38.1.10,null,null,null,1.B.93.3.1,GH2_10,8.A.1.6.3,2.A.6.2.22,2.A.6.2.42,null,null,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,Sulfatase|S1_15,1.B.14.6.17,8.A.46.1.3,null,null,PL29_e9,null,null
+PUL0384_GCMeta_00340095_C0	host glycan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,PL12_2,null,1.B.14.6.1,null,GH88_e34,PL12_2,Sulfatase|S1_11,null,MLC_ECOLI,2.A.1.7.18,PL15_2
+PUL0677_GCMeta_01261266_C3	beta-glucan	3.A.1.2.19,GH179_e1,Peripla_BP_3,null
+PUL0677_GCMeta_01264502_C1	beta-glucan	3.A.1.2.19,GH179_e0,Peripla_BP_3,null
+PUL0122_GCMeta_00794153_C0	galactan	GH42_e1,3.A.1.5.13,GH2_10,GH36_e80,null,null
+PUL0695_GCMeta_00801350_C0	xylan	SBP_bac_1,3.A.1.1.60,3.A.1.1.18,XYLR_BACSH|MarR,CBM22_e1|CBM22_e45|GH10_e141
+PUL0695_GCMeta_00803613_C1	xylan	SBP_bac_1,3.A.1.1.4,3.A.1.1.18,XYLR_BACSH|Fe_dep_repress,CBM22_e45|CBM22_e45|GH10_e141
+PUL0696_GCMeta_00801350_C0	xylan	GH2_1,null,null,GH67_e1,PHOP_BACSU|Response_reg|HTH_18,dCache_1|HATPase_c,3.A.1.1.29,3.A.1.1.29,3.A.1.1.10,null,3.A.1.1.29|SBP_bac_1
+PUL0696_GCMeta_00803613_C1	xylan	null,GH67_e1,Response_reg|HTH_18,HATPase_c,3.A.1.1.29,3.A.1.1.29,3.A.1.1.10,null,3.A.1.1.29|SBP_bac_1
+PUL0001_GCMeta_00003108_C1	beta-mannan	GH113_e26,null,GH36_e73,LacI|PURR_ECOLI|Peripla_BP_3,SBP_bac_1|3.A.1.1.21,3.A.1.1.52,3.A.1.1.57,null,GH130_1,GH130_2,CE2_e6,CE17_e2|CBM35inCE17,GH1_e86
+PUL0008_GCMeta_00004060_C2	fructan	Peripla_BP_1|HisKA|HATPase_c|Response_reg|HTH_18,null,PfkB,2.A.1.7.17,GH32_e16,GH32_e129,null,1.B.38.1.10,1.B.14.6.17,null
+PUL0012_GCMeta_00000099_C0	chitin	null,GH94_e0,GH20_e141,null,GH9_e55,3.A.1.5.20,3.A.1.5.15,3.A.1.5.14,3.A.1.5.16,SBP_bac_5|3.A.1.5.7,HisKA|HATPase_c|Response_reg|PAS
+PUL0018_GCMeta_00002105_C1	host glycan	LacI|KDGR_BACSU|Peripla_BP_1|Peripla_BP_3,PL12_1,null,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,GH88_e0,4.A.6.1.14,1.A.115.1.2,null,PfkB,null,CBM70_e0|PL8_1
+PUL0018_GCMeta_00003172_C0	host glycan	CBM70_e0|PL8_1,null,PfkB,null,1.A.115.1.2,4.A.6.1.14,GH88_e0,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,null,PL12_e0,LacI|KDGR_BACSU|Peripla_BP_1|Peripla_BP_3
+PUL0018_GCMeta_00006534_C3	host glycan	LacI|KDGR_BACSU|Peripla_BP_1|Peripla_BP_3,PL12_e0,null,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,GH88_e0,4.A.6.1.14,1.A.115.1.2,null,PfkB,null
+PUL0018_GCMeta_02173802_C5	host glycan	LacI|KDGR_BACSU|Peripla_BP_1|Peripla_BP_3,PL12_1,null,4.A.6.1.14,4.A.6.1.14,GH88_e0,4.A.6.1.14,1.A.115.1.2,null,PfkB,null,CBM70_e0|PL8_1
+PUL0018_GCMeta_02662824_C6	host glycan	null,PfkB,null,1.A.115.1.2,4.A.6.1.14,GH88_e0,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,null
+PUL0018_GCMeta_03719788_C7	host glycan	LacI|KDGR_BACSU|Peripla_BP_1|Peripla_BP_3,PL12_1,null,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,GH88_e0,4.A.6.1.14,1.A.115.1.2,null,PfkB,null
+PUL0019_GCMeta_03056587_C0	beta-glucan	HTH_11|Mga,4.A.3.2.2,4.A.3.2.2|PTS_EIIC,4.A.3.2.2,GH4_e47,null
+PUL0020_GCMeta_00004325_C0	host glycan	PL8_e19,null,PfkB,null,1.A.115.1.5,null,HTH_IclR|IclR,null,GH88_e0,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,null,null,PL12_1,null
+PUL0024_GCMeta_00004128_C0	fructan	2.A.40.2.1,HTH_3,null,NAC_ECOLI|HTH_1|LysR_substrate,3.A.1.135.10,3.A.1.135.5,LacI|GALR_ECOLI|Peripla_BP_1,4.A.1.2.16|PTS_EIIC,GH32_e163,null
+PUL0037_GCMeta_00007193_C0	galactan	GT121_e272,GH13_18,3.A.1.1.28,GH36_e73,AraC_binding|HTH_18,HTH_11
+PUL0037_GCMeta_01556076_C1	galactan	HTH_11,AraC_binding|HTH_18,GH36_e73,3.A.1.1.28|SBP_bac_1,3.A.1.1.28,3.A.1.1.28,GH13_18,GT121_e272
+PUL0037_GCMeta_02662477_C3	galactan	HTH_11,AraC_binding|HTH_18,GH36_e73,3.A.1.1.28|SBP_bac_1,3.A.1.1.28,3.A.1.1.28,GH13_18
+PUL0045_GCMeta_02669776_C1	xylan	GH67_e0,GH43_1,GH10_e190,2.A.2.3.2,CE20_e27,CBM4_e26|CBM4_e26|GH10_e101,null,null,1.B.14.6.1
+PUL0053_GCMeta_02266468_C2	alginate	null,GntR,null,PL6_e35,PL17_2,2.A.1.14.25,null,null
+PUL0055_GCMeta_00001710_C0	alginate	PL17_2,PL6_e36|PL6_1,8.A.46.1.5,1.B.14.6.17,null,GntR|UXUR_ECOLI
+PUL0055_GCMeta_02979397_C2	alginate	PL17_2,PL6_e36|PL6_1,null,8.A.46.1.5,1.B.14.6.17,null,GntR|UXUR_ECOLI
+PUL0067_GCMeta_00003009_C0	beta-glucan	GH43_12|CBM91_e68,GH3_e425,GH95_e19,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH31_4,1.B.14.6.17,8.A.46.1.4,null,GH5_4,GH2_1
+PUL0082_GCMeta_02735467_C0	galactan	GH4_e17,3.A.1.1.41,3.A.1.1.53,SBP_bac_1,LacI|CYTR_ECOLI|Peripla_BP_3,CE19_e8|Peptidase|S09.UPW
+PUL0088_GCMeta_00003098_C0	galactan	AraC_binding|HTH_18,GH36_e73,3.A.1.1.28|SBP_bac_1,3.A.1.1.28,3.A.1.1.28,GH13_18,3.A.1.1.28|TOBE,GH13_31
+PUL0092_GCMeta_00000899_C0	host glycan	null,1.B.14.6.17,8.A.46.1.4,CBM93_e0|GH33_e121,GH20_e112,null,CE3|CE20_e48,GH2_13,GH20_e12,null
+PUL0092_GCMeta_00002475_C5	host glycan	1.B.14.6.17,8.A.46.1.4,CBM93_e0|GH33_e121,GH20_e112,null,CE20_e48,GH2_13,GH20_e12,null
+PUL0092_GCMeta_01928962_C1	host glycan	null,CBM93_e0|GH33_e121,GH20_e112,null,CE20_e48,GH2_13,GH20_e12,null
+PUL0092_GCMeta_02284548_C2	host glycan	null,1.B.14.6.17,8.A.46.1.4,CBM93_e0|GH33_e121,GH20_e112,null,GH2_13,GH20_e12
+PUL0093_GCMeta_00002475_C0	host glycan	CE20_e48,GH2_13,GH20_e12,null,GH20_e188|CBM32_e198,GH92_e13,GH2_1,CE9_e7|Peptidase|M38.UPW,WALR_BACSU|Response_reg|Trans_reg_C,HATPase_c,null,1.C.105.2.12,3.A.1.143.1,null,null,null,null,2.A.6.2.37,8.A.1.6.2,HTH_18,null
+PUL0097_GCMeta_00001922_C1	host glycan	1.B.14.6.1,8.A.46.1.4,CBM93_e0|GH33_e121,GH20_e112,null,CE20_e48,GH2_13,GH20_e12,null,GH20_e188|CBM32_e198,GH92_e13,GH2_1,CE9_e7|Peptidase|M38.UPW,3.A.1.143.1,null
+PUL0098_GCMeta_00003992_C0	host glycan	8.A.46.1.4,1.B.14.6.17,CBM93_e0|GH33_e121,null,2.A.1.32.1,null,null,null,XYLR_BACSH|MarR,HTH_3,null,9.B.223.1.4
+PUL0098_GCMeta_03125930_C2	host glycan	8.A.46.1.4,1.B.14.6.17,CBM93_e0|GH33_e121,null,2.A.1.32.1,null,null,null,XYLR_BACSH|MarR,HTH_3,null
+PUL0100_GCMeta_00004516_C1	chitin	4.A.3.2.1|PTS_EIIC,4.A.3.2.1,CHBR_ECOLI|AraC_binding|HTH_18,GH4_e47,null
+PUL0100_GCMeta_00006731_C3	chitin	4.A.3.2.1|PTS_EIIC,4.A.3.2.1,CHBR_ECOLI|AraC_binding|HTH_AraC|HTH_18,GH4_e47,null
+PUL0101_GCMeta_00000014_C0	host glycan	null,Peptidase|U32.001,null,null,null,2.A.4.7.9,null,null,null,null,2.A.7.6.2,null,null,AraC_binding|HTH_18,CBM67_e28|GH78_e85
+PUL0101_GCMeta_00003107_C1	host glycan	GH115_e4,GH3_e98,null,Peptidase|U32.001,null,null,null,2.A.4.7.9,null,null,null,null,2.A.7.6.2,null,null,AraC_binding|HTH_18,CBM67_e28|GH78_e85
+PUL0101_GCMeta_03125930_C2	host glycan	GH115_e10,GH3_e98,null,null,Peptidase|U32.001,null,null,null,2.A.4.7.2,null,null,null,null,2.A.7.6.2,null,null,AraC_binding|HTH_18,CBM67_e28|GH78_e85
+PUL0106_GCMeta_02303624_C4	host glycan	GH2_21,GH2_1,null,2.A.115.1.2,GH2_13,GH20_e12,null,Trans_reg_C,null,null,null,null,null,5.B.14.1.1,null,null,null,null,Pribosyltran,Pyr_redox
+PUL0106_GCMeta_03326380_C3	host glycan	GH2_1,null,2.A.115.1.2,GH2_13,GH20_e12|CBM32,null,1.B.14.6.16,null,null,null,null,null,null,5.B.14.1.1,null,null,null,null,Pribosyltran,Pyr_redox
+PUL0112_GCMeta_02303624_C2	host glycan	GH2_21,GH2_1,null,2.A.115.1.2,GH2_13,GH20_e12,null,Trans_reg_C,null,null,null,null,null,5.B.14.1.1,null,null,null,null,Pribosyltran,Pyr_redox,null,9.B.156.3.1
+PUL0112_GCMeta_03326380_C4	host glycan	GH2_1,null,2.A.115.1.2,GH2_13,GH20_e12|CBM32,null,1.B.14.6.16,null,null,null,null,null,null,5.B.14.1.1,null,null,null,null,Pribosyltran,Pyr_redox,null,9.B.156.3.1
+PUL0117_GCMeta_00001431_C0	host glycan	Sigma70_r2|Sigma70_r4_2,FecR,GH20_e12,null,null,GH18_e37,8.A.46.2.1,1.B.14.6.13,null,GH18_e439|GH18_e203,8.A.46.2.2,1.B.14.6.13,null,1.B.14.6.13,8.A.46.2.1,GH18_e35|GH18_e50,null,null,GH163_e7,2.A.1.25.6,GH130_2,GH92_e13
+PUL0118_GCMeta_00004848_C0	beta-glucan	GH3_e420,GH158_e5,GH16_3,null,null,1.B.14.6.17,Y_Y_Y|GerE
+PUL0142_GCMeta_02876989_C1	alpha-glucan	3.A.1.1.45,3.A.1.1.45,GALR_ECOLI|LacI|Peripla_BP_3,GH13_30
+PUL0155_GCMeta_02135584_C0	alginate	null,PL15_1,3.A.1.1.10|SBP_bac_1,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10,GntR
+PUL0155_GCMeta_02136146_C1	alginate	GntR|UXUR_ECOLI,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10,3.A.1.1.10|SBP_bac_1,PL15_1,null
+PUL0157_GCMeta_00004325_C0	host glycan	4.A.3.1.1|PTS_EIIC,null,4.A.3.1.3,GH1_e160
+PUL0163_GCMeta_00004060_C0	alpha-mannan	GH92_e46,GH38_e34|CBM32_e185,GT32_e206,GT32_e31,null,null,null,GH130_3,GH125_e1,GH76_e45,null,GH92_e84,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,1.B.14.6.17,null,null,null,GH76_e36,null
+PUL0166_GCMeta_00001170_C0	alpha-glucan	CBM98_e0|CBM48_e54|GH13_47,1.B.38.4.5,8.A.46.1.1,1.B.14.6.1,LacI|CYTR_ECOLI|Peripla_BP_3
+PUL0180_GCMeta_00001170_C0	beta-mannan	2.A.38.1.1,TrkA_C,null,Peptidase|S09.UPC,null,null,Sulfatase|S1_16,GH29_e37,Sulfatase|S1_27,8.A.46.3.4,1.B.14.6.17,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,2.A.1.14.25,GH29_e129,null,null
+PUL0180_GCMeta_00001187_C2	beta-mannan	2.A.38.1.1,TrkA_C,Peptidase|S09.UPC,null,null,Sulfatase|S1_16,GH36_e84,GH29_e37|CBM32_e126,Sulfatase|S1_27,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,2.A.1.14.25,GH29_e129,null,null,9.B.97.3.1,2.A.64.2.1
+PUL0180_GCMeta_02660565_C1	beta-mannan	2.A.38.1.1,TrkA_C,null,Peptidase|S09.UPC,null,null,Sulfatase|S1_16,GH36_e84,GH29_e37,Sulfatase|S1_27,8.A.46.3.4,1.B.14.6.17,2.A.1.14.25,GH29_e129,null,null,9.B.97.3.1,2.A.64.2.1
+PUL0186_GCMeta_00003070_C1	beta-glucan	4.A.3.2.3|PTS_EIIC,null,4.A.3.2.6,HTH_11|Mga,4.A.3.2.2,2.A.123.2.6,GH1_e0
+PUL0189_GCMeta_00001793_C0	pectin	GH95_e26,GH140_e18,CBM67_e35|GH78_e2|GH33_e82,null,CE19_e5|Peptidase|S09.UPW,GH28_e278,CBM67_e27|GH78_e43,GH43_18,null,PL1_2,null,null,1.B.14.6.17,null,GH92_e13
+PUL0190_GCMeta_02669776_C4	pectin	GH51_1,GH146_e41,null,null,null,NUDIX,2.A.21.3.19,null,GH43_4,null,1.B.14.6.17,GH43_4,GH51_2
+PUL0190_GCMeta_02979397_C3	pectin	GH51_1,GH146_e41,null,null,NUDIX,2.A.21.3.19,null,GH43_4,null,null,1.B.14.6.17,GH43_4,GH51_2,GH43_29
+PUL0190_GCMeta_03628127_C2	pectin	GH51_2,GH43_4,1.B.14.6.17,null,null,GH43_4,null,2.A.21.3.19,NUDIX,null,null,null,GH146_e41,GH51_1
+PUL0192_GCMeta_00001793_C0	pectin	GH106_e0,GH28_e34,null,GH28_e223,CE12_e76,GH2_20,GH43_18|GH43_34|CBM32_e123,GH42_e27,GH28_e291,null,null,1.B.14.6.17,null,null,1.B.14.6.1,null,1.B.14.6.17,8.A.46.1.3,PL11_e3,PL26_e0,CE12_e69|CE12_e69,GH105_e17,PL11_1,GH105_e108,null,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0196_GCMeta_00004325_C1	host glycan	null,GntR,SIS,CE9_e85|Peptidase|M38.UPW,GH35_e23,4.A.6.1.18,4.A.6.1.18,4.A.6.1.18,4.A.6.1.18
+PUL0196_GCMeta_00004634_C2	host glycan	4.A.6.1.18,4.A.6.1.18,4.A.6.1.18,4.A.6.1.18,GH35_e23,CE9_e85|Peptidase|M38.UPW,SIS,GntR,null,GH20_e217
+PUL0197_GCMeta_00003098_C0	alpha-glucan	GT35_e0,GH77_e1,CCPA_BACSU|LacI|Peripla_BP_3,3.A.1.1.27,3.A.1.1.27,3.A.1.1.27,3.A.1.1.27|TOBE
+PUL0204_GCMeta_00001956_C2	alpha-glucan	GH97_e22,1.B.14.6.1,8.A.46.1.1,1.B.38.4.1,1.B.38.4.2,GH13_36
+PUL0204_GCMeta_01622786_C3	alpha-glucan	1.B.38.4.2,1.B.38.4.1,8.A.46.1.1,1.B.14.6.1,GH97_e22,GH13_46
+PUL0210_GCMeta_03177211_C0	host glycan	PL12_1,null,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,GH88_e0,null,PfkB,null,1.A.115.1.5,null,PL8_e96
+PUL0212_GCMeta_00002826_C0	galactan	GH172_e2,3.A.1.1.39,3.A.1.1.18,SBP_bac_1|3.A.1.1.42,LacI|CCPA_BACSU|Peripla_BP_3,9.B.36.1.3,GH2_10,3.A.3.2.21
+PUL0214_GCMeta_00001002_C0	galactan	null,Peptidase|C26.UPW,SBP_bac_1,3.A.1.1.20,3.A.1.1.58,GH35_e51,GH42_e28,LacI|Peripla_BP_3
+PUL0214_GCMeta_00001989_C1	galactan	LacI|Peripla_BP_3,GH42_e28,GH35_e51,3.A.1.1.58,3.A.1.1.20,SBP_bac_1|3.A.1.1.6,Peptidase|C26.UPW,null
+PUL0219_GCMeta_00004634_C0	fructan	null,null,null,4.A.6.1.13,4.A.6.1.16,GH32_e61
+PUL0230_GCMeta_00004772_C1	alpha-glucan	3.A.1.1.27,3.A.1.1.27|SBP_bac_1,3.A.1.1.20|TOBE,null,GH65_e30,CBM34_e15|GH13_20,GH13_31,null,LacI|CCPA_BACSU|Peripla_BP_3,null
+PUL0233_GCMeta_00000039_C0	fructan	SBP_bac_1,3.A.1.1.37,3.A.1.1.24,GH13_30,GH36_e19|GH36_e157
+PUL0238_GCMeta_02735467_C0	beta-mannan	GH26_e0,null,null,ARAR_BACSU|GntR,GH1_e194,4.A.3.2.10|PTS_EIIC,4.A.3.2.10,4.A.3.2.10
+PUL0245_GCMeta_01609884_C1	host glycan	null,GH98_e2|CBM47_e36|CBM47_e36|CBM47_e36,GH95_e1,4.A.6.1.9,4.A.6.1.9,4.A.6.1.9,4.A.6.1.9,null,null,null,HTH_DeoR|DeoRC
+PUL0246_GCMeta_00006534_C2	host glycan	HTH_DeoR|DeoRC,null,3.A.1.1.47|SBP_bac_1,3.A.1.1.47,3.A.1.1.47,GH29_e81,GH36_e70,GH36_e0,CBM51_e60|CBM51_e60|GH98_e3,null,null
+PUL0246_GCMeta_01476873_C3	host glycan	HTH_DeoR|DeoRC,null,3.A.1.1.47|SBP_bac_1,3.A.1.1.47,3.A.1.1.47,GH29_e81,GH36_e106,GH36_e0,CBM51_e60|CBM51_e60|GH98_e3,null,null
+PUL0246_GCMeta_02172959_C5	host glycan	HTH_DeoR|DeoRC,null,3.A.1.1.47|SBP_bac_1,3.A.1.1.47,3.A.1.1.47,GH29_e81,GH36_e106,GH36_e73,CBM51_e60|CBM51_e60|GH98_e3,null,null
+PUL0249_GCMeta_02735467_C0	pectin	GH42_e48,CE12_e0,PL11_e0,PL11_e0,9.B.28.1.5,null,CE12_e45,dCache_1|HTH_18,GH105_e0,3.A.1.1.11,3.A.1.1.11,SBP_bac_1
+PUL0249_GCMeta_03056587_C1	pectin	SBP_bac_1,3.A.1.1.11,3.A.1.1.11,GH105_e0,dCache_1|HTH_18,CE12_e45,null,9.B.28.1.5,PL11_e0,PL11_e0,CE12_e0
+PUL0267_GCMeta_00002595_C0	alpha-glucan	CBM48_e87|GH13_9,null,null,GT5_e1,GT35_e9,CBM34_e20|GH13_39,null,null,null
+PUL0268_GCMeta_01482192_C0	alpha-glucan	LacI|PURR_ECOLI|Peripla_BP_3,GH13_45,3.A.1.1.2,3.A.1.1.2,3.A.1.1.2|SBP_bac_1
+PUL0273_GCMeta_00000597_C0	galactan	3.A.1.1.48,3.A.1.1.48,GH42_e28,3.A.1.1.44|SBP_bac_1
+PUL0275_GCMeta_02876989_C0	alpha-glucan	GH77_e2,9.B.28.1.3,3.A.1.1.45,3.A.1.1.45,GALR_ECOLI|LacI|Peripla_BP_3,GH13_30
+PUL0276_GCMeta_00000597_C0	alpha-glucan	GH36_e2,null,3.A.1.1.53|SBP_bac_1,3.A.1.1.53,3.A.1.1.53,GH36_e157,null,GH13_31
+PUL0277_GCMeta_00000022_C0	fructan	XYLR_BACSH,4.A.1.2.16|PTS_EIIC|Peptidase_M23,GH32_e50,PURR_ECOLI|LacI|Peripla_BP_3
+PUL0277_GCMeta_00001376_C7	fructan	XYLR_BACSH,4.A.1.2.16|PTS_EIIC|Peptidase_M23,GH32_e50,LacI|CCPA_PRIMG|Peripla_BP_3
+PUL0277_GCMeta_00004722_C20	fructan	XYLR_BACSH,4.A.1.2.16|PTS_EIIC|Peptidase_M23,GH32_e50,LacI|GALS_ECOLI|Peripla_BP_3
+PUL0278_GCMeta_00000116_C0	fructan	LacI|GALR_ECOLI|Peripla_BP_3,3.A.1.1.59,3.A.1.1.59,3.A.1.1.59|SBP_bac_1,GH32_e101
+PUL0278_GCMeta_00003070_C2	fructan	GH32_e101,3.A.1.1.59|SBP_bac_1,3.A.1.1.59,3.A.1.1.59,GALS_ECOLI|LacI|Peripla_BP_3
+PUL0279_GCMeta_00005060_C7	fructan	GH32_e101,3.A.1.1.20,3.A.1.1.20,3.A.1.1.20|SBP_bac_1,LacI|GALR_ECOLI|Peripla_BP_1
+PUL0279_GCMeta_00006179_C6	fructan	HTH_Mga|Mga,LacI|GALR_ECOLI|Peripla_BP_1,3.A.1.1.20|SBP_bac_1,3.A.1.1.20,3.A.1.1.20,GH32_e101
+PUL0279_GCMeta_01556076_C1	fructan	GH32_e101,3.A.1.1.20,3.A.1.1.20,3.A.1.1.20|SBP_bac_1,GALS_ECOLI|LacI|Peripla_BP_1
+PUL0285_GCMeta_00000039_C0	galactan	GH42_e28,3.A.1.1.48,3.A.1.1.48,CCPA_PRIMG|LacI|Peripla_BP_3,null
+PUL0285_GCMeta_00002553_C1	galactan	3.A.1.1.34|SBP_bac_1,GH42_e28,3.A.1.1.48,3.A.1.1.48,LacI|CCPA_PRIMG|Peripla_BP_3,null
+PUL0291_GCMeta_00003815_C2	host glycan	1.B.35.2.2,2.A.2.3.15,2.A.2.3.9,GH31_13,null,null,null,PfkB,HTH_DeoR|GLPR_ECOLI|DeoRC
+PUL0291_GCMeta_01936093_C10	host glycan	HTH_DeoR|GLPR_ECOLI|DeoRC,PfkB,null,null,null,GH31_13,2.A.2.3.9,1.B.35.2.2
+PUL0294_GCMeta_00000039_C0	xylan	null,null,GH120_e3,null,GH43_12,GH43_11|CBM91_e64,3.A.1.1.25,3.A.1.1.25,3.A.1.1.21|SBP_bac_1,CYTR_ECOLI|LacI|Peripla_BP_3,null,null
+PUL0296_GCMeta_00000039_C0	arabinogalactan	9.B.28.1.3,GH43_22,ATPase_2|HTH_IclR,2.A.3.1.3
+PUL0299_GCMeta_00001989_C0	host glycan	CYTR_ECOLI|LacI|Peripla_BP_3,3.A.1.1.48,3.A.1.1.48,SBP_bac_1,null,null,null,null,null,GH29_e124,GH95_e1
+PUL0300_GCMeta_00000039_C0	xylan	3.A.1.106.3,GH51_2,null,GH43_4,GH43_4,GH43_27,CYTR_ECOLI|LacI|Peripla_BP_3,Peptidase|S09.UPC|4.C.3.1.11,GH43_26,SBP_bac_1|3.A.1.1.57,3.A.1.1.50,3.A.1.1.36,null,null
+PUL0305_GCMeta_00004060_C0	pectin	GH105_e116,CE8_e126|Peptidase|A02.UPW,CE12_e70|CE8_e211,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,1.B.38.1.10,1.B.14.6.17,PL1_2,PL1_2,9.B.116.3.3,LytTR,PL1_2,null,1.B.14.6.17,null,GH28_e300,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0306_GCMeta_01608151_C3	pectin	GH2_1,GH53_e22,8.A.46.1.1,1.B.14.6.1,GH147_e0,Reg_prop|Y_Y_Y|HisKA|HATPase_c|HTH_18
+PUL0307_GCMeta_00001279_C0	chitin	AA10_e12,HTH_1|LysR_substrate,GH18_e121|CBM5_e1,1.A.136.1.2,1.A.136.1.2|Peptidase|M15.UPC,1.A.136.1.2
+PUL0307_GCMeta_00003684_C1	chitin	HTH_1|LysR_substrate,GH18_e121|CBM5_e1,1.A.136.1.2,1.A.136.1.2|Peptidase|M15.UPC,1.A.136.1.2
+PUL0307_GCMeta_03740311_C2	chitin	1.A.136.1.2|Peptidase|M15.UPC,1.A.136.1.2,GH18_e121|CBM5_e1,HTH_1|LysR_substrate,AA10_e12
+PUL0321_GCMeta_00002536_C0	beta-glucan	GH1_e0,1.B.3.1.3,4.A.3.2.9,4.A.3.2.11|PTS_EIIC,4.A.3.2.11,MNGR_ECOLI|GntR
+PUL0323_GCMeta_02735467_C0	galactan	GH42_e40,3.A.1.1.2,3.A.1.1.2,3.A.1.1.2|SBP_bac_1,CYTR_ECOLI|LacI|Peripla_BP_3
+PUL0323_GCMeta_03056587_C1	galactan	CYTR_ECOLI|LacI|Peripla_BP_3,3.A.1.1.2|SBP_bac_1,3.A.1.1.2,3.A.1.1.2,GH42_e40,GH53_e14
+PUL0326_GCMeta_00000303_C1	beta-glucan	null,null,null,GH73_e221|Peptidase|M23.UPB|Peptidase_M23,null,null,null,Peptidase|M23.UNB|Peptidase_M23,null,null,null,9.B.154.1.2,null
+PUL0326_GCMeta_00002475_C0	beta-glucan	null,9.B.154.1.2,null,null,null,Peptidase|M23.UNB|Peptidase_M23,null,null,GH73_e221|Peptidase|M23.UPB|Peptidase_M23,null,null,null
+PUL0333_GCMeta_00004848_C0	beta-glucan	null,null,PALP,null,null,Peptidase|S09.UPB,null,null,9.B.27.3.1,null,null,null,null,null,null,1.B.14.6.17,GH31_3,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH9_e31,GH30,null
+PUL0334_GCMeta_00004848_C0	beta-glucan	null,null,null,1.B.14.6.17,GH31_3,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH9_e31,GH30,null,null,CE20_e2,ATPase_2,GT117_e5,CE4_e140,null,HATPase_c,Response_reg|EVGA_ECOLI|GerE,null,1.A.115.1.5,null
+PUL0351_GCMeta_00001012_C0	alpha-glucan	2.A.1.5.3,PfkB,GH32_e0,CYTR_ECOLI|LacI|Peripla_BP_1
+PUL0762_GCMeta_01272214_C0	beta-glucan	null,null,1.B.14.6.17,null,1.B.14.6.17,GH5_21,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH43_12|CBM91_e49
+PUL0766_GCMeta_01272214_C0	alpha-glucan	GH13_44,GH97_e22,8.A.46.1.1,1.B.14.6.1,null
+PUL0768_GCMeta_01272214_C0	pectin	Reg_prop|Y_Y_Y|HTH_18,GH2_1,GH53_e35,null,8.A.46.1.1,1.B.14.6.1
+PUL0021_GCMeta_00022025_C0	host glycan	null,null,null,PfkB,1.A.115.1.5,null,HTH_IclR|IclR,null,GH88_e0,4.A.6.1.14,4.A.6.1.14,4.A.6.1.14,null,null,PL12_1,null
+PUL0029_GCMeta_00020196_C0	arabinogalactan	3.A.1.135.6,3.A.1.135.6,MarR,null,GH43_24,GH30_5|CBM13_e247,null,2.A.3.1.20,null,3.A.1.137.2,TetR_N,2.A.3.1.3,GH146_e29|Peptidase|U69.UPW,null,GH43_22|GH43_34,GH43_22|GH43_26,GH43_27,GH43_22,GH43_22,9.B.28.1.3,3.A.1.1.45,3.A.1.1.45,GALR_ECOLI|LacI|Peripla_BP_3,3.A.1.1.45
+PUL0093_GCMeta_00021066_C0	host glycan	2.A.1.14.14,null,PIG-L,null,HTH_18,8.A.1.6.2,2.A.6.2.37,null,null,null,null,3.A.1.143.1,1.C.105.2.12,null,HATPase_c,WALR_BACSU|Response_reg|Trans_reg_C,CE9_e7|Peptidase|M38.UPW,GH2_1,GH92_e13,GH20_e188|CBM32_e198,null,GH20_e12,GH2_13,CE20_e48
+PUL0139_GCMeta_00021448_C0	arabinogalactan	3.A.1.2.22,3.A.1.2.22,3.A.1.2.22,NAGC_ECOLI|MarR,3.A.1.2.24,null,CCPA_PRIMG|LacI|Peripla_BP_3,GH51_1,null,null,null
+PUL0140_GCMeta_00021448_C0	xylan	null,GH43_12,CYTR_ECOLI|LacI|Peripla_BP_3,SBP_bac_1,3.A.1.1.25,3.A.1.1.18,GH43_11|CBM91_e64,CE20_e27,Peptidase|S09.UPW|8.A.117.1.5,GH43_10|CBM91_e9,null
+PUL0141_GCMeta_00021448_C0	alpha-glucan	PURR_ECOLI|LacI|Peripla_BP_1,null,GH13_18,2.A.1.2.93
+PUL0196_GCMeta_00022025_C0	host glycan	GntR,SIS,CE9_e85|Peptidase|M38.UPW,GH35_e23,4.A.6.1.18,4.A.6.1.18,4.A.6.1.18,4.A.6.1.18
+PUL0205_GCMeta_00022037_C2	alpha-glucan	GH31_e40,GH66_e1,null,8.A.46.1.5,1.B.14.6.17
+PUL0214_GCMeta_00022250_C0	galactan	3.A.1.106.21,null,Peptidase|C26.A32,SBP_bac_1,3.A.1.1.20,3.A.1.1.58,GH42_e28,LacI|Peripla_BP_3
+PUL0262_GCMeta_00020148_C0	xylan	GH8_e51,CE6_e11|GH95_e1,CE1_e22|Peptidase|S09.UPW,GH5_21,GH10_e190,GH10_e5,null,null,null,null,1.B.14.6.17
+PUL0274_GCMeta_00021448_C0	xylan	null,GH43_12,CYTR_ECOLI|LacI|Peripla_BP_3,SBP_bac_1,3.A.1.1.25,3.A.1.1.18,GH43_11|CBM91_e64,CE20_e27,Peptidase|S09.UPW|8.A.117.1.5,GH43_10|CBM91_e9,null,HTH_IclR
+PUL0333_GCMeta_00021251_C0	beta-glucan	null,null,PALP,null,null,Peptidase|S09.UPB,null,null,9.B.27.3.1,null,null,3.A.1.15.15,null,null,null,null,1.B.14.6.17,GH31_3
+PUL0377_GCMeta_00022647_C0	host glycan	PL8_2,Sulfatase|S1_27,GH88_e11,null,1.B.14.6.17,1.B.38.1.10,null,null,null,1.B.93.3.1,GH2_10,8.A.1.6.3,2.A.6.2.22,2.A.6.2.42,null,null,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,Sulfatase|S1_15,1.B.14.6.17,8.A.46.1.3,null,null,PL29_e9,null,null,PL8_2
+PUL0417_GCMeta_00021135_C0	pectin	null,1.B.14.6.17,null,null,null,null,null,null,CE20_e13,null
+PUL0421_GCMeta_00021843_C0	alpha-glucan	CBM98_e0|CBM48_e54|GH13_47,1.B.38.4.2,1.B.38.4.1,8.A.46.1.1,1.B.14.6.1,GH97_e22
+PUL0424_GCMeta_00021135_C0	host glycan	null,null,8.A.46.2.1,1.B.14.6.13,null,1.B.14.6.13,8.A.46.2.2,GH18_e37,null,null,GH163_e7,2.A.1.25.6,GH130_2,GH92_e13
+PUL0466_GCMeta_00021639_C0	arabinogalactan	GH51_1,3.A.1.1.34,3.A.1.1.34,3.A.1.1.34|SBP_bac_1,null,null,null,null,null
+PUL0467_GCMeta_00020733_C1	host glycan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,null,GH18_e598,1.B.14.6.17,8.A.46.3.4,null,Sulfatase|S1_11,GH2_10,GH29_e124|CBM32_e372|CBM32_e372,1.A.23.4.5
+PUL0471_GCMeta_00022587_C1	host glycan	Reg_prop|Y_Y_Y|HTH_18,1.B.14.6.17,null,CBM32_e350|Peptidase|C02.UPA,GH92_e84,GH92_e46,null,GH92_e46|GH43_34
+PUL0527_GCMeta_00021135_C0	beta-glucan	GH5_4,1.B.14.6.17,1.B.38.1.10,null,GH9_e31,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH31_4,GH2_1,GH3_e425,9.B.174.1.1|Peptidase|S41.010,null,HATPase_c,null
+PUL0528_GCMeta_00020733_C0	beta-glucan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH16_3,1.B.14.6.2,8.A.46.2.1,null,GH3_e208
+PUL0529_GCMeta_00021135_C0	pectin	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH43_10|CBM91_e38|CBM6_e10,GH3_e232,GH28_e300,CE8_e8,null,null,8.A.46.1.3,1.B.14.6.17,PL1_2,null,null,PL1_2,LytTR,9.B.116.3.3,1.B.14.6.1,8.A.46.1.2,null,CE8_e27,PL1_2,PL1_2,PL1_2,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,CE12_e70|CE8_e211,CE8_e126|Peptidase|A02.UPW,GH105_e116
+PUL0533_GCMeta_00021843_C1	xylan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,null,1.B.14.6.17,null,null,GH10_e62,GH30_8
+PUL0534_GCMeta_00022577_C1	pectin	GH133_e11,CBM98_e3|CBM48_e187|GH13_47,1.B.38.4.2,null,8.A.46.1.1,1.B.14.6.1,GH2_1,GH53_e34,GH147_e0
+PUL0535_GCMeta_00022776_C1	arabinogalactan	GH43_24|GH16_3,GH16_3,CBM32_e406,8.A.46.1.3,1.B.14.6.17,null,1.B.14.6.17,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0536_GCMeta_00022776_C1	host glycan	Peripla_BP_3|HTH_18,GH2_16,null,null,1.B.38.1.10,1.B.14.6.17
+PUL0538_GCMeta_00020148_C1	beta-mannan	GH3_e86,HTH_18,CE7_e15|Peptidase|S09.UPW,GH5_7,GH5_2,1.B.14.6.17,null,null,null,GH26_e114|GH26_e114,GH26_e175,GH130_1,2.A.2.3.5
+PUL0538_GCMeta_00022776_C0	beta-mannan	GH3_e86,HTH_18,CE7_e15|Peptidase|S09.UPW,GH5_7,GH5_2,1.B.14.6.17,null,null,GH26_e175,GH130_1,2.A.2.3.6,null,null
+PUL0539_GCMeta_00020148_C0	pectin	PL1_2,null,null,1.B.14.6.1,Sulfatase|S1_20,GH28_e223,AraC_binding|HTH_18,GH105_e28,null,2.A.7.6.2,null,null,GH28_e300,PL11_e1,GH106_e0,CE20_e13|GH105_e22
+PUL0541_GCMeta_00020148_C0	host glycan	PL8_2,8.A.46.1.3,1.B.14.6.1,Sulfatase|S1_15,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0543_GCMeta_00020148_C0	beta-glucan	PL38_e52|GH88_e11,GH2_2|CBM57_e50,null,1.B.14.6.17,null,GH30_3
+PUL0543_GCMeta_00022577_C1	beta-glucan	null,1.B.14.6.17,null,GH2_2|CBM57_e50,PL38_e52|GH88_e11
+PUL0548_GCMeta_00020148_C0	pectin	GH28_e26,GH92_e46,GH92_e82,null,1.B.14.6.17,FecR,Sigma70_r2|Sigma70_r4_2
+PUL0549_GCMeta_00020148_C0	pectin	1.B.14.6.17,8.A.46.1.2,null,null,GH140_e18,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0551_GCMeta_00020148_C0	beta-glucan	1.B.14.6.17,null,CBM103_e1,GH16_3,Peptidase|M57.UPW,GH3_e420
+PUL0560_GCMeta_00022148_C0	arabinogalactan	GH43_24,null,Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,null,null,null,1.B.14.6.17,null,null,null,null,Peptidase|M98.UNW,null,null,null,null,null,1.A.30.2.9,null,1.A.30.2.10,null,GH35_e53|CBM32_e237,null
+PUL0561_GCMeta_00021299_C0	galactan	null,2.A.2.2.1,null,GH2_10
+PUL0561_GCMeta_00021607_C1	galactan	GH2_10,null,GH36_e0,2.A.2.2.1,null
+PUL0571_GCMeta_00021476_C5	chitin	GH4_e47,CHBR_ECOLI|HTH_18,4.A.3.2.7,4.A.3.2.7|PTS_EIIC,4.A.3.2.7,null,null
+PUL0571_GCMeta_00021516_C6	chitin	null,GH4_e47,CHBR_ECOLI|AraC_binding|HTH_18,4.A.3.2.1,4.A.3.2.1|PTS_EIIC,4.A.3.2.7,null,null
+PUL0571_GCMeta_00022316_C2	chitin	null,null,4.A.3.2.1,4.A.3.2.1|PTS_EIIC,4.A.3.2.1,CHBR_ECOLI|AraC_binding|HTH_18,GH4_e47,null
+PUL0591_GCMeta_00021639_C0	host glycan	MNGR_ECOLI|GntR,null,CE9_e109|Peptidase|M38.983,null
+PUL0596_GCMeta_00020498_C0	alpha-glucan	SBP_bac_1|3.A.1.1.62,3.A.1.1.27,3.A.1.1.27,GH13_36
+PUL0604_GCMeta_00021607_C0	beta-mannan	GH13_31,LacI|PURR_ECOLI|Peripla_BP_1|Peripla_BP_3,GH32_e50,4.A.1.2.19|PTS_EIIC|Peptidase_M23,XYLR_BACSH
+PUL0608_GCMeta_00022668_C0	host glycan	GH112_e0,GH136_e6,null,3.A.1.1.4,3.A.1.1.4,3.A.1.1.4|SBP_bac_1,AraC_binding|HTH_18
+PUL0613_GCMeta_00022663_C0	host glycan	1.B.14.6.17,null,null,PL38_e52|GH88_e11,GH2_2|CBM57_e12
+PUL0615_GCMeta_00022663_C0	pectin	null,GH28_e25,2.A.66.1.28,Pribosyltran,null,1.B.14.6.17,null
+PUL0617_GCMeta_00022663_C0	xylan	1.B.14.6.17,null,1.B.14.6.17,null,null,CBM4_e6|GH10_e5,GH5_21,null,GH43_35,GH43_1,GH10_e190,2.A.2.3.2,null,GH67_e0
+PUL0618_GCMeta_00022663_C0	pectin	PL1_e160,null,1.B.14.6.17,null,GH36_e24,null
+PUL0619_GCMeta_00022508_C0	xylan	GH35_e53|CBM32_e237,null,null,null,1.B.14.6.17
+PUL0620_GCMeta_00022508_C0	xylan	GH128_e106,null,GH51_2|GH43_19,null,1.B.14.6.17,null,null,null,1.B.14.6.16
+PUL0621_GCMeta_00022508_C0	pectin	1.B.14.6.1,8.A.46.1.2,null,GH3_e232,Reg_prop|Y_Y_Y|HisKA|Response_reg|HTH_18,GH57_3,GT4_e4120,GH133_e1
+PUL0622_GCMeta_00022508_C0	xylan	GH2_21|GH2_21,PL11_1,GH43_7|CBM13_e223,GH3_e232,PL11_1,null,null,null,1.B.14.6.17,1.B.38.1.10,null,null,1.B.14.6.16,null,Peptidase|S09.UPW
+PUL0623_GCMeta_00022271_C0	pectin	null,null,null,null,null,8.A.46.1.4,1.B.14.6.17,null,GH3_e232,null,null,null,null,1.B.14.10.1,null
+PUL0624_GCMeta_00022271_C0	xylan	GH128_e106,null,1.B.14.6.16,null,null,8.A.46.1.4,1.B.14.6.1,null,GH51_2|GH43_19,null,GH43_24
+PUL0625_GCMeta_00022271_C0	xylan	GH43_12|CBM91_e49,GH115_e7,GH43_10|CBM91_e73,GH97_e18,GH43_29|CBM6_e187,CE1_e22|CBM48_e180|CE1_e22|Peptidase|S09.UNW,GH95_e1,GH115_e6,null,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,CE1_e62|Peptidase|S09.UNW,GH30_8,null,1.B.14.6.16,null,null,8.A.46.1.4,1.B.14.6.1
+PUL0634_GCMeta_00020498_C0	fructan	PfkB,GH32_e162,3.A.1.1.59,3.A.1.1.59,3.A.1.1.59,PTXS_PSEAE|LacI|Peripla_BP_1|Peripla_BP_3
+PUL0669_GCMeta_00021474_C0	xylan	GH35_e44,CE20_e27,2.A.2.3.4,GH43_1,GH67_e0,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH115_e7,CE6_e2|GH95_e1,GH97_e18,Y_Y_Y|HisKA|HTH_18,GH31_4,GH43_10|CBM91_e72|Peptidase|S09.UPW,CBM48_e102|CE1_e22|Peptidase|S09.UNW,null,null,GH5_21,CBM4_e6|GH10_e5,null,null,1.B.14.6.17,8.A.46.3.4,1.B.14.6.17,GH43_12|CBM91_e49
+PUL0678_GCMeta_00021607_C0	fructan	LacI|PURR_ECOLI|Peripla_BP_1|Peripla_BP_3,GH32_e50,4.A.1.2.19|PTS_EIIC|Peptidase_M23,XYLR_BACSH
+PUL0683_GCMeta_00021156_C0	alpha-glucan	LacI|Peripla_BP_3,GH31_15,9.B.28.1.15,3.A.1.1.59|SBP_bac_1
+PUL0690_GCMeta_00022148_C0	galactan	GH97_e64,GH3_e300,GH43_17,null,1.B.14.6.17,FecR,Sigma70_r2|Sigma70_r4_2,GH92_e46
+PUL0718_GCMeta_00020733_C0	alginate	null,Peptidase|S09.UPB,PL38_e24,1.A.115.1.5,2.A.1.14.25,AA18_e1,PL17_2,PL6_e36|PL6_1,null,8.A.46.1.5,1.B.14.6.17,GntR|UXUR_ECOLI
+PUL0718_GCMeta_00022199_C3	alginate	GntR|UXUR_ECOLI,1.B.14.6.17,1.B.38.1.10,PL6_e36|PL6_1,PL17_2,AA18_e1,2.A.1.14.25,1.A.115.1.5,PL38_e24,Peptidase|S09.UPB,null
+PUL0720_GCMeta_00020196_C0	arabinogalactan	GH43_29,GH121_e3,GH127_e14,3.A.1.1.25,3.A.1.1.7,SBP_bac_1|3.A.1.1.53,CYTR_ECOLI|LacI|Peripla_BP_3
+PUL0721_GCMeta_00020805_C2	host glycan	CE9_e7|Peptidase|M38.UPW,GH2_1,GH92_e13,GH20_e188|CBM32_e198,null,GH20_e12,GH2_13,CE3|CE20_e48,null,GH20_e112,CBM93_e0|GH33_e121,8.A.46.1.4,1.B.14.6.17
+PUL0723_GCMeta_00020805_C0	pectin	GH106_e0,GH28_e34,null,null,GH28_e223,CE12_e76,GH2_20,GH42_e27,GH105_e17,GH106_e94|GH28_e7,PL11_e1,CE15_e0|Peptidase|S09.UPW,GH78_e142,null,null,1.B.14.6.17
+PUL0723_GCMeta_00021066_C1	pectin	1.B.14.6.17,null,null,GH78_e142,CE15_e0|Peptidase|S09.UPW,PL11_e1,GH106_e94|GH28_e7,GH105_e17,GH42_e27,GH43_18|GH43_34|CBM32_e137,GH2_20,CE12_e76,GH28_e223,null,null,GH28_e34,GH106_e0
+PUL0724_GCMeta_00020805_C0	pectin	GH106_e0,GH28_e34,null,null,GH28_e223,CE12_e76,GH2_20,GH42_e27,GH105_e17,GH106_e94|GH28_e7,PL11_e1,CE15_e0|Peptidase|S09.UPW,GH78_e142,null,null
+PUL0724_GCMeta_00021066_C1	pectin	null,null,GH78_e142,CE15_e0|Peptidase|S09.UPW,PL11_e1,GH106_e94|GH28_e7,GH105_e17,GH42_e27,GH43_18|GH43_34|CBM32_e137,GH2_20,CE12_e76,GH28_e223,null,null,GH28_e34,GH106_e0
+PUL0728_GCMeta_00022542_C0	host glycan	Peptidase|C82.UPA,CBM50_e58,3.A.16.1.5,null,GH2_10|CBM32_e361,null,null,GH29_e37,GH33_e23,null,HisKA|HATPase_c,Response_reg|WALR_BACSU|Trans_reg_C,1.B.71.1.5,3.A.3.7.2,3.A.3.7.2,3.A.3.7.2,GH27_e93,3.A.9.1.2|AAA
+PUL0729_GCMeta_00021875_C0	beta-glucan	4.A.3.2.8,4.A.3.2.8,GH4_e47,null,2.A.51.1.7,null,LEVR_BACSU|AAA
+PUL0746_GCMeta_00021135_C0	pectin	CBM93_e0|GH33_e121,GH2_13,GH20_e12,GH20_e188|CBM32_e198,1.B.14.6.1,8.A.46.1.1,null
+PUL0747_GCMeta_00021062_C0	pectin	9.B.238.3.2|HisKA|HATPase_c|Response_reg,1.B.14.6.17,null,Sulfatase|S1_11,GH20_e142,GH2_10,GH29_e124|CBM32_e372|CBM32_e372,1.A.23.4.5
+PUL0750_GCMeta_00021672_C0	beta-glucan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH5_4,1.B.14.6.2,GH3_e208,9.B.101.3.1,null,null,null,GH94_e12
+PUL0752_GCMeta_00020009_C0	fructan	LacI|CCPA_PRIMG|Peripla_BP_3,2.A.2.3.3,Peptidase|S09.UPW,GH39_e23|AraC_binding|HTH_18,GH91_e0,GH32_e150,3.A.1.1.41,3.A.1.1.25,SBP_bac_1
+PUL0765_GCMeta_00021672_C0	fructan	PfkB,2.A.1.7.17,GH32_e16,1.B.38.1.10,1.B.14.6.17,3.A.1.2.4|Peripla_BP_1|HTH_18,null,GH32_e16,null,Peripla_BP_1|HisKA|HATPase_c|Response_reg|HTH_18
+PUL0786_GCMeta_00021135_C0	pectin	1.B.14.6.13,8.A.46.2.2,GH18_e37,null,null,GH163_e7,2.A.1.25.6,GH130_2,GH92_e13,null,1.B.14.6.17,null,PL1_2,null,GH43_18,GH143_e0|GH142_e6,CBM67_e27|GH78_e43,GH28_e278,CE19_e5|Peptidase|S09.UPW,null,CBM67_e35|GH78_e2|GH33_e82,GH140_e18,GH105_e2,GH95_e26
+PUL0096_GCMeta_00081947_C0	host glycan	CBM51_e12|CBM51_e12,GH97_e2,GH29_e149,null,null,3.A.1.143.1,CE9_e7|Peptidase|M38.UPW,GH2_1,GH92_e13,GH20_e188|CBM32_e198,null,GH20_e12,GH2_13,CE20_e48,null,GH20_e112,CBM93_e0|GH33_e121,8.A.46.1.4,1.B.14.6.1
+PUL0098_GCMeta_00081547_C0	host glycan	8.A.46.1.4,1.B.14.6.17,CBM93_e0|GH33_e121,null,2.A.1.32.1,null,null,null,MarR|NAGC_ECOLI,HTH_3,null
+PUL0112_GCMeta_00084012_C1	host glycan	GH20_e12,null,1.B.14.6.16,null,Trans_reg_C,null,null,null,null,null,5.B.14.1.1,null,null,null,null,Pribosyltran,Pyr_redox,null,9.B.156.3.1
+PUL0138_GCMeta_00083626_C0	galactan	GH36_e2,null,3.A.1.1.53|SBP_bac_1,3.A.1.1.53,3.A.1.1.53,GH36_e157
+PUL0140_GCMeta_00081245_C1	xylan	null,GH43_10|CBM91_e9,Peptidase|S09.UPW|8.A.117.1.5,CE20_e36|CE20_e11,GH43_11|CBM91_e64,3.A.1.1.18,3.A.1.1.7,SBP_bac_1,CYTR_ECOLI|LacI|Peripla_BP_3,GH43_12,null
+PUL0189_GCMeta_00083568_C0	pectin	GH92_e13,null,1.B.14.6.17,null,null,PL1_2,null,GH43_18,CBM67_e27|GH78_e86,GH28_e278,CE19_e5|Peptidase|S09.UPW,null,CBM67_e35|GH78_e2|GH33_e82,GH140_e18,GH95_e26
+PUL0273_GCMeta_00083626_C0	galactan	LacI|CCPA_PRIMG|Peripla_BP_3,3.A.1.1.48,3.A.1.1.48,GH42_e28,3.A.1.1.44|SBP_bac_1
+PUL0274_GCMeta_00083626_C2	xylan	XYLR_BACSH|HTH_IclR,null,GH43_10|CBM91_e9,Peptidase|S09.UPW|8.A.117.1.5,CE20_e27,GH43_11|CBM91_e64,3.A.1.1.18,3.A.1.1.25,SBP_bac_1,CYTR_ECOLI|LacI|Peripla_BP_3,GH43_12,null
+PUL0276_GCMeta_00083626_C0	alpha-glucan	GH36_e2,null,3.A.1.1.53|SBP_bac_1,3.A.1.1.53,3.A.1.1.53,GH36_e157,GH13_31
+PUL0304_GCMeta_00083129_C0	galactan	Reg_prop|Y_Y_Y|HisKA|HATPase_c|HTH_18,null,1.B.14.6.1,8.A.46.1.1,null,GH53_e22,GH2_1
+PUL0407_GCMeta_00084680_C0	host glycan	null,4.A.3.1.3|PTS_EIIC,GH1_e160,4.A.3.1.3
+PUL0416_GCMeta_00083568_C0	pectin	null,null,2.A.1.1.55,null,1.B.14.6.17,null,null,null,null,null,CE20_e13,null
+PUL0425_GCMeta_00082963_C1	fructan	GH32_e132,null,1.B.14.6.17,1.B.38.1.10,GH91_e2,GH91_e1,GH32_e16,2.A.1.7.17,PfkB
+PUL0464_GCMeta_00083129_C0	host glycan	2.A.1.1.55,CBM93_e0|GH33_e121,GH20_e112,CE20_e48,GH2_13,GH20_e12,GH20_e188|CBM32_e198,GH2_1,null,CE20_e13,null,null,null,null,1.B.14.6.17
+PUL0519_GCMeta_00080979_C0	alpha-glucan	LacI|GALR_ECOLI|Peripla_BP_1,null,3.A.1.1.26,3.A.1.1.26,3.A.1.1.26|SBP_bac_1,GH77_e1,GT35_e0
+PUL0529_GCMeta_00082963_C0	pectin	null,GH3_e0,GH28_e300,CE8_e8,null,null,8.A.46.1.3,1.B.14.6.17,PL1_2,null,null,PL1_2,LytTR,9.B.116.3.3,1.B.14.6.1,8.A.46.1.2,CE8_e27,PL1_2,PL1_2,PL1_2,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,CE12_e70|CE8_e211,CE8_e126|Peptidase|A02.UPW,GH105_e116
+PUL0532_GCMeta_00081651_C0	arabinogalactan	GH51_2,GH43_4,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,null,null,GH43_4,null,2.A.21.3.19,NUDIX,null,null,null,GH146_e41,GH51_1
+PUL0553_GCMeta_00083568_C0	xylan	GH115_e7,GH95_e1,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,GH43_29|CBM6_e0,CE6_e11|CBM48_e168|CE1_e22|Peptidase|S09.UNW,GH5_21,null,CBM4_e33|CBM4_e6|GH10_e5,null,null,1.B.14.6.17,null,1.B.14.6.1,GH43_12|CBM91_e49,GH43_29|CBM6_e187,GH97_e63,GH31_4,GH43_12|CBM91_e49,GH3_e232,GH43_10|CBM91_e15
+PUL0571_GCMeta_00082933_C4	chitin	null,null,4.A.3.2.7,4.A.3.2.1|PTS_EIIC,4.A.3.2.1,CHBR_ECOLI|HTH_18,GH4_e47,null
+PUL0574_GCMeta_00080864_C0	alpha-mannan	3.A.1.1.29,3.A.1.1.9,null,GH1_e154,GH84_e5,GntR|ARAR_BACSU|Peripla_BP_3,GH125_e0,GH38_e74
+PUL0596_GCMeta_00080015_C0	alpha-glucan	null,3.A.1.1.27,3.A.1.1.27,GH13_36
+PUL0633_GCMeta_00082614_C0	fructan	PfkB,GH32_e162,3.A.1.1.59,3.A.1.1.59,LacI|Peripla_BP_3
+PUL0636_GCMeta_00080600_C0	fructan	null,null,3.A.2.3.2,3.A.2.2.2,3.A.2.2.2,GH32_e162,null,Peptidase|M20.UPW
+PUL0637_GCMeta_00080926_C2	fructan	LacI|Peripla_BP_3,3.A.1.1.59,3.A.1.1.59,SBP_bac_1|3.A.1.1.59,GH32_e213
+PUL0637_GCMeta_00081870_C7	fructan	LacI|Peripla_BP_3,3.A.1.1.59,3.A.1.1.59,3.A.1.1.59|SBP_bac_1,GH32_e213
+PUL0640_GCMeta_00083019_C0	fructan	CBM66_e32|GH32_e195|CBM66_e32,null,4.A.6.1.6,4.A.6.1.19,4.A.6.1.27,4.A.6.1.9,3.A.1.1.57|SBP_bac_1,Response_reg|DEGU_BACSU|GerE,9.B.238.3.5|HATPase_c,3.A.1.2.1|Peripla_BP_1
+PUL0699_GCMeta_00080974_C0	beta-mannan	null,GH36_e73,LacI|PURR_ECOLI|Peripla_BP_3,SBP_bac_1|3.A.1.1.33,null,GH130_1,GH130_2,CE2_e6,CE17_e0|CBM35inCE17,GH1_e86,GH3_e220
+PUL0729_GCMeta_00083094_C0	beta-glucan	4.A.3.2.8,4.A.3.2.11|PTS_EIIC,4.A.3.2.8,GH4_e47,null,2.A.51.1.7,null,LEVR_BACSU|AAA
+PUL0747_GCMeta_00083568_C0	pectin	1.A.23.4.5,GH29_e124|CBM32_e372,GH2_10,GH20_e142,Sulfatase|S1_11,null,1.B.14.6.17,9.B.238.3.2|HisKA|HATPase_c|Response_reg
+PUL0752_GCMeta_00084655_C0	fructan	LacI|Peripla_BP_1|Peripla_BP_3,SBP_bac_1,3.A.1.1.25,3.A.1.1.41,GH32_e150,GH91_e0,GH39_e23|AraC_binding|HTH_18,Peptidase|S09.UPW,2.A.2.3.3,LacI|CCPA_PRIMG|Peripla_BP_3
+PUL0756_GCMeta_00082061_C0	host glycan	GH92_e13,GH130_2,2.A.1.25.6,GH20_e188|CBM32_e198,GH20_e12,GH92_e0,GH84_e31|CBM32_e380,null,GH85_e14,8.A.46.2.1,1.B.14.6.2
+PUL0760_GCMeta_00084565_C0	beta-glucan	GH5_7,GH5_4,null,null,null,1.B.14.6.17
+PUL0762_GCMeta_00080674_C0	beta-glucan	GH43_12|CBM91_e49,Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,1.B.14.6.17,null,1.B.14.6.17,null,null
+PUL0762_GCMeta_00084006_C1	beta-glucan	GH43_12|CBM91_e49,GH5_21,1.B.14.6.17,null,1.B.14.6.17,null,null
+PUL0766_GCMeta_00082830_C0	alpha-glucan	null,1.B.14.6.1,8.A.46.1.1,GH97_e22
+PUL0770_GCMeta_00080674_C0	pectin	null,GH51_1,null,null,null,NUDIX,2.A.21.3.19
+PUL0787_GCMeta_00083568_C0	pectin	Reg_prop|Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,null,GH105_e108,PL11_1,GH105_e17,CE12_e69|CE12_e69,PL26_e0,PL11_e3,8.A.46.1.3,1.B.14.6.17,null,1.B.14.6.1,null,null,null,1.B.14.6.17,null,null,GH28_e291,GH42_e27,GH43_18|GH43_34|CBM32_e123,GH2_20,CE12_e76,GH28_e223,null,GH28_e34,GH106_e0
+PUL0789_GCMeta_00083568_C0	pectin	null,null,null,1.B.14.6.17,Sigma70_r2|SIGW_BACSU|Sigma70_r4_2,null,Y_Y_Y|HisKA|HATPase_c|Response_reg|HTH_18,CBM6_e73,GH28_e57
+PUL0098_GCMeta_01280240_C0	host glycan	9.B.223.1.4,null,HTH_3,MarR|MLC_ECOLI,null,null,null,2.A.1.32.1,null,CBM93_e0|GH33_e121
+PUL0101_GCMeta_01280240_C0	host glycan	CBM67_e28|GH78_e85,AraC_binding|HTH_18,null,null,2.A.7.6.2,null,null,null,null,2.A.4.7.2,null,null,null,Peptidase|U32.001,null,null,GH3_e98,GH115_e10,GH97_e36
+PUL0212_GCMeta_01289909_C0	galactan	3.A.1.1.39,3.A.1.1.18,SBP_bac_1|3.A.1.1.42,LacI|CCPA_BACSU|Peripla_BP_3,9.B.36.1.3,GH2_10
+PUL0251_GCMeta_01303976_C0	host glycan	cNMP_binding,null,1.B.14.6.17,null,null,CBM32_e83
+PUL0335_GCMeta_01304399_C0	xylan	Response_reg|ZRAR_ECOLI|AAA|HTH_8,null,Glyoxalase,3.B.1.1.2,null,3.B.1.1.7,3.B.1.1.2,TPR_1,GH13_46,null,null,null,Peptidase|M48.UNW,null,Peptidase|M20.003,Peptidase|C44.UNW|Pribosyltran,AraC_binding|HTH_18,Fer4,GH97_e22,null,1.A.43.1.1,null,null,GH3_e420,GH158_e5
+PUL0380_GCMeta_01303976_C0	host glycan	Sigma70_r2|Sigma70_r4_2,FecR,GH92_e0,GH92_e18,null,null,GH18_e216,null,null,8.A.46.2.2,1.B.14.6.13
+PUL0471_GCMeta_01303976_C0	host glycan	GH92_e46,null,GH92_e46,GH92_e84,null,CBM32_e462|Peptidase|C02.UPA,null
+PUL0475_GCMeta_01305287_C0	beta-glucan	LacI|GALR_ECOLI|Peripla_BP_3,3.A.1.1.23|SBP_bac_1,3.A.1.1.23,3.A.1.1.23,GH1_e131,CBM2_e24|GH18_e469
+PUL0482_GCMeta_01289750_C0	pectin	CBM67_e35|GH78_e2,GH142_e6,GH95_e26,CE19_e6|Peptidase|S09.UPW,CBM67_e80|GH78_e86,GH143_e2,GH43_18,GH28_e278,GH140_e18,PL29_e7,PL1_2,null,PL1_2,CE8_e20,GH127_e16,PL1_2,GH139_e0,CE20_e13,GH106_e44,GH2_10,GH137_e4,null,GH78_e1,AraC_binding|HTH_18
+PUL0483_GCMeta_01289750_C0	pectin	CE12_e99|CE12_e69,null,GH28_e232,null,null,GH117_e23|GH117_e23,CE20_e18,null,1.B.14.6.17,GH106_e0,GH105_e17
+PUL0484_GCMeta_01298726_C1	pectin	CCPA_PRIMG|LacI|Peripla_BP_1,GH28_e221,1.B.14.6.1,8.A.46.1.6,Peptidase|S09.UNW,GH105_e54,GH105_e116,GH105_e116,GH43_10|CBM91_e12,PL10_1|CE8_e200,GH28_e126
+PUL0508_GCMeta_01305287_C0	xylan	PURR_ECOLI|LacI|Peripla_BP_3,3.A.1.1.21,3.A.1.1.18,GH3_e50
+PUL0531_GCMeta_01280360_C0	chitin	4.A.3.2.5,4.A.3.2.5|PTS_EIIC,GH1_e194,CHBR_ECOLI|HTH_18
+PUL0571_GCMeta_01302806_C2	chitin	null,null,4.A.3.2.1,4.A.3.2.1|PTS_EIIC,4.A.3.2.1,CHBR_ECOLI|HTH_18,GH4_e47,null
+PUL0608_GCMeta_01287751_C0	host glycan	EXSA_PSEAE|HTH_18,3.A.1.1.4|SBP_bac_1,3.A.1.1.4,3.A.1.1.4,null,GH136_e6,GH112_e0,Response_reg|HTH_18,9.B.33.1.1|HATPase_c
+PUL0608_GCMeta_01311464_C1	host glycan	AraC_binding|EXSA_PSEAE|HTH_18,3.A.1.1.4|SBP_bac_1,3.A.1.1.4,3.A.1.1.4,null,GH136_e6,GH112_e0
+PUL0677_GCMeta_01291005_C0	beta-glucan	null,Peripla_BP_3,GH179_e0,3.A.1.2.18,3.A.1.2.19
+PUL0677_GCMeta_01309021_C1	beta-glucan	null,Peripla_BP_1,GH179_e1,3.A.1.2.19
+PUL0678_GCMeta_01295710_C0	fructan	XYLR_BACSH,GH36_e60,4.A.1.2.19|PTS_EIIC|Peptidase_M23,GH32_e50,LacI|PURR_ECOLI|Peripla_BP_1|Peripla_BP_3
+PUL0770_GCMeta_01294080_C0	pectin	null,GH51_1,null,null,null,NUDIX

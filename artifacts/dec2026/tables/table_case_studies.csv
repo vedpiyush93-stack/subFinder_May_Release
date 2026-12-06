@@ -1,0 +1,7 @@
+scenario,idx,true,pred,confidence,second,p_second,true_rank,signature_genes
+"Correct, with reasons",0,beta-mannan,beta-mannan,0.9851,beta-glucan,0.0067,1,GH130;CE2;CE17
+"Correct, and hedged",8,beta-glucan,beta-glucan,0.6912,host glycan,0.2364,1,GH9;4.A.3.2.9
+Wrong; truth is second,49,galactan,fructan,0.5193,galactan,0.3962,2,GH36
+Wrong; genes name it,7,pectin,host glycan,0.4237,xylan,0.3168,3,PL1;GH105;AraC
+Wrong; truth is third,19,host glycan,pectin,0.3537,xylan,0.1915,3,GH33;SBP;bac
+Correct; table is silent,22,alpha-glucan,alpha-glucan,0.9225,fructan,0.0573,1,2.A.1.5.3;LacI;GH32

@@ -90,3 +90,24 @@ def test_features_are_fold_invariant(y):
     both = feat.transform(list(X))
     assert np.array_equal(both[te], feat.transform(list(X[te]))), "test-row features depend on context"
     assert np.array_equal(both[tr], feat.transform(list(X[tr]))), "train-row features depend on context"
+
+
+def test_dec2026_saved_folds_are_disjoint_and_match_the_split():
+    """Dec-2026 release: every committed fold of all 26 configs trained on exactly the outer-train
+    rows of the stated split and was scored only on the held-out rows."""
+    pred = ROOT / "artifacts/dec2026/predictions"
+    if not pred.exists():
+        pytest.skip("Dec-2026 predictions not present")
+    y26 = pd.read_csv(ROOT / "data/Data_6_Dec/training_1069PULiPUL.tsv", sep="\t")["substrate"].astype(str).values
+    splits = {s: list(StratifiedKFold(n_splits=5, shuffle=True, random_state=s).split(np.zeros(len(y26)), y26))
+              for s in [42, 43, 44, 45, 46]}
+    configs = sorted(d for d in pred.iterdir() if d.is_dir())
+    assert len(configs) == 26, f"expected the 26 paper configs, found {len(configs)}"
+    for d in configs:
+        for s, folds in splits.items():
+            for f, (tr, te) in enumerate(folds):
+                got_te = np.load(d / f"r{s}_f{f}/probs_test.npz", allow_pickle=True)["idx"]
+                got_tr = np.load(d / f"r{s}_f{f}/probs_train.npz", allow_pickle=True)["idx"]
+                assert np.array_equal(np.sort(got_te), np.sort(te)), f"{d.name} r{s}_f{f}: held-out rows differ from the split"
+                assert np.array_equal(np.sort(got_tr), np.sort(tr)), f"{d.name} r{s}_f{f}: training rows differ from the split"
+                assert not set(got_te) & set(got_tr), f"{d.name} r{s}_f{f}: a row is both trained on and scored"

@@ -1,0 +1,9 @@
+{
+  "shorthand": "w2vSg__BRF100",
+  "seed": 46,
+  "fold": 2,
+  "test_acc": 0.677570093457944,
+  "wall_sec": 23.077521800994873,
+  "n_test": 214,
+  "n_train": 855
+}

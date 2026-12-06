@@ -1,0 +1,12 @@
+{
+  "shorthand": "ftSg__Trans",
+  "variant": "full",
+  "tc": "full",
+  "seed": 42,
+  "fold": 4,
+  "test_acc": 0.7183098591549296,
+  "wall_sec": 142.10670375823975,
+  "epochs": 61,
+  "n_test": 213,
+  "n_train": 856
+}

@@ -1,0 +1,12 @@
+{
+  "shorthand": "ftSg__LSTMattn",
+  "variant": "fullpre",
+  "tc": "full",
+  "seed": 45,
+  "fold": 4,
+  "test_acc": 0.7136150234741784,
+  "wall_sec": 123.76908111572266,
+  "epochs": 154,
+  "n_test": 213,
+  "n_train": 856
+}

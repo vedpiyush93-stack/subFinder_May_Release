@@ -127,3 +127,17 @@ artifacts/_passAB_backup_*/
 # Original deployed model (artifacts/final_model.pkl, rep_*/final_model.pkl)
 # remains tracked via Git LFS and is the default.
 # ---------------------------------------------------------------------------
+
+# ---------------------------------------------------------------------------
+# Dec-2026 release (artifacts/dec2026/, scripts/dec2026/)
+# Rebuilt by scripts/dec2026/paper_pipeline/run_all.sh on every run: the step
+# caches, the run logs, and the calibrated model p05 refits from the training
+# data (the deployable copy is artifacts/final_model_v3.pkl). The source e-mail
+# that came with the new data is correspondence, not data.
+# ---------------------------------------------------------------------------
+artifacts/dec2026/cache/
+artifacts/dec2026/logs/
+artifacts/dec2026/final_model.pkl
+data/Data_6_Dec/*.pdf
+artifacts/dec2026/feat_cache/
+artifacts/dec2026/results/cache/

@@ -1,0 +1,9 @@
+{
+  "shorthand": "ftSg__BRF100",
+  "seed": 45,
+  "fold": 2,
+  "test_acc": 0.6869158878504673,
+  "wall_sec": 10.890263080596924,
+  "n_test": 214,
+  "n_train": 855
+}

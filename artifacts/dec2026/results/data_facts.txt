@@ -1,0 +1,7 @@
+train: 1069 loci, 13 classes; test: 3203 loci, 12 classes
+train class counts: alginate 40, alpha-glucan 96, alpha-mannan 11, arabinogalactan 51, beta-glucan 144, beta-mannan 58, chitin 33, fructan 60, fucoidan 16, galactan 97, host glycan 220, pectin 134, xylan 109
+test class counts : alginate 26, alpha-glucan 1018, alpha-mannan 11, arabinogalactan 60, beta-glucan 455, beta-mannan 181, chitin 30, fructan 284, galactan 166, host glycan 620, pectin 242, xylan 110
+training set under tok_cpu: 12 of 1069 rows (1.1%) have an identical twin; 1063 distinct loci; 6 surplus copies (0.6%)
+longest locus: train 72 tokens / 63 genes; test 51 tokens / 41 genes (deep input length = 72)
+test loci found verbatim in the unsupervised corpus (genes split on ',' and '|', TC cut to 3 levels as the corpus is written): 1157 of 3203
+train loci found verbatim in the unsupervised corpus (same rule): 101 of 1069

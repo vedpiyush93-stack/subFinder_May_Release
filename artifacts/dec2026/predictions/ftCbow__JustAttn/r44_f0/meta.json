@@ -1,0 +1,12 @@
+{
+  "shorthand": "ftCbow__JustAttn",
+  "variant": "full",
+  "tc": "full",
+  "seed": 44,
+  "fold": 0,
+  "test_acc": 0.7523364485981309,
+  "wall_sec": 183.03130412101746,
+  "epochs": 265,
+  "n_test": 214,
+  "n_train": 855
+}

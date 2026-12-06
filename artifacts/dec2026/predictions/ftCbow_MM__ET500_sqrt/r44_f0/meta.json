@@ -1,0 +1,9 @@
+{
+  "shorthand": "ftCbow_MM__ET500_sqrt",
+  "seed": 44,
+  "fold": 0,
+  "test_acc": 0.822429906542056,
+  "wall_sec": 90.67243432998657,
+  "n_test": 214,
+  "n_train": 855
+}
