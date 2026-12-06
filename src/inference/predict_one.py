@@ -150,9 +150,10 @@ class PULPredictor:
         return sum(1 for t in toks if t not in self._vocab) / len(toks)
 
     def n_informative_tokens(self, seq: str) -> int:
-        """Count tokens the model can actually read: in-vocabulary and not ``null``."""
+        """Count tokens the model can actually read: in-vocabulary, not ``null``, and not a bare
+        subfamily index (the ``1`` of ``GH13_1`` is a feature, not a gene)."""
         return sum(1 for t in self._tokenize(seq)
-                   if t != "null" and t in self._vocab)
+                   if t != "null" and not t.isdigit() and t in self._vocab)
 
     def predict(self, seq: str, top_k: int = 5) -> dict:
         oov = self.oov_proportion(seq)

@@ -31,7 +31,7 @@ EXAMPLE = "1.B.14.12.1,GntR,PL6|PL6_1,PL17_2|PL17,2.A.1.14.25,null"
 EXAMPLES = "\n".join([
     f"alginate_demo\t{EXAMPLE}",
     "starch_demo\tGH13_1,GH13,CBM48,SusC,1.B.14.6.1,GH31,null",
-    "xylan_demo\tGH10,GH43_4,CBM6,1.B.14.2.1,AraC,null,GH67",
+    "xylan_demo\t1.B.14.6.1,null,CE1,null,GH43_7|GH43_7,GH43_17,GH3,GH43_2|CBM6,HTH_AraC",
 ])
 # Raised from 300 after batching the ablation: 100 loci now take ~1.6 s
 # rather than ~70 s, so the cap is about keeping one request bounded,
@@ -93,6 +93,7 @@ automatically from the header.</p>
 <tr><td>one extra locus at the top</td><td>A header row the tool did not recognise, so it was read as data. Name the column <code>sequence</code> or <code>sig_gene_seq</code>.</td></tr>
 <tr><td>your names replaced by locus_1, locus_2</td><td>No identifier column, or a name separated from the sequence by spaces instead of a tab.</td></tr>
 <tr><td>everything withheld</td><td>The labels are not ones the model knows. It expects CAZy families (<code>GH13</code>), TC numbers (<code>1.B.14.6.1</code>) and regulator families &mdash; not protein IDs, locus tags or gene names.</td></tr>
+<tr><td>transporters not counted as readable</td><td>TC numbers given at three levels (<code>1.B.14</code>). The model reads the full five-level identifier (<code>1.B.14.6.1</code>), as current dbCAN writes it; a three-level one is not a label it knows.</td></tr>
 </table>
 
 <h4>4 &nbsp;Reading the answer</h4>
@@ -110,10 +111,10 @@ browser, so it is instant and never re-runs the model.</p>
 <h4>5 &nbsp;What the columns mean</h4>
 <table>
 <tr><th>column</th><th>meaning</th></tr>
-<tr><td>probability</td><td>Calibrated. Held-out loci called at 0.95 or above are correct 98.5% of the time, so the number can be read at face value.</td></tr>
+<tr><td>probability</td><td>Calibrated. Held-out loci called at 0.95 or above are correct 98.6% of the time, so the number can be read at face value.</td></tr>
 <tr><td>votes</td><td>How many of that substrate's 500 trees voted yes &mdash; the raw evidence behind the probability.</td></tr>
-<tr><td>p-value</td><td>The chance of that many yes votes from a coin toss, corrected for testing all twelve substrates.</td></tr>
-<tr><td>beats chance</td><td>Yes when the p-value clears 0.05/12 <i>and</i> at least two genes were recognised.</td></tr>
+<tr><td>p-value</td><td>The chance of that many yes votes from a coin toss, corrected for testing all thirteen substrates.</td></tr>
+<tr><td>beats chance</td><td>Yes when the p-value clears 0.05/13 <i>and</i> at least two genes were recognised.</td></tr>
 <tr><td>signature genes</td><td>Genes whose removal moves that substrate's probability most. Teal means the curated literature table lists that family for that substrate; grey means it does not, which is not evidence against the call.</td></tr>
 <tr><td>documented</td><td>How many of the shown genes are literature-backed. Sort on it to surface the best-supported calls.</td></tr>
 </table>
@@ -123,7 +124,7 @@ browser, so it is instant and never re-runs the model.</p>
 <p><b>Explain substrates above this probability</b> &mdash; below it, probability and p-value
 are still reported but the genes are not, because attributions for a substrate that was never
 in contention are unstable. Set it to 0 to explain everything.</p>
-<p><b>Explain all twelve regardless</b> &mdash; the same thing as a switch.</p>
+<p><b>Explain all thirteen regardless</b> &mdash; the same thing as a switch.</p>
 
 <h4>7 &nbsp;Taking it with you</h4>
 <p><b>CSV</b> for analysis: one row per locus &times; substrate, full precision, every column
@@ -134,7 +135,7 @@ offline.</p>
 <p>The test asks whether a substrate beats a coin toss, not whether the winner beats the
 runner-up. A locus split 0.52 against 0.48 is both clearly informative and entirely
 undecided &mdash; read both rows. And on uncurated loci, anything not from a characterised
-PUL, expect roughly a quarter to get a call. That is the tool declining to guess rather than
+PUL, expect most to get no call: about one in twelve does in our unlabelled corpus. That is the tool declining to guess rather than
 failing.</p>
 
 </div>
@@ -172,9 +173,10 @@ CHEATSHEET = """
   <div class="sf-cheat-grid">
     <div><code>GH13</code> <code>PL6</code> <code>CE2</code> <code>CBM48</code>
          <span>CAZy families. A subfamily suffix is fine &mdash; <code>GH43_4</code> is read
-         as <code>GH43</code>.</span></div>
+         as <code>GH43</code> plus its subfamily index.</span></div>
     <div><code>1.B.14.6.1</code> <code>2.A.1.14.25</code>
-         <span>TC numbers for transporters, read to three levels.</span></div>
+         <span>TC numbers for transporters, read at full depth. Give all five levels;
+         a three-level <code>1.B.14</code> is not recognised.</span></div>
     <div><code>SusC</code> <code>SusD</code> <code>AraC</code> <code>GntR</code>
          <span>Sus components and regulator families, by name.</span></div>
     <div><code>null</code>
@@ -190,13 +192,14 @@ HERO = """
   <h1>subFinder</h1>
   <p class="sf-sub">Give it the gene labels of a polysaccharide utilization locus and it
   returns the substrate that locus most likely acts on, how confident that is, whether the
-  call beats chance, and which genes produced it &mdash; for all twelve substrates, not just
+  call beats chance, and which genes produced it &mdash; for all thirteen substrates, not just
   the winner.</p>
   <div class="sf-chips">
-    <span class="sf-chip"><b>0.9177 &plusmn; 0.0146</b> held-out accuracy</span>
-    <span class="sf-chip"><b>12</b> substrate classes</span>
+    <span class="sf-chip"><b>0.8670 &plusmn; 0.0235</b> cross-validated accuracy</span>
+    <span class="sf-chip"><b>0.887</b> on 3,203 independent CGCs</span>
+    <span class="sf-chip"><b>13</b> substrate classes</span>
     <span class="sf-chip"><b>500</b> trees per substrate</span>
-    <span class="sf-chip"><b>1,030</b> experimentally characterised loci</span>
+    <span class="sf-chip"><b>1,069</b> training PULs</span>
   </div>
 </div>"""
 
@@ -326,7 +329,7 @@ with gr.Blocks(theme=THEME, css=CSS, head=SORT_JS, js=FORCE_LIGHT,
                      "genes are not. Gene attributions for a substrate that was never in "
                      "contention are unstable and easy to over-read.")
             show_all = gr.Checkbox(
-                value=False, label="Explain all twelve regardless",
+                value=False, label="Explain all thirteen regardless",
                 info="Slower, and most of what it adds is noise. Here if you want it.")
             status = gr.Markdown(visible=False, elem_classes="sf-status")
             gr.HTML('<p class="sf-label" style="margin:20px 0 8px">Take it with you</p>')
@@ -347,10 +350,10 @@ with gr.Blocks(theme=THEME, css=CSS, head=SORT_JS, js=FORCE_LIGHT,
 
     gr.HTML(
         '<p class="sf-foot">Every row is one substrate for one locus, so a locus contributes '
-        'twelve rows. <code>probability</code> is calibrated: across held-out data, loci called '
-        'at 0.95 or above are correct 98.5&#37; of the time. <code>p_value</code> is a binomial '
+        'thirteen rows. <code>probability</code> is calibrated: across held-out data, loci called '
+        'at 0.95 or above are correct 98.6&#37; of the time. <code>p_value</code> is a binomial '
         'test on that substrate\'s vote count against a coin toss, Bonferroni-corrected across '
-        'the twelve. A call is withheld when fewer than two genes in the locus are ones the '
+        'the thirteen. A call is withheld when fewer than two genes in the locus are ones the '
         'model recognises.</p>')
 
     args = [gene_k, min_prob, show_all]

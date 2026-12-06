@@ -30,7 +30,7 @@ SPACE = ROOT / "spaces" / "subfinder"
 # The files that exist in both trees and must stay identical, because every one of them
 # can move a prediction.
 SHARED = [
-    ("artifacts/final_model_v2.pkl", "final_model_v2.pkl"),
+    ("artifacts/final_model_v3.pkl", "final_model_v3.pkl"),
     ("data/Literature_Data_fam_substrate_mapping.tsv",
      "Literature_Data_fam_substrate_mapping.tsv"),
     ("src/preprocessing/tokenizers.py", "src/preprocessing/tokenizers.py"),
@@ -45,7 +45,7 @@ SHARED = [
 UPLOAD = [
     "app.py", "engine.py", "render.py", "theme.py", "sortjs.py",
     "requirements.txt", "README.md", "DEPLOY.md", "LICENSE", "NOTICE",
-    "final_model_v2.pkl", "Literature_Data_fam_substrate_mapping.tsv",
+    "final_model_v3.pkl", "Literature_Data_fam_substrate_mapping.tsv",
     "example_cgc_standard.out",
     "src/**", "examples/**",
 ]
@@ -113,6 +113,8 @@ def main() -> None:
         repo_id=args.repo, repo_type="space", folder_path=str(SPACE),
         allow_patterns=UPLOAD,
         ignore_patterns=["**/__pycache__/**", "*.pyc", ".DS_Store"],
+        # the previous bundle name; upload_folder never removes remote files by itself
+        delete_patterns=["final_model_v2.pkl"],
         commit_message=args.message)
     print(f"[15] uploaded to https://huggingface.co/spaces/{args.repo}")
 

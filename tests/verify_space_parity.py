@@ -52,6 +52,9 @@ CASES = [
     ("subfamily suffixes",  "PL17_2,GH43_4,GH13_1,CBM48"),
     ("bare TC family",      "1.B.14,2.A.1,GH92,null"),
     ("single informative",  "GH20"),
+    ("fucoidan call",       "GH141,null,null,GH29,GH29,null,null,GH168,null,null,null,GH29,"
+                            "null,null,GH168,GH117,GerE,1.I.1.1.3,null,null,null,null,GH95"),
+    ("three-level TC only", "1.B.14,2.A.1,3.A.1,GH92,null"),
 ]
 
 SHARED_MODULES = [
@@ -67,7 +70,7 @@ _CLI_PROBE = r"""
 import json, sys, joblib
 sys.path.insert(0, %(root)r)
 from src.inference.predict_one import PULPredictor
-b = joblib.load(%(root)r + "/artifacts/final_model_v2.pkl")
+b = joblib.load(%(root)r + "/artifacts/final_model_v3.pkl")
 p = PULPredictor(b["pipeline"], float(b["T"]))
 cases = json.loads(sys.argv[1])
 from src.lit_validation.canon import build_canon
@@ -150,10 +153,10 @@ def space():
 # --------------------------------------------------------------------- the bundle
 def test_bundle_is_byte_identical():
     """The Space ships a copy of the model. It has to be the same copy."""
-    a = hashlib.sha256((ROOT / "artifacts" / "final_model_v2.pkl").read_bytes()).hexdigest()
-    b = hashlib.sha256((SPACE / "final_model_v2.pkl").read_bytes()).hexdigest()
+    a = hashlib.sha256((ROOT / "artifacts" / "final_model_v3.pkl").read_bytes()).hexdigest()
+    b = hashlib.sha256((SPACE / "final_model_v3.pkl").read_bytes()).hexdigest()
     assert a == b, (
-        "spaces/subfinder/final_model_v2.pkl has drifted from artifacts/final_model_v2.pkl. "
+        "spaces/subfinder/final_model_v3.pkl has drifted from artifacts/final_model_v3.pkl. "
         "Re-copy it before deploying, or the website will not match the paper.")
 
 
@@ -177,7 +180,7 @@ def test_fused_literature_canon_is_identical(cli, space):
     """The label merge itself, not just the files that produce it.
 
     The fusion is not baked into the TSV: the curated table carries 61 fine-grained
-    substrate names, and alias_map.py collapses them to the 12 classes at load time.
+    substrate names, and alias_map.py collapses them to the model's classes at load time.
     So matching file hashes are necessary but not sufficient -- what has to agree is
     the mapping both sides actually end up with.
     """
@@ -187,7 +190,9 @@ def test_fused_literature_canon_is_identical(cli, space):
              for k in a if a[k] != b[k]}
     assert not diffs, f"the fused canon differs: {diffs}"
     n = sum(len(v) for v in a.values())
-    assert len(a) == 12, f"expected 12 substrate classes, got {len(a)}"
+    K = len(cli["meta"]["classes"])
+    assert len(a) == K, f"expected {K} substrate classes (one per model class), got {len(a)}"
+    assert set(a) == set(cli["meta"]["classes"]), "the canon names classes the model does not have"
     print(f"\n  fused canon: {len(a)} substrates, {n} (substrate, family) pairs, identical")
 
 
@@ -205,8 +210,9 @@ def test_verdict_constants_agree(cli, space):
     assert space["meta"]["alpha"] == 0.05
     assert space["meta"]["min_informative"] == cli["meta"]["min_informative"]
     assert space["meta"]["not_a_gene"] == cli["meta"]["not_a_gene"]
-    # 280/500: the smallest vote count clearing 0.05/12 under a fair coin
-    assert space["meta"]["vote_threshold"] == int(binom.isf(0.05 / 12, 500, 0.5)) + 1
+    # 281/500 for K=13: the smallest vote count clearing 0.05/K under a fair coin
+    K = len(cli["meta"]["classes"])
+    assert space["meta"]["vote_threshold"] == int(binom.isf(0.05 / K, 500, 0.5)) + 1
 
 
 # ------------------------------------------------------------------- end to end
@@ -224,19 +230,21 @@ def test_winner_agrees(cli, space):
     assert not failures, "the Space and the CLI disagree:\n  " + "\n  ".join(failures)
 
 
-def test_all_twelve_agree(cli, space):
+def test_every_substrate_agrees(cli, space):
     """Not just the winner -- every substrate's probability and p-value."""
     worst_p = worst_pv = 0.0
     for name, _ in CASES:
         a, b = space["loci"][name], cli["loci"][name]
-        assert a["n_rows"] == 12, f"{name}: expected 12 rows, got {a['n_rows']}"
+        K = len(cli["meta"]["classes"])
+        assert a["n_rows"] == K, f"{name}: expected {K} rows, got {a['n_rows']}"
         assert set(a["probabilities"]) == set(b["probabilities"])
         for sub in a["probabilities"]:
             worst_p = max(worst_p, abs(a["probabilities"][sub] - b["probabilities"][sub]))
-            worst_pv = max(worst_pv, abs(a["p_values"][sub] - b["p_values"][sub]))
+            # the app shows Bonferroni-adjusted p-values; the CLI's p_values are raw
+            worst_pv = max(worst_pv, abs(a["p_values"][sub] - min(1.0, K * b["p_values"][sub])))
     assert worst_p < 1e-12, f"probability disagreement up to {worst_p:.2e}"
     assert worst_pv < 1e-12, f"p-value disagreement up to {worst_pv:.2e}"
-    print(f"\n  12 substrates x {len(CASES)} loci: "
+    print(f"\n  {len(cli['meta']['classes'])} substrates x {len(CASES)} loci: "
           f"max |dprob| = {worst_p:.1e}, max |dp-value| = {worst_pv:.1e}")
 
 

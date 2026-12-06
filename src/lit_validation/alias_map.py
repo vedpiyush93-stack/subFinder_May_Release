@@ -1,13 +1,14 @@
-"""Substrate alias map — collapse 75 fine-grained lit substrate names → our 12 classes.
+"""Substrate alias map — collapse 75 fine-grained lit substrate names → our 13 classes.
 
 Each entry below is grounded in shared backbone-linkage chemistry and/or shared
 CAZy-family enzyme repertoire reported in the primary literature, not in
-editorial judgement. Lit substrate categories with no counterpart in our 12
-classes (lignin, agar, fucoidan, peptidoglycan, polyphenol, etc.) are dropped
-because the model cannot predict them.
+editorial judgement. Lit substrate categories with no counterpart in our 13
+classes (lignin, agar, peptidoglycan, polyphenol, etc.) are dropped because the
+model cannot predict them. Fucoidan became a class with the Dec-2026 training set
+(1,069 PULs); the curated table lists it under exactly that name (GH107, GH168).
 
 After alias collapse, the curated DB defines **395 distinct (substrate, canonical
-CAZy family) pairs** across our 12 output classes.
+CAZy family) pairs** across the original 12 output classes; fucoidan adds 2.
 """
 SUBSTRATE_ALIAS: dict[str, list[str]] = {
     "alpha-glucan":    ["alpha-glucan", "starch", "glycogen", "sucrose",
@@ -26,6 +27,7 @@ SUBSTRATE_ALIAS: dict[str, list[str]] = {
     "alpha-mannan":    ["alpha-mannan"],
     "beta-mannan":     ["beta-mannan"],
     "fructan":         ["fructan"],
+    "fucoidan":        ["fucoidan"],
 }
 
 
@@ -59,4 +61,5 @@ ALIAS_CITATIONS: dict[str, list[str]] = {
     "alpha-mannan": ["CAZy DB (Lombard 2014 NAR) — alpha-mannan is biochemically exact, no alias needed."],
     "beta-mannan":  ["CAZy DB (Lombard 2014 NAR) — beta-mannan is biochemically exact, no alias needed."],
     "fructan":      ["CAZy DB (Lombard 2014 NAR) — fructan is biochemically exact, no alias needed."],
+    "fucoidan":     ["CAZy DB (Lombard 2014 NAR) — fucoidan is biochemically exact, no alias needed."],
 }

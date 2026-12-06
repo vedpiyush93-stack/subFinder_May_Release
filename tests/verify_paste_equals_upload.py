@@ -84,7 +84,7 @@ def test_batch_predictions_and_csv_are_identical(engine):
 
     df_p = engine.predict_frame(pasted)
     df_u = engine.predict_frame(uploaded)
-    assert len(df_p) == 100 * 12, "one row per locus x substrate"
+    assert len(df_p) == 100 * engine.K, "one row per locus x substrate"
     assert df_p.equals(df_u), "the two routes produced different predictions"
 
     # the artifacts a user actually takes away

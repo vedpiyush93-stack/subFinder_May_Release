@@ -15,7 +15,6 @@ import numpy as np
 import pandas as pd
 from scipy.stats import binom
 
-from src.preprocessing.tokenizers import tok_cpu_v2
 from src.preprocessing.cgc_loader import cgc_to_pul_strings
 from src.calibration.temperature import apply_temperature
 from src.ablation.leave_one_token_out import ablate_pul_for_class
@@ -26,7 +25,7 @@ ROOT = Path(__file__).parent
 NOT_A_GENE = frozenset({"null", ""})
 ALPHA = 0.05
 
-_bundle = joblib.load(ROOT / "final_model_v2.pkl")
+_bundle = joblib.load(ROOT / "final_model_v3.pkl")
 PIPE = _bundle["pipeline"]
 T = float(_bundle["T"])
 CLASSES = [str(c) for c in _bundle["classes"]]
@@ -34,17 +33,21 @@ K = len(CLASSES)
 _ests = PIPE.named_steps["vr"].estimators_
 NTREES = int(_ests[0].n_estimators)
 VOCAB = set(PIPE.named_steps["cv"].get_feature_names_out())
+# Read loci with the tokenizer the vectorizer was fit with (tok_cpu for this bundle), as
+# the command-line predictor does, so the evidence count cannot drift from the features.
+TOKENIZE = PIPE.named_steps["cv"].tokenizer
 CANON = build_canon(ROOT / "Literature_Data_fam_substrate_mapping.tsv", SUBSTRATE_ALIAS)
 
 # a substrate is significant when its own panel out-votes a coin toss, after
-# correcting for having asked the question twelve times
+# correcting for having asked the question once per substrate (K times)
 VOTE_THRESHOLD = int(binom.isf(ALPHA / K, NTREES, 0.5)) + 1
 MIN_INFORMATIVE = 2
 
 
 def informative_tokens(seq: str) -> int:
-    """Genes the model can actually read: in-vocabulary, and not the null placeholder."""
-    return sum(1 for t in tok_cpu_v2(seq) if t not in NOT_A_GENE and t in VOCAB)
+    """Genes the model can actually read: in-vocabulary, not the null placeholder, and not a bare
+    subfamily index (the "1" of GH13_1 is a feature, not a gene)."""
+    return sum(1 for t in TOKENIZE(seq) if t not in NOT_A_GENE and not t.isdigit() and t in VOCAB)
 
 
 def _vote_fractions(seqs: list[str]) -> np.ndarray:
@@ -359,10 +362,10 @@ def signature_genes_batch(seqs: list[str], wanted: list[list[int]],
     """Signature genes for many loci and many substrates in one pass.
 
     The per-locus helper re-runs the classifier once for every (locus, substrate)
-    pair. That is wasteful twice over: `predict_proba` already returns all twelve
+    pair. That is wasteful twice over: `predict_proba` already returns every substrate's
     columns, so scoring a second substrate for the same locus recomputes an
     identical prediction just to read a different column; and every call pays the
-    fixed cost of pushing rows through twelve 500-tree forests.
+    fixed cost of pushing rows through K 500-tree forests.
 
     Here every ablated row for every locus is stacked into one matrix and predicted
     once, then sliced back out. Same arithmetic, one call.

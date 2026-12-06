@@ -57,7 +57,7 @@ pytest tests/verify_space_parity.py -v -s
 Loads both model bundles and compares the temperature, class list, tree count and vocabulary;
 hashes every shared module; then runs ten loci — including a two-way split, a locus with one
 readable gene, and one with none — through the CLI predictor and through this app's engine in
-separate interpreters, and requires all twelve probabilities, all twelve *p*-values and the
+separate interpreters, and requires every substrate's probability, every *p*-value and the
 significance verdict to agree to within 1e-12.
 
 `scripts/15_deploy_space.py` runs this for you. Run it by hand after touching `engine.py`,

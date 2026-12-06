@@ -22,8 +22,9 @@ Input formats supported
          null         → "null"
          TF / STP     → '+' → '|'   (so the tokenizer splits domains apart)
          CAZyme/other → as-is
-         TC           → as-is by default; tok_cpu_v2 reads it at the 3-level
-                        family, so no pre-truncation is needed. See --tc-mode.
+         TC           → as-is by default. The deployed model (final_model_v3.pkl,
+                        tokenizer tok_cpu) reads full TC identifiers, so give all
+                        five levels. See --tc-mode.
 
      Both input paths are held to produce identical predictions by
      tests/verify_input_formats_agree.py.
@@ -31,7 +32,7 @@ Input formats supported
 Output
 ------
 For each PUL the returned record has: ``predicted`` substrate, ``confidence``
-(the calibrated probability of ``predicted``), full 12-class ``probabilities``,
+(the calibrated probability of ``predicted``), full per-class ``probabilities`` (13 classes for the Dec-2026 model),
 per-substrate ``p_values`` from the forest vote counts, ``is_significant`` flag, top-K
 ``signature_genes`` via leave-one-token-out ablation on the CALIBRATED
 probabilities (same protocol as the slides and paper §3.7), plus
@@ -108,11 +109,10 @@ def main():
     ap.add_argument("--tc-mode", default="full",
                      choices=["full", "truncate", "both"],
                      help="How to render TC numbers (for --cgc-standard only). "
-                          "Default 'full' leaves them alone; the deployed tokenizer "
-                          "reads them at the family level. 'both' is retained for the "
-                          "older tokenizer and double-counts transporters under this one. "
-                          "Default 'both' emits 5-part|3-part for max vocab overlap.")
-    ap.add_argument("--model", default=str(ROOT/"artifacts/final_model.pkl"))
+                          "Default 'full' leaves them alone, which is what the deployed "
+                          "model (tok_cpu) expects. 'truncate' and 'both' are kept for the "
+                          "older May-2026 models (final_model.pkl / final_model_v2.pkl).")
+    ap.add_argument("--model", default=str(ROOT/"artifacts/final_model_v3.pkl"))
     ap.add_argument("--lit",   default=str(ROOT/"data/Literature_Data_fam_substrate_mapping.tsv"))
     ap.add_argument("--top-k", type=int, default=5)
     ap.add_argument("--out",   default=None)

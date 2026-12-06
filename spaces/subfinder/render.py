@@ -7,7 +7,7 @@ import pandas as pd
 from engine import ALPHA, CANON, MIN_INFORMATIVE
 
 # Substrates below this, outside the top three, are folded away by default:
-# at four decimal places they are a row of zeros, and twelve rows per locus
+# at four decimal places they are a row of zeros, and thirteen rows per locus
 # buries the two or three that carry the answer.
 TAIL_AT = 0.005
 
@@ -76,7 +76,7 @@ def verdict_card(sub: pd.DataFrame) -> str:
 def table(sub: pd.DataFrame) -> str:
     """Every substrate for one locus, with the long tail folded away.
 
-    Ten of the twelve substrates are usually at or near zero. Printing them all
+    Most of the thirteen substrates are usually at or near zero. Printing them all
     makes the reader scan past nine dead rows to reach the sortable table, so
     anything below `TAIL_AT` past the top three is hidden behind one line the
     user can open. Nothing is dropped -- the rows are in the page, the master
@@ -171,8 +171,8 @@ def results_html(df: pd.DataFrame, max_detail: int = 8) -> str:
         'family for that substrate &nbsp;&middot;&nbsp; '
         '<span class="sf-gene">grey gene</span> it does not, which is not evidence against '
         'the call &nbsp;&middot;&nbsp; <b>Beats chance</b> means that substrate\'s own panel '
-        'of 500 trees out-voted a coin toss after correcting for testing all twelve '
-        '(p &lt; 0.05/12) <i>and</i> the locus had at least two genes the model recognises.'
+        'of 500 trees out-voted a coin toss after correcting for testing all thirteen '
+        '(p &lt; 0.05/13) <i>and</i> the locus had at least two genes the model recognises.'
         '</p>')
     return "".join(blocks)
 
