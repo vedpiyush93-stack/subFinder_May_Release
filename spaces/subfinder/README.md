@@ -32,8 +32,8 @@ to the results.
 alginate_demo	1.B.14.12.1,GntR,PL6|PL6_1,PL17_2|PL17,2.A.1.14.25,null
 ```
 
-Give transporters as full five-level TC numbers (`1.B.14.6.1`), as current dbCAN writes them;
-a three-level `1.B.14` is not a label this model knows.
+Give transporters as full five-level TC numbers (`1.B.14.6.1`), as current dbCAN writes them.
+The model reads every TC identifier at all five levels.
 
 **Uploaded.** A dbCAN `cgc_standard.out` table, read exactly as the command-line tool reads
 it, or a plain text file in the format above. Up to 2,000 loci per run.
@@ -87,7 +87,7 @@ informative and entirely undecided. Read the top two rows when they are close.
 ## Model
 
 `cpu__ET500_log2`: bag-of-token counts over gene labels (split on `,` `|` `_`; transporter
-TC numbers kept at full depth), one-vs-rest ensembles of 500 extremely randomized trees,
+TC numbers kept whole, at all five levels), one-vs-rest ensembles of 500 extremely randomized trees,
 temperature-calibrated. Accuracy 0.8670 ± 0.0235 over 5 repeats of 5-fold cross-validation
 on 1,069 training PULs in 13 substrate classes, and 0.887 on an
 independent test set of 3,203 dbCAN CGCs from gut metagenome-assembled genomes.

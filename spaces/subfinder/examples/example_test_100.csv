@@ -1,0 +1,101 @@
+locus_id,sequence,n_genes_in_locus,n_genes_model_recognises,outcome,predicted_substrate,probability
+CGMR007721_CGC10,"3.A.1.135.5,3.A.1.135.5,null,GT35,LacI,GH77",6,5,call beats chance,alpha-glucan,0.9733
+REFINED_METABAT215_TOP10_CONTIGS_1500_ASSEMBLY_K77_MERGED__Hadza_MoBio_C-REDO_G_11_1585.69_CGC46,"GH179,3.A.1.2.1,3.A.1.2.8",3,2,no substrate beat chance,beta-glucan,0.8559
+SPMP06_bin.48_CGC52,"2.A.1.7.17,GH32,GH91,GH91,null,1.B.14.6.1,GH32",7,6,call beats chance,fructan,0.9884
+A125.bin_5_CGC9,"GH32,4.A.1.2.1,LacI,1.C.113.1.3",4,3,call beats chance,alpha-glucan,0.9603
+MGYG000002815_CGC18,"CBM91|GH43_11,3.A.1.2.3,3.A.1.2.15",3,3,no substrate beat chance,xylan,0.9373
+Rep_479_CGC13,"CBM91|GH43_10,CE20|GH105,GH106,PL11,GH28,null,null,2.A.7.6.1,null,null,GH105,HTH_AraC,null,1.B.14.6.1,8.A.46.1.3,null,GH106,1.B.14.6.1,null,PL1_2",20,16,call beats chance,pectin,0.9796
+CGMR052682_CGC67,"1.B.3.1.1,4.A.1.1.1,GH42,GH53,3.A.1.1.2,3.A.1.1.2,3.A.1.1.2,3.A.1.1.4,EAL,null,2.A.113.1.1,3.A.5.1.1,2.A.115.2.6",13,7,call beats chance,galactan,0.9904
+A43.bin_3_CGC35,"4.C.1.1.14,null,null,GH18,8.A.46.2.2,1.B.14.6.13",6,3,call beats chance,host glycan,1.0
+AG523_68_CGC4,"1.B.14.6.1,null,null,GH93,CBM9|GH93,GH93,GH93,GH93,HTH_AraC,GT90",10,9,no substrate beat chance,host glycan,0.7926
+Rep_2709_CGC5,"CBM48|GH13_9,null,null,GT5,1.A.33.1.5",5,3,call beats chance,alpha-glucan,0.9902
+ShaoY_2019_ERR3404908_bin.6_CGC4,"4.A.3.1.1,null,null,GH1,4.A.3.1.1,4.A.3.1.1,LacI,GH1,4.A.3.1.1,null,LacI,4.A.3.1.2",12,8,no substrate beat chance,host glycan,0.5379
+HRGMv2_3992_CGC19,"CE8,null,null,1.B.14.6.1",4,2,no substrate beat chance,pectin,0.5033
+Rep_1702_CGC8,"3.A.1.1.22,3.A.1.1.6,3.A.1.1.27,null,null,CBM34|GH13_20",6,5,call beats chance,alpha-glucan,0.9922
+CGMR030483_CGC15,"3.A.1.135.5,null,3.A.1.135.5,GH13_14,LacI,GH77,GT35,3.A.1.1.27,3.A.1.1.27,3.A.1.1.27,GH13_36",11,10,call beats chance,alpha-glucan,0.975
+MGYG000004430_CGC61,"GH28,GH92,null,1.B.14.6.2",4,3,no substrate beat chance,pectin,0.8199
+ShaoY_2019_ERR3405869_bin.2_CGC38,"GH13_31,CBM34|GH13_20,3.A.1.1.27,3.A.1.1.27,3.A.1.1.27",5,6,call beats chance,alpha-glucan,1.0
+HRGMv2_0308_CGC4,"GH43_19|GH51_2,null,1.A.14.2.2",3,2,no substrate beat chance,xylan,0.6813
+HRGMv2_4190_CGC13,"3.A.1.17.1,3.A.1.17.1,HTH_AraC,1.B.14.1.6,null,LacI,GH2,2.A.1.5.1",8,5,call beats chance,host glycan,0.9791
+MGYG000000964_CGC23,"GH5_4,null,null,1.B.14.6.1,null,CBM91|GH43_12,GH95",7,5,call beats chance,beta-glucan,0.8371
+HRGMv2_2527_CGC3,"GT2,GH8,2.A.1.11.1",3,2,no substrate beat chance,beta-glucan,0.9711
+HRGMv2_1490_CGC17,"GH1,LacI,GH1,4.A.3.1.3",4,4,no substrate beat chance,host glycan,0.5047
+Rep_198_CGC5,"CBM32|GH2,null,null,GH18,8.A.46.2.2",5,4,call beats chance,host glycan,0.9781
+CGMR059208_CGC11,"1.B.14.6.1,null,GH92,null,CBM32|GH38",5,4,call beats chance,host glycan,0.9603
+CGMR064547_CGC6,"GT5,null,null,CBM48|GH13_9,CBM41|GH13_14,3.A.12.1.1",6,6,call beats chance,alpha-glucan,0.9399
+CGMR012624_CGC23,"2.A.1.1.3,GH32,GH172,GH172,null,1.B.14.6.1",6,5,no substrate beat chance,fructan,0.5756
+Rep_625_CGC53,"GH33,GH16_3,GH16_3,null,8.A.46.1.3,1.B.14.6.1,GH3",7,6,call beats chance,beta-glucan,0.9044
+Rep_476_CGC42,"GH92,GerE,FecR,GH92,1.B.14.6.13,8.A.46.2.2,null,null,GH18,GH92,null,GH130_2,GH92,null,null,3.A.1.128.6",16,10,call beats chance,host glycan,0.9829
+AG361_86_CGC27,"GH77,3.A.1.1.45,3.A.1.1.45,3.A.1.1.45,LacI,FeoA,9.A.8.1.6,9.A.8.1.6,null,null,2.A.35.2.1,3.A.1.3.20,3.A.1.3.20,3.A.1.3.20,2.A.58.2.2",15,5,call beats chance,alpha-glucan,0.9832
+CGMR053678_CGC12,"3.D.1.8.1,LacI,GH77,3.A.1.1.45,3.A.1.1.45,3.A.1.1.45",6,5,call beats chance,alpha-glucan,0.9896
+HRGMv2_0258_CGC123,"GH20,null,null,1.B.14.6.1,FecR,GerE,1.C.105.2.12,GH177",8,6,call beats chance,host glycan,0.9999
+CGMR012624_CGC8,"GH93,HTH_AraC,GH2,1.B.14.6.1",4,5,call beats chance,host glycan,0.9198
+CGMR073893_CGC8,"4.A.3.1.3,GH1,4.A.3.1.1,LacI,null,GH1,4.A.3.1.3,4.A.3.1.3,null,null,9.A.8.1.6",11,7,call beats chance,host glycan,0.8605
+Rep_461_CGC99,"CE20|GH105,GH106,GH28,null,null,2.A.7.6.1,null,GH105,HTH_AraC,1.B.14.3.1",10,8,call beats chance,pectin,0.988
+CGMR001678_CGC25,"GT35,GH77,3.A.1.1.45,3.A.1.1.45",4,4,call beats chance,alpha-glucan,0.9896
+A15.CMAG_2_CGC3,"3.A.1.25.5,null,GH133,SBP_bac_1,1.B.52.2.1,GH13_36,3.A.1.1.27,3.A.1.1.27,null,GH77",10,8,call beats chance,alpha-glucan,0.909
+CGMR097336_CGC4,"9.B.74.1.2,null,null,3.A.1.1.23,3.A.1.1.23,3.A.1.1.23,GH1",7,4,call beats chance,beta-glucan,0.928
+HRGMv2_2037_CGC11,"3.A.1.1.45,3.A.1.1.45,3.A.1.1.45,GH77,LacI,GH2,3.A.1.1.4,3.A.1.1.4,3.A.1.1.4",9,9,call beats chance,alpha-glucan,0.6951
+A89.CMAG_1_CGC13,"GT8,HD,null,2.A.1.2.18,NUDIX,null,3.A.1.24.3,GH13_39,GT35,GT5,null,null,CBM48|GH13_9",13,7,call beats chance,alpha-glucan,0.9082
+DianaHT_2018_SRR6795027_bin.13_CGC4,"1.B.14.6.1,8.A.46.1.4,GH30_3,null,GH3,null,1.A.23.4.5",7,5,call beats chance,beta-glucan,0.7741
+Rep_77_CGC60,"GH92,null,GH130_3,1.B.14.6.1,8.A.46.1.1,GH38,GH92,null,GH92,GH92,GH76",11,9,no substrate beat chance,host glycan,0.3316
+MGYG000001575_CGC14,"GH1,4.A.3.1.1,LacI,4.A.3.1.3",4,4,call beats chance,host glycan,0.8272
+HRGMv2_2041_CGC40,"2.A.66.1.33,null,GH32,GH32",4,2,call beats chance,fructan,0.9789
+REFINED_METABAT215_TOP10_CONTIGS_1500_ASSEMBLY_K77_MERGED__Hadza_MoBio_hadza-I-L_K_14_2624.295_CGC7,"3.A.1.15.3,3.A.1.15.4,3.A.1.15.2,null,CBM34|GH13_20,3.A.1.1.6,3.A.1.1.2,3.A.1.1.16,null,3.A.1.20.2,3.A.1.20.2,3.A.1.1.16",12,6,call beats chance,alpha-glucan,0.9867
+HRGMv2_0159_CGC63,"GH31,GH66,null,null,1.B.14.6.1",5,3,call beats chance,alpha-glucan,0.9203
+Rep_806_CGC42,"2.A.1.1.32,null,null,GH95,GH31_4,GH35,CE20|CE20,GH74,1.B.14.12.2",9,7,call beats chance,beta-glucan,0.9974
+Rep_68_CGC24,"1.B.14.6.2,GH3,CE1",3,3,no substrate beat chance,pectin,0.4441
+MGYG000000842_CGC20,"GH1,4.A.3.2.8,4.A.3.2.8,4.A.3.2.3,HTH_11|Mga,2.A.114.1.3",6,6,call beats chance,beta-glucan,0.9355
+MGYG000003400_CGC38,"GH13_2,2.A.2.6.3,null,GH97,1.B.14.12.1,null,null,GH13_23",8,5,call beats chance,alpha-glucan,0.9973
+CGMR059717_CGC23,"3.A.1.1.22,GH13_36,3.A.1.5.20",3,3,call beats chance,alpha-glucan,0.9744
+CGMR076809_CGC5,"GH33,HATPase_c|HisKA,Trans_reg_C,1.B.71.1.5,1.B.71.1.5,3.A.3.7.2,3.A.3.7.2,3.A.3.7.2,GH27,null,3.A.9.1.2",11,14,call beats chance,host glycan,0.975
+AG350_bin.74_CGC8,"3.A.1.1.45,3.A.1.1.45,3.A.1.1.45,3.A.1.1.22,GT35,GH77",6,6,call beats chance,alpha-glucan,0.99
+CGMR079777_CGC27,"4.A.3.2.8,4.A.3.2.5,4.A.3.2.2,null,HTH_11|Mga,CE20",6,6,call beats chance,beta-glucan,0.8926
+CGMR093085_CGC19,"3.A.9.1.2,GH27,3.A.3.7.2,3.A.3.7.2,3.A.3.7.2,1.B.71.1.5,Trans_reg_C,HATPase_c|HisKA,GH33,null,null,CBM32|GH2,null,null,CBM50",15,16,call beats chance,host glycan,0.9983
+CGMR083522_CGC14,"GH20,null,GH38,GH125,GH92,GH29,3.A.1.15.3,3.A.1.15.3,3.A.1.15.3",9,5,call beats chance,host glycan,1.0
+Rep_293_CGC23,"GH43_4,null,1.B.14.6.1,null,1.B.14.6.1,null,HTH_AraC|HTH_AraC,GH43_5",8,8,no substrate beat chance,beta-glucan,0.4672
+A19.bin_36_CGC7,"3.A.1.5.2,3.A.18.1.1,GT35,GT5,null,null,CBM48|GH13_9",7,5,call beats chance,alpha-glucan,0.9892
+CGMR010900_CGC23,"1.B.14.6.1,8.A.46.1.3,null,GH66,GH31,GH97",6,5,call beats chance,alpha-glucan,0.9779
+CGMR085333_CGC20,"1.B.14.6.1,8.A.46.1.3,null,GH144,GH3,GH144,null,1.B.14.6.14,GH171,GH20",10,7,no substrate beat chance,pectin,0.7518
+HRGMv2_0149_CGC48,"2.A.36.7.6,null,GH67,GH43_1,GH10,2.A.2.3.4,CE20|CE20,HTH_AraC,CE6,GH31_4,CBM6|GH43_29,CBM6|GH43_29,CBM6|GH43_29,GH97,GH146,CBM91|GH43_10,GH95,CE1,CBM91|GH43_12",19,24,call beats chance,xylan,0.8951
+C19.bin_2_CGC32,"2.A.2.3.2,null,null,GH3,2.A.66.1.32",5,2,no substrate beat chance,galactan,0.4272
+Rep_460_CGC8,"3.A.1.147.2,null,null,GH92,GH130_2,null,GH92,null,GH18,8.A.46.2.2,1.B.14.6.13",11,6,call beats chance,host glycan,0.9712
+SPMP45_bin.31_CGC24,"3.A.5.1.1,ACT|PALP,CBM48|GH13_9,null,null,GT5,GT35,GT35,GH13_39,2.A.58.2.2",10,7,call beats chance,alpha-glucan,0.9456
+AG314_bin.25_CGC1,"CBM48|GH13_9,null,null,GT5,GT35,null,2.A.23.1.5,null,HTH_1,2.A.3.8.12",10,5,call beats chance,alpha-glucan,0.9956
+CGMR047520_CGC2,"GT5,null,null,CBM48|GH13_9,GT35,GH77,null,1.A.14.2.2",8,5,call beats chance,alpha-glucan,1.0
+CGMR009396_CGC78,"8.A.46.3.2,1.B.14.6.1,FecR,GerE,GH13_5",5,5,no substrate beat chance,host glycan,0.6528
+MGYG000000343_CGC45,"GH20,GH20,GerE,FecR,1.B.14.6.1,8.A.46.3.3",6,5,call beats chance,host glycan,0.9616
+HRGMv2_2412_CGC17,"3.A.1.4.10,3.A.1.4.10,3.A.1.4.1,3.A.1.4.10,3.A.1.4.10,LacI,CBM34|GH13_20,3.A.1.1.6,3.A.1.1.2,3.A.1.1.2",10,6,call beats chance,alpha-glucan,0.9854
+CGMR036402_CGC39,"GH171,HD,null,1.B.42.1.8,null,null,1.B.14.6.1,8.A.46.1.4,CBM93|GH33,GH20,null,CE20,GH2,GH20,null,GH20,GH92,GH2,CE9,null,null,GH97,CBM51,null,1.B.14.6.1",25,18,call beats chance,host glycan,0.9939
+HRGMv2_0372_CGC4,"9.B.14.3.3,null,null,GH3,GH5_4,HTH_AraC,1.B.14.6.2,8.A.46.2.2,null,GH3",10,7,call beats chance,beta-glucan,0.9785
+CGMR002452_CGC6,"1.B.14.6.13,8.A.46.2.2,GH18,null,null,GH3",6,4,call beats chance,host glycan,0.9704
+HRGMv2_2980_CGC13,"3.A.1.2.20,3.A.1.2.1,GH179,null,3.A.10.1.13,null,4.A.2.1.17",7,3,call beats chance,beta-glucan,0.8993
+REFINED_METABAT215_TOP10_CONTIGS_1500_ASSEMBLY_K77_MERGED__Hadza_MoBio_C-REDO_E_12_1563.159_CGC26,"GH182,GH43_31,null,1.B.14.6.1,HTH_AraC|HTH_AraC,2.A.22.5.3,null,null,GT4,9.B.144.1.4,3.A.1.132.3",11,8,no substrate beat chance,host glycan,0.7821
+KY210_bin.67_CGC37,"1.B.14.6.1,8.A.46.1.5,null,GH66,GH31,GH97,null,null,4.C.1.1.16,2.A.36.6.3",10,5,call beats chance,alpha-glucan,0.9985
+CGMR003500_CGC6,"GH18,GH18,null,null,8.A.46.2.2,1.B.14.6.13",6,4,call beats chance,host glycan,0.9946
+A112.bin_6_CGC16,"GH13_18,GH36,3.A.1.1.28,3.A.1.1.45,3.A.1.1.28",5,5,call beats chance,galactan,0.6317
+B111.bin_19_CGC25,"1.B.14.6.13,8.A.46.2.2,null,null,GH18,GH18",6,4,call beats chance,host glycan,0.9946
+HRGMv2_2580_CGC15,"GH65,LacI,2.A.1.3.30",3,2,no substrate beat chance,alpha-glucan,0.7648
+KY106_bin.38_sub_CGC4,"GH95,HTH_AraC|HTH_AraC,8.A.59.2.1,3.A.1.1.18,3.A.1.1.18,3.A.1.1.25,GH29,2.A.115.1.1,null,null,2.A.22.5.3",11,11,no substrate beat chance,xylan,0.4539
+AG404_bin.37_sub_CGC39,"2.A.115.1.2,null,null,GH2,null,HTH_AraC|HTH_AraC,1.B.14.6.1",7,7,call beats chance,host glycan,1.0
+A152.bin_3_CGC2,"1.B.14.6.1,1.B.14.6.1,null,1.B.14.6.1,null,8.A.46.1.4,8.A.46.1.4,1.B.14.6.1,1.B.14.6.1,1.B.14.6.1,null,null,CBM93|GH33,GH20,null,CE20,GH2,CBM32|GH20,null,GH20,GH92,GH2,1.B.14.6.1",23,19,call beats chance,host glycan,0.9846
+CGMR013258_CGC9,"3.D.1.6.4,1.B.52.2.1,GH13_36,3.A.1.1.27",4,3,call beats chance,alpha-glucan,0.9812
+HRGMv2_2739_CGC6,"GH77,LacI,3.A.1.1.45,3.A.1.1.45,3.A.1.1.45,3.A.3.5.15",6,6,call beats chance,alpha-glucan,0.9639
+Rep_3524_CGC12,"GH38,null,2.A.2.3.2,GH4",4,3,no substrate beat chance,chitin,0.3216
+CokerMO_2019_SRR8692215_bin.33_CGC27,"GH92,GH18,null,null,8.A.46.2.2,1.B.14.6.13,null,GH92,FecR,GerE,1.A.23.1.4",11,7,call beats chance,host glycan,0.9993
+MGYG000003525_CGC21,"1.B.14.6.1,null,GH43_3,null,GH27|GH5_13,2.A.66.1.4",6,4,no substrate beat chance,beta-glucan,0.5161
+Rep_224_CGC9,"1.B.14.6.1,null,1.B.14.6.1,null,null,GH43_4,GH43_5",7,4,no substrate beat chance,beta-glucan,0.44
+HRGMv2_0159_CGC77,"GH97,8.A.46.2.2,1.B.14.6.13",3,3,call beats chance,host glycan,0.8911
+MGYG000001643_CGC42,"GT9,null,null,GH43_24,GH16_3,null,null,1.B.14.6.1",8,3,no substrate beat chance,beta-glucan,0.4764
+HRGMv2_4530_CGC11,"GH2,HTH_AraC|HTH_AraC,2.A.86.1.5",3,5,no substrate beat chance,host glycan,0.7989
+C94.bin_15_CGC20,"3.A.1.1.37,3.A.1.1.25,GH32,PfkB,GH91",5,5,call beats chance,fructan,0.992
+CGMR096282_CGC21,"GH77,LacI,GT35,2.A.51.1.6,2.A.51.1.6",5,3,call beats chance,alpha-glucan,1.0
+MurphyR_2019_SRR7351965_bin.10_CGC12,"4.A.3.2.6,HTH_11|Mga,4.A.3.2.8,null,4.A.3.2.5,4.A.3.2.8,GH1",7,7,call beats chance,beta-glucan,0.8825
+HRGMv2_0279_CGC38,"GH31_15,GH97,GH66,null,8.A.46.1.3,1.B.14.6.1,1.B.14.6.1,null,null,GT19",10,6,call beats chance,alpha-glucan,0.9193
+HRGMv2_2994_CGC14,"GH127,HTH_AraC|HTH_AraC,3.A.1.1.28,3.A.1.1.28,3.A.1.1.28,GH13_18,GH36",7,10,call beats chance,galactan,0.986
+CGMR092294_CGC6,"4.A.6.1.16,4.A.6.1.4,CE9,4.A.6.1.4,4.A.6.1.4,3.A.1.5.19",6,5,call beats chance,host glycan,0.9417
+HRGMv2_0380_CGC44,"CE12|CE8,HTH_AraC|HTH_AraC,GH105,1.B.14.6.1",4,8,no substrate beat chance,pectin,0.8865
+A112.bin_7_CGC17,"3.A.1.1.28,3.A.1.1.45,3.A.1.1.28,GH13_18,GH36,HTH_AraC,GH5_4,3.A.18.1.1",8,8,no substrate beat chance,galactan,0.5007
+A111.bin_5_CGC29,"GH92,GerE,FecR,GH92,null,null,1.B.14.6.13,8.A.46.2.2,null,null,GH18,null,GH92,null,GH130_2,GH92,2.A.21.9.2,null,null,3.A.1.128.6",20,11,call beats chance,host glycan,0.9848
+Rep_167_CGC42,"GH5_4,null,1.B.14.6.1,null,null,GH26",6,3,call beats chance,beta-glucan,0.9562
+Rep_234_CGC17,"GH57,GH43_10,null,null,1.B.14.6.1,GH28",6,4,no substrate beat chance,pectin,0.873

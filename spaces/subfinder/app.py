@@ -93,7 +93,7 @@ automatically from the header.</p>
 <tr><td>one extra locus at the top</td><td>A header row the tool did not recognise, so it was read as data. Name the column <code>sequence</code> or <code>sig_gene_seq</code>.</td></tr>
 <tr><td>your names replaced by locus_1, locus_2</td><td>No identifier column, or a name separated from the sequence by spaces instead of a tab.</td></tr>
 <tr><td>everything withheld</td><td>The labels are not ones the model knows. It expects CAZy families (<code>GH13</code>), TC numbers (<code>1.B.14.6.1</code>) and regulator families &mdash; not protein IDs, locus tags or gene names.</td></tr>
-<tr><td>transporters not counted as readable</td><td>TC numbers given at three levels (<code>1.B.14</code>). The model reads the full five-level identifier (<code>1.B.14.6.1</code>), as current dbCAN writes it; a three-level one is not a label it knows.</td></tr>
+<tr><td>transporters not counted as readable</td><td>TC numbers shortened to fewer than five levels. The model reads full five-level TC identifiers (<code>1.B.14.6.1</code>), as current dbCAN writes them.</td></tr>
 </table>
 
 <h4>4 &nbsp;Reading the answer</h4>
@@ -134,9 +134,9 @@ offline.</p>
 <h4>What it will not tell you</h4>
 <p>The test asks whether a substrate beats a coin toss, not whether the winner beats the
 runner-up. A locus split 0.52 against 0.48 is both clearly informative and entirely
-undecided &mdash; read both rows. And on uncurated loci, anything not from a characterised
-PUL, expect most to get no call: about one in twelve does in our unlabelled corpus. That is the tool declining to guess rather than
-failing.</p>
+undecided &mdash; read both rows. And expect some loci to get no call: on the 3,203 gene
+clusters of the independent test set, 26.9% did not beat chance. That is the tool declining to
+guess rather than failing.</p>
 
 </div>
 """
@@ -175,8 +175,8 @@ CHEATSHEET = """
          <span>CAZy families. A subfamily suffix is fine &mdash; <code>GH43_4</code> is read
          as <code>GH43</code> plus its subfamily index.</span></div>
     <div><code>1.B.14.6.1</code> <code>2.A.1.14.25</code>
-         <span>TC numbers for transporters, read at full depth. Give all five levels;
-         a three-level <code>1.B.14</code> is not recognised.</span></div>
+         <span>TC numbers for transporters, as full five-level identifiers, the way
+         current dbCAN writes them.</span></div>
     <div><code>SusC</code> <code>SusD</code> <code>AraC</code> <code>GntR</code>
          <span>Sus components and regulator families, by name.</span></div>
     <div><code>null</code>
@@ -314,8 +314,8 @@ with gr.Blocks(theme=THEME, css=CSS, head=SORT_JS, js=FORCE_LIGHT,
                             gr.DownloadButton("that CGC table as CSV",
                                               value=str(EX/"example_100_loci_from_cgc.csv"),
                                               size="sm", elem_classes="sf-dl")
-                            gr.DownloadButton("100 uncurated loci",
-                                              value=str(EX/"example_unsupervised_100.csv"),
+                            gr.DownloadButton("100 independent-test loci",
+                                              value=str(EX/"example_test_100.csv"),
                                               size="sm", elem_classes="sf-dl")
 
         with gr.Column(scale=2, elem_id="sf-dials"):

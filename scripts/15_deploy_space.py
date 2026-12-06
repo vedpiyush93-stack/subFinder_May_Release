@@ -113,8 +113,8 @@ def main() -> None:
         repo_id=args.repo, repo_type="space", folder_path=str(SPACE),
         allow_patterns=UPLOAD,
         ignore_patterns=["**/__pycache__/**", "*.pyc", ".DS_Store"],
-        # the previous bundle name; upload_folder never removes remote files by itself
-        delete_patterns=["final_model_v2.pkl"],
+        # files the Space no longer ships; upload_folder never removes remote files by itself
+        delete_patterns=["final_model_v2.pkl", "examples/example_unsupervised_100.csv"],
         commit_message=args.message)
     print(f"[15] uploaded to https://huggingface.co/spaces/{args.repo}")
 

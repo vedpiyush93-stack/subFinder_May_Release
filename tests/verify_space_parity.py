@@ -54,7 +54,7 @@ CASES = [
     ("single informative",  "GH20"),
     ("fucoidan call",       "GH141,null,null,GH29,GH29,null,null,GH168,null,null,null,GH29,"
                             "null,null,GH168,GH117,GerE,1.I.1.1.3,null,null,null,null,GH95"),
-    ("three-level TC only", "1.B.14,2.A.1,3.A.1,GH92,null"),
+    ("shortened TC only",   "1.B.14,2.A.1,3.A.1,GH92,null"),
 ]
 
 SHARED_MODULES = [
@@ -260,13 +260,14 @@ def test_no_null_in_signature_genes(space):
 def test_app_headline_numbers_match_the_paper():
     """The accuracy the website advertises has to be the accuracy the paper reports."""
     import re
-    numbers = ROOT / "paper" / "generated" / "numbers.tex"
-    if not numbers.exists():
-        pytest.skip("paper/generated/numbers.tex is not in this checkout")
-    m = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{(.*)\}", numbers.read_text()))
+    gen = ROOT / "artifacts" / "dec2026" / "generated"      # written by scripts/dec2026/paper_pipeline
+    m = {}
+    for f in ("numbers.tex", "numbers_test.tex"):
+        m.update(re.findall(r"\\newcommand\{\\(\w+)\}\{(.*)\}", (gen / f).read_text()))
     app = (SPACE / "app.py").read_text()
     wanted = {k: m[k].replace("{,}", ",")
-              for k in ("DepAcc", "DepStd", "NClasses", "NTrees", "NPuls", "HighConfAcc")}
+              for k in ("DepAcc", "DepStd", "NClasses", "NTrees", "NPuls", "HighConfAcc",
+                        "TestN", "TestBelowSigPct")}
     missing = {k: v for k, v in wanted.items() if v not in app}
     assert not missing, (
         f"the Space advertises numbers the paper does not support; missing {missing}")

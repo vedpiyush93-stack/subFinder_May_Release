@@ -45,7 +45,7 @@ BATCH_FILES = [
     ("example_100_loci.txt", "one locus per line", 100),
     ("example_100_loci_from_cgc.csv", "table with a header row", 100),
     ("example_100_loci_cgc_standard.out", "dbCAN CGC table", 100),
-    ("example_unsupervised_100.csv", "table with a header row", 100),
+    ("example_test_100.csv", "table with a header row", 100),
     ("TEMPLATE_upload_me.csv", "table with a header row", 7),
 ]
 
