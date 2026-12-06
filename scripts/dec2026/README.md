@@ -38,7 +38,8 @@ otherwise `.venv/bin/python`, otherwise `python3`.
 
 `p09_verify_numbers.py` is the guarantee. It does not reuse the code that wrote the numbers. It
 starts again from the data files, the 625 committed fold predictions, the 25 independent-test
-prediction sets and the refit model, and re-derives 66 values. It requires every one to equal the
+prediction sets and the refit model (in a fresh clone, its shipped copy `artifacts/final_model_v3.pkl`),
+and re-derives 66 values. It requires every one to equal the
 macro the pipeline wrote, the headline values to appear in the top-level `README.md`, and, where
 the LaTeX sources are present, every cited value to appear in the compiled manuscript (`--pdf`).
 Along the way it checks that:
@@ -51,6 +52,12 @@ Along the way it checks that:
 - the per-fold vote fractions normalise to the saved fold probabilities.
 
 `--full` also refits the deployment temperature from scratch.
+
+[`notebooks/dec2026_paper_artifacts.ipynb`](../../notebooks/dec2026_paper_artifacts.ipynb) goes through
+the same outputs section by section: the CV leaderboard, per-substrate performance, calibration,
+the trust guards, signature genes, literature agreement and the independent test. It recomputes
+both leaderboards and the per-substrate table from the raw predictions, shows every figure, and
+ends by running `p09`. It is committed with its outputs.
 
 ## 2. Retrain the 25 configurations
 

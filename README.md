@@ -156,7 +156,7 @@ zsh scripts/dec2026/paper_pipeline/run_all.sh    # 6 min on a fresh clone, about
 | `p04_benchmark.py` | 1 s | `leaderboard.csv` (25 configs), `per_fold_metrics.csv` (625 rows) |
 | `p05_calibrate.py` | 4 min | `calibration_report.csv`, the 25 per-fold temperatures, and the deployed model refit on all 1,069 loci |
 | `p06_oof_refit.py` | 20 s | per-fold vote counts, signature-gene ablation |
-| `p07_figures.py` | 50 s | 12 figures, `generated/numbers.tex` (181 values) and the tables |
+| `p07_figures.py` | 50 s | 12 figures, `generated/numbers.tex` (179 values) and the tables |
 | `p08_independent_test.py`, `p08b_test_siggenes.py` | 20 s | the independent-test leaderboard, figures and `numbers_test*.tex` |
 | `p09_verify_numbers.py` | 10 s | nothing: **must pass** |
 
@@ -177,6 +177,12 @@ The rendered figures and tables are committed in `artifacts/dec2026/Fig/` and
 regenerated every committed output byte-for-byte: all 16 figures, every `.tex` file, the
 leaderboards and the tables. `git status` afterwards was empty. Timings are from a 16-core Apple
 M4 Max, with scikit-learn 1.8.0, NumPy 2.0.2 and Matplotlib 3.10.9.
+
+To read the results rather than rebuild them, open
+[`notebooks/dec2026_paper_artifacts.ipynb`](notebooks/dec2026_paper_artifacts.ipynb). It is saved
+with its outputs. It recomputes both leaderboards from the raw fold and test predictions, shows
+every table and figure, and ends by running `p09`. It trains nothing and writes nothing, and runs
+in about 15 seconds.
 
 <details>
 <summary><b>Retraining, and the leakage audit</b></summary>
@@ -322,6 +328,8 @@ data/       Data_6_Dec/: 1,069 labelled PULs + 3,203 independent test CGCs (Dec 
 src/        library: preprocessing, embeddings, shallow, deep, calibration, ablation, inference
 scripts/    dec2026/: the December 2026 retraining and reproduction pipeline
             01 through 15: numbered drivers of the May 2026 release
+notebooks/  dec2026_paper_artifacts.ipynb: the December 2026 results, table by table
+            build_paper_artifacts.ipynb: the May 2026 release
 artifacts/  dec2026/: per-fold and independent-test predictions, leaderboards, calibration,
                       ablation, figures and generated tables of the December 2026 release
             final_model_v3.pkl (Dec 2026, deployed) · final_model_v2.pkl and the rest (May 2026)
@@ -368,7 +376,7 @@ The first release is unchanged in this repository:
 - the model `artifacts/final_model_v2.pkl`;
 - its training set `data/Train_data.csv` (1,030 loci, 12 substrates);
 - its per-fold predictions under `artifacts/`;
-- the numbered scripts.
+- the numbered scripts, and its notebook `notebooks/build_paper_artifacts.ipynb`.
 
 It reported a cross-validated accuracy of 0.9177 ± 0.0146 on that training set. To use it, pass
 `--model artifacts/final_model_v2.pkl`.

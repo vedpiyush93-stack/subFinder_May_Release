@@ -3,9 +3,11 @@
 
 This deliberately does not reuse the code that wrote the numbers (p04-p08b). It starts from:
   data/Data_6_Dec/*.tsv                                   the labelled train / test loci
-  artifacts/dec2026/predictions/<cfg>/r<s>_f<f>/probs_test.npz   650 held-out fold predictions
-  artifacts/dec2026/independent_test/<cfg>.npz           26 independent-test prediction sets
-  artifacts/dec2026/final_model.pkl                      the deployed bundle (pipeline + T)
+  artifacts/dec2026/predictions/<cfg>/r<s>_f<f>/probs_test.npz   625 held-out fold predictions
+  artifacts/dec2026/independent_test/<cfg>.npz           25 independent-test prediction sets
+  artifacts/dec2026/final_model.pkl                      the refit model (pipeline + T), written by
+                                                         p05; if absent, the shipped copy of the same
+                                                         model, artifacts/final_model_v3.pkl
   artifacts/dec2026/calibration_T_per_fold.csv           the 25 per-fold temperatures
 and checks each value against
   1. the macros the pipeline wrote   artifacts/dec2026/generated/numbers*.tex
@@ -13,7 +15,7 @@ and checks each value against
   3. the compiled manuscript         paper/main.pdf + supplement.pdf, if present (local only)
 Exits non-zero on any mismatch.
 
-    python3 scripts/dec2026/paper_pipeline/p09_verify_numbers.py          # ~1 min
+    python3 scripts/dec2026/paper_pipeline/p09_verify_numbers.py          # ~10 s
     python3 scripts/dec2026/paper_pipeline/p09_verify_numbers.py --full   # also refits T (~2 min)
 """
 from __future__ import annotations
@@ -75,7 +77,10 @@ for c in lb.index:
     assert abs(leaderboard_csv.loc[c, "mean_acc"] - lb["mean"][c]) < 1e-12, f"leaderboard.csv disagrees for {c}"
 
 # ---------------------------------------------------------------- deployed model, held-out CV
-b = joblib.load(A / "final_model.pkl")
+# p05 writes final_model.pkl (gitignored); a fresh clone has only the shipped copy of the same model
+BUNDLE = A / "final_model.pkl" if (A / "final_model.pkl").exists() else ROOT / "artifacts/final_model_v3.pkl"
+print(f"[p09] model: {BUNDLE.relative_to(ROOT)}")
+b = joblib.load(BUNDLE)
 assert b["config"] == DEP, f"bundle is {b['config']}, CV rank 1 is {DEP}"
 pipe, T = b["pipeline"], float(b["T"])
 Tf = pd.read_csv(A / "calibration_T_per_fold.csv").set_index(["seed", "fold"])["T"]
