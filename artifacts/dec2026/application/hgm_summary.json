@@ -1,0 +1,439 @@
+{
+ "generated": "2026-12-08",
+ "model": "cpu__ET500_log2 (final_model_v3.pkl)",
+ "T": 0.5638,
+ "vote_threshold": 281,
+ "detail_min": 0.05,
+ "recommended": {
+  "kg": 2,
+  "p": 0.05,
+  "prob": 0.7
+ },
+ "high": {
+  "p": 1e-05,
+  "prob": 0.9
+ },
+ "rule": {
+  "alpha": 0.05,
+  "strong_p": 1e-05,
+  "min_genes": 2,
+  "cut": 0.7,
+  "high_prob": 0.9,
+  "justify": {
+   "below_prob_cut": {
+    "cv": {
+     "acc": 0.6206896551724138,
+     "n": 29
+    },
+    "test": {
+     "acc": 0.8484848484848485,
+     "n": 33
+    }
+   }
+  },
+  "tiers": [
+   "high",
+   "medium",
+   "low",
+   "no call"
+  ],
+  "buckets": [
+   {
+    "id": 0,
+    "tier": 0,
+    "label": "p < 10⁻⁵, probability ≥ 0.9",
+    "cv": {
+     "acc": 0.9832869080779945,
+     "n": 3231
+    },
+    "test": {
+     "acc": 0.9836584080126516,
+     "n": 1897
+    }
+   },
+   {
+    "id": 1,
+    "tier": 1,
+    "label": "p < 10⁻⁵, probability 0.7–0.9",
+    "cv": {
+     "acc": 0.8598901098901099,
+     "n": 364
+    },
+    "test": {
+     "acc": 0.9625,
+     "n": 240
+    }
+   },
+   {
+    "id": 2,
+    "tier": 1,
+    "label": "p 10⁻⁵–0.05, probability ≥ 0.9",
+    "cv": {
+     "acc": 0.9405940594059405,
+     "n": 101
+    },
+    "test": {
+     "acc": 0.8571428571428571,
+     "n": 56
+    }
+   },
+   {
+    "id": 3,
+    "tier": 1,
+    "label": "p 10⁻⁵–0.05, probability 0.7–0.9",
+    "cv": {
+     "acc": 0.8289473684210527,
+     "n": 152
+    },
+    "test": {
+     "acc": 0.8921568627450981,
+     "n": 102
+    }
+   },
+   {
+    "id": 4,
+    "tier": 2,
+    "label": "p ≥ 0.05, probability ≥ 0.7",
+    "cv": {
+     "acc": 0.7867132867132867,
+     "n": 572
+    },
+    "test": {
+     "acc": 0.8148148148148148,
+     "n": 351
+    }
+   },
+   {
+    "id": 5,
+    "tier": 2,
+    "label": "probability 0.5–0.7",
+    "cv": {
+     "acc": 0.6052631578947368,
+     "n": 532
+    },
+    "test": {
+     "acc": 0.6555555555555556,
+     "n": 360
+    }
+   },
+   {
+    "id": 6,
+    "tier": 2,
+    "label": "probability below 0.5",
+    "cv": {
+     "acc": 0.3701657458563536,
+     "n": 362
+    },
+    "test": {
+     "acc": 0.38095238095238093,
+     "n": 168
+    }
+   },
+   {
+    "id": 7,
+    "tier": 3,
+    "label": "fewer than 2 known genes",
+    "cv": {
+     "acc": 0.5483870967741935,
+     "n": 31
+    },
+    "test": {
+     "acc": 0.6896551724137931,
+     "n": 29
+    }
+   }
+  ],
+  "tier_stats": {
+   "high": {
+    "cv": {
+     "acc": 0.9832869080779945,
+     "n": 3231,
+     "share": 0.6044901777362021,
+     "sd": 0.0033908111484637236
+    },
+    "test": {
+     "acc": 0.9836584080126516,
+     "n": 1897,
+     "share": 0.5922572588198564
+    }
+   },
+   "medium": {
+    "cv": {
+     "acc": 0.8654781199351702,
+     "n": 617,
+     "share": 0.11543498596819457,
+     "sd": 0.015096220683505274
+    },
+    "test": {
+     "acc": 0.9296482412060302,
+     "n": 398,
+     "share": 0.12425850764907899
+    }
+   },
+   "low": {
+    "cv": {
+     "acc": 0.6180081855388813,
+     "n": 1466,
+     "share": 0.27427502338634235,
+     "sd": 0.011058756498545637
+    },
+    "test": {
+     "acc": 0.6666666666666666,
+     "n": 879,
+     "share": 0.274430221667187
+    }
+   },
+   "no call": {
+    "cv": {
+     "acc": 0.5483870967741935,
+     "n": 31,
+     "share": 0.005799812909260992,
+     "sd": 0.09413648604305955
+    },
+    "test": {
+     "acc": 0.6896551724137931,
+     "n": 29,
+     "share": 0.009054011863877614
+    }
+   },
+   "trusted": {
+    "cv": {
+     "acc": 0.9643970893970893,
+     "n": 3848,
+     "share": 0.7199251637043966,
+     "sd": 0.003689197903446367
+    },
+    "test": {
+     "acc": 0.9742919389978214,
+     "n": 2295,
+     "share": 0.7165157664689353
+    }
+   }
+  },
+  "n_cv_predictions": 5345,
+  "n_cv_repeats": 5,
+  "n_cv_loci": 1069,
+  "n_test": 3203,
+  "cv_accuracy": 0.866978484565014,
+  "test_accuracy": 0.8872931626600062
+ },
+ "summary": {
+  "full": {
+   "n": 117185,
+   "distinct": 84354,
+   "labelled": 15193,
+   "high": 10400,
+   "too_few_known": 44493,
+   "by_substrate": {
+    "alginate": [
+     12,
+     2
+    ],
+    "alpha-glucan": [
+     3587,
+     1272
+    ],
+    "alpha-mannan": [
+     0,
+     0
+    ],
+    "arabinogalactan": [
+     34,
+     26
+    ],
+    "beta-glucan": [
+     1342,
+     862
+    ],
+    "beta-mannan": [
+     107,
+     79
+    ],
+    "chitin": [
+     40,
+     14
+    ],
+    "fructan": [
+     982,
+     135
+    ],
+    "fucoidan": [
+     0,
+     9
+    ],
+    "galactan": [
+     710,
+     545
+    ],
+    "host glycan": [
+     2524,
+     1066
+    ],
+    "pectin": [
+     828,
+     569
+    ],
+    "xylan": [
+     234,
+     214
+    ]
+   },
+   "test_match": {
+    "n": 1484,
+    "agree": 0.9413746630727763,
+    "n_labelled": 868,
+    "agree_labelled": 0.978110599078341
+   }
+  },
+  "filtered": {
+   "n": 85220,
+   "distinct": 64142,
+   "labelled": 15076,
+   "high": 10327,
+   "too_few_known": 25623,
+   "by_substrate": {
+    "alginate": [
+     12,
+     2
+    ],
+    "alpha-glucan": [
+     3536,
+     1260
+    ],
+    "alpha-mannan": [
+     0,
+     0
+    ],
+    "arabinogalactan": [
+     34,
+     26
+    ],
+    "beta-glucan": [
+     1326,
+     851
+    ],
+    "beta-mannan": [
+     107,
+     79
+    ],
+    "chitin": [
+     40,
+     14
+    ],
+    "fructan": [
+     979,
+     133
+    ],
+    "fucoidan": [
+     0,
+     9
+    ],
+    "galactan": [
+     709,
+     543
+    ],
+    "host glycan": [
+     2522,
+     1050
+    ],
+    "pectin": [
+     828,
+     568
+    ],
+    "xylan": [
+     234,
+     214
+    ]
+   },
+   "test_match": {
+    "n": 1477,
+    "agree": 0.9417738659444821,
+    "n_labelled": 862,
+    "agree_labelled": 0.9791183294663574
+   }
+  },
+  "removed": {
+   "n": 31965,
+   "distinct": 20212,
+   "labelled": 117,
+   "high": 73,
+   "too_few_known": 18870,
+   "by_substrate": {
+    "alginate": [
+     0,
+     0
+    ],
+    "alpha-glucan": [
+     51,
+     12
+    ],
+    "alpha-mannan": [
+     0,
+     0
+    ],
+    "arabinogalactan": [
+     0,
+     0
+    ],
+    "beta-glucan": [
+     16,
+     11
+    ],
+    "beta-mannan": [
+     0,
+     0
+    ],
+    "chitin": [
+     0,
+     0
+    ],
+    "fructan": [
+     3,
+     2
+    ],
+    "fucoidan": [
+     0,
+     0
+    ],
+    "galactan": [
+     1,
+     2
+    ],
+    "host glycan": [
+     2,
+     16
+    ],
+    "pectin": [
+     0,
+     1
+    ],
+    "xylan": [
+     0,
+     0
+    ]
+   },
+   "test_match": {
+    "n": 7,
+    "agree": 0.8571428571428571,
+    "n_labelled": 6,
+    "agree_labelled": 0.8333333333333334
+   }
+  }
+ },
+ "dbcan_hgm": {
+  "cgcs": 121883,
+  "in_families": 58579,
+  "with_substrate": 4640,
+  "genomes": 6031,
+  "url": "https://pro.unl.edu/dbCAN_HGM",
+  "doi": "10.1093/nar/gkaf1185",
+  "cite": "Yan Y, et al. dbCAN-HGM: CAZyme gene clusters in gut microbiomes of diverse human populations. Nucleic Acids Res. 2026;54(D1):D555–D563."
+ },
+ "repo": "https://github.com/vedpiyush93-stack/subFinder_May_Release",
+ "space": "https://huggingface.co/spaces/vpcfc/subfinder",
+ "files": {
+  "full": "application_117185CGCs_unlabeled.tsv",
+  "filtered": "application_85220CGCs_unlabeled_noGTonly.tsv"
+ },
+ "n_genomes": 6018
+}

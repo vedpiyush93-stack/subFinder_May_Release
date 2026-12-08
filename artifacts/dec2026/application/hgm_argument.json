@@ -1,0 +1,337 @@
+{
+ "distance": {
+  "columns": {
+   "cv": "Training PULs (held out in CV)",
+   "test": "Independent test",
+   "hgm_filtered": "HGM filtered",
+   "hgm_full": "HGM full"
+  },
+  "rows": [
+   {
+    "label": "CGCs",
+    "kind": "int",
+    "values": {
+     "cv": 1069,
+     "test": 3203,
+     "hgm_filtered": 85220,
+     "hgm_full": 117185
+    }
+   },
+   {
+    "label": "Median genes per CGC",
+    "kind": "int",
+    "values": {
+     "cv": 9.0,
+     "test": 7.0,
+     "hgm_filtered": 5.0,
+     "hgm_full": 5.0
+    }
+   },
+   {
+    "label": "Annotated genes the model has seen",
+    "kind": "pct",
+    "values": {
+     "cv": 0.9736167002012073,
+     "test": 0.8872289656603383,
+     "hgm_filtered": 0.6382711551539881,
+     "hgm_full": 0.5800754496249731
+    }
+   },
+   {
+    "label": "Transporter annotations seen in training",
+    "kind": "pct",
+    "values": {
+     "cv": 0.9297318611987382,
+     "test": 0.7580625966916578,
+     "hgm_filtered": 0.400390625,
+     "hgm_full": 0.3344227287815996
+    }
+   },
+   {
+    "label": "CGCs with fewer than 2 known genes",
+    "kind": "pct",
+    "values": {
+     "cv": 0.005799812909260992,
+     "test": 0.009054011863877614,
+     "hgm_filtered": 0.3006688570758038,
+     "hgm_full": 0.37968169987626404
+    }
+   },
+   {
+    "label": "CGCs with no GH, PL or CE",
+    "kind": "pct",
+    "values": {
+     "cv": 0.005612722170252572,
+     "test": 0.007805182641273806,
+     "hgm_filtered": 0.03284440272236564,
+     "hgm_full": 0.29665912872807954
+    }
+   },
+   {
+    "label": "Median similarity to the closest training PUL",
+    "kind": "dec",
+    "values": {
+     "cv": 0.6666666865348816,
+     "test": 0.5555555820465088,
+     "hgm_filtered": 0.25,
+     "hgm_full": 0.25
+    }
+   },
+   {
+    "label": "CGCs with a close training PUL (similarity ≥ 0.5)",
+    "kind": "pct",
+    "values": {
+     "cv": 0.7395696913002806,
+     "test": 0.7224477052763034,
+     "hgm_filtered": 0.10226472659000235,
+     "hgm_full": 0.08507061483978325
+    }
+   }
+  ]
+ },
+ "cutoffs": [
+  {
+   "rule": "2+ known genes, p < 0.05, probability ≥ 0.7",
+   "role": "recommended",
+   "cv_labelled": 0.7199251637043966,
+   "cv_labelled_sd": 0.005938473432405569,
+   "cv_right": 0.9643970893970893,
+   "cv_right_sd": 0.003689197903446367,
+   "cv_unlabelled_right": 0.6165664662658651,
+   "test_labelled": 0.7165157664689353,
+   "test_right": 0.9742919389978214,
+   "test_unlabelled_right": 0.6674008810572687,
+   "hgm_filtered": 15076,
+   "hgm_filtered_share": 0.176906829382774,
+   "hgm_full": 15193,
+   "hgm_full_share": 0.1296496991935828
+  },
+  {
+   "rule": "within it: p < 10⁻⁵, probability ≥ 0.9",
+   "role": "high",
+   "cv_labelled": 0.6044901777362021,
+   "cv_labelled_sd": 0.0069185639240787866,
+   "cv_right": 0.9832869080779945,
+   "cv_right_sd": 0.0033908111484637236,
+   "cv_unlabelled_right": 0.6892147587511825,
+   "test_labelled": 0.5922572588198564,
+   "test_right": 0.9836584080126516,
+   "test_unlabelled_right": 0.7473200612557427,
+   "hgm_filtered": 10327,
+   "hgm_filtered_share": 0.12118047406712039,
+   "hgm_full": 10400,
+   "hgm_full_share": 0.08874855996927934
+  },
+  {
+   "rule": "2+ known genes, p < 0.05, no probability cut",
+   "role": "alternative",
+   "cv_labelled": 0.7268475210477081,
+   "cv_labelled_sd": 0.006240254473398665,
+   "cv_right": 0.9613899613899614,
+   "cv_right_sd": 0.0027123486739352018,
+   "cv_unlabelled_right": 0.6157534246575342,
+   "test_labelled": 0.7280674367780207,
+   "test_right": 0.9716981132075472,
+   "test_unlabelled_right": 0.661308840413318,
+   "hgm_filtered": 15513,
+   "hgm_filtered_share": 0.18203473363060316,
+   "hgm_full": 15630,
+   "hgm_full_share": 0.13337884541536887
+  },
+  {
+   "rule": "2+ known genes, probability ≥ 0.7, no p-value",
+   "role": "alternative",
+   "cv_labelled": 0.8269410664172123,
+   "cv_labelled_sd": 0.006205097830412351,
+   "cv_right": 0.9414027149321267,
+   "cv_right_sd": 0.004313250952669683,
+   "cv_unlabelled_right": 0.5113513513513513,
+   "test_labelled": 0.8261005307524196,
+   "test_right": 0.9531368102796675,
+   "test_unlabelled_right": 0.5745062836624776,
+   "hgm_filtered": 28042,
+   "hgm_filtered_share": 0.3290542126261441,
+   "hgm_full": 35461,
+   "hgm_full_share": 0.3026069889490976
+  },
+  {
+   "rule": "2+ known genes, p < 0.10, probability ≥ 0.7",
+   "role": "alternative",
+   "cv_labelled": 0.7247895229186155,
+   "cv_labelled_sd": 0.00534929034817432,
+   "cv_right": 0.9628291171915333,
+   "cv_right_sd": 0.0032981283067408736,
+   "cv_unlabelled_right": 0.6145479265805575,
+   "test_labelled": 0.7249453637215111,
+   "test_right": 0.9732988802756245,
+   "test_unlabelled_right": 0.6606129398410897,
+   "hgm_filtered": 15349,
+   "hgm_filtered_share": 0.1801103027458343,
+   "hgm_full": 15468,
+   "hgm_full_share": 0.1319964159235397
+  }
+ ],
+ "why": {
+  "sig_prob_06_07": {
+   "cv": 0.6206896551724138,
+   "cv_n": 29,
+   "test": 0.8484848484848485,
+   "test_n": 33,
+   "hgm_filtered_n": 331
+  },
+  "not_sig_prob_07": {
+   "cv": 0.7867132867132867,
+   "test": 0.8148148148148148
+  },
+  "under_2_known": {
+   "cv": 0.5483870967741935,
+   "cv_n": 31,
+   "test": 0.6896551724137931,
+   "test_n": 29
+  }
+ },
+ "by_similarity": [
+  {
+   "band": "below 0.25",
+   "lo": 0,
+   "hi": 0.25,
+   "cv": {
+    "share": 0.02301216089803555,
+    "labelled": 0.21138211382113822,
+    "n_labelled": 26,
+    "right": 0.9230769230769231,
+    "n": 123
+   },
+   "test": {
+    "share": 0.007180768029971901,
+    "labelled": 0.08695652173913043,
+    "n_labelled": 2,
+    "right": 1.0,
+    "n": 23
+   },
+   "hgm_filtered": {
+    "share": 0.4271297817413753,
+    "labelled": 0.05032967032967033,
+    "n_labelled": 1832,
+    "right": null,
+    "n": 36400
+   },
+   "hgm_full": {
+    "share": 0.4927678457140419,
+    "labelled": 0.03259156636938263,
+    "n_labelled": 1882,
+    "right": null,
+    "n": 57745
+   }
+  },
+  {
+   "band": "0.25–0.5",
+   "lo": 0.25,
+   "hi": 0.5,
+   "cv": {
+    "share": 0.23741814780168383,
+    "labelled": 0.35697399527186763,
+    "n_labelled": 453,
+    "right": 0.8984547461368654,
+    "n": 1269
+   },
+   "test": {
+    "share": 0.2703715266937246,
+    "labelled": 0.5011547344110855,
+    "n_labelled": 434,
+    "right": 0.9792626728110599,
+    "n": 866
+   },
+   "hgm_filtered": {
+    "share": 0.47060549166862237,
+    "labelled": 0.20957486597681088,
+    "n_labelled": 8405,
+    "right": null,
+    "n": 40105
+   },
+   "hgm_full": {
+    "share": 0.42216153944617485,
+    "labelled": 0.17078692567362697,
+    "n_labelled": 8449,
+    "right": null,
+    "n": 49471
+   }
+  },
+  {
+   "band": "0.5–0.75",
+   "lo": 0.5,
+   "hi": 0.75,
+   "cv": {
+    "share": 0.32628624883068286,
+    "labelled": 0.7047018348623854,
+    "n_labelled": 1229,
+    "right": 0.9633848657445078,
+    "n": 1744
+   },
+   "test": {
+    "share": 0.5410552606931002,
+    "labelled": 0.7686093479515291,
+    "n_labelled": 1332,
+    "right": 0.975975975975976,
+    "n": 1733
+   },
+   "hgm_filtered": {
+    "share": 0.08878197606195729,
+    "labelled": 0.5042294475284166,
+    "n_labelled": 3815,
+    "right": null,
+    "n": 7566
+   },
+   "hgm_full": {
+    "share": 0.07526560566625422,
+    "labelled": 0.43514739229024946,
+    "n_labelled": 3838,
+    "right": null,
+    "n": 8820
+   }
+  },
+  {
+   "band": "0.75 or more",
+   "lo": 0.75,
+   "hi": 1.01,
+   "cv": {
+    "share": 0.41328344246959775,
+    "labelled": 0.9687641466727026,
+    "n_labelled": 2140,
+    "right": 0.9794392523364486,
+    "n": 2209
+   },
+   "test": {
+    "share": 0.18139244458320325,
+    "labelled": 0.9070567986230637,
+    "n_labelled": 527,
+    "right": 0.9658444022770398,
+    "n": 581
+   },
+   "hgm_filtered": {
+    "share": 0.013482750528045059,
+    "labelled": 0.8912097476066144,
+    "n_labelled": 1024,
+    "right": null,
+    "n": 1149
+   },
+   "hgm_full": {
+    "share": 0.009805009173529035,
+    "labelled": 0.8912097476066144,
+    "n_labelled": 1024,
+    "right": null,
+    "n": 1149
+   }
+  }
+ ],
+ "literature": {
+  "cv": 0.7804054054054054,
+  "test": 0.9032679738562092,
+  "hgm_filtered": 0.9265057044308835,
+  "hgm_full": 0.9197656815638781,
+  "cv_right_with": 0.9633699633699634,
+  "cv_right_without": 0.9680473372781065,
+  "test_right_with": 0.975397973950796,
+  "test_right_without": 0.963963963963964
+ }
+}

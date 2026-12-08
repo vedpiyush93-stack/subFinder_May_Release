@@ -140,3 +140,11 @@ artifacts/dec2026/final_model.pkl
 data/Data_6_Dec/*.pdf
 artifacts/dec2026/feat_cache/
 artifacts/dec2026/results/cache/
+
+# collaborator email printouts
+data/HGM/*.pdf
+# HGM page build cache (build_hgm_browser.py --page-only)
+artifacts/dec2026/application/.page_cache.json
+
+# built HGM site: served from the gh-pages branch (scripts/dec2026/application/publish_pages.sh)
+site/

@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>subFinder · dbCAN-HGM substrate predictions</title>
+<meta name="description" content="subFinder substrate predictions for the CAZyme gene clusters in dbCAN-HGM that have none: the cutoff that picks the predictions to trust, its record on clusters with known answers, and every cluster to browse.">
+<style>
+:root {
+  color-scheme: light;
+  --page: #f6f7f9; --surface: #ffffff; --ink: #141518; --ink2: #5d6168; --ink3: #979ca3;
+  --grid: #eceef1; --axis: #d3d7dc; --border: rgba(15,20,30,.08); --hover: rgba(15,20,30,.035);
+  --shadow: 0 1px 2px rgba(16,24,40,.04), 0 14px 34px -14px rgba(16,24,40,.12);
+  --accent: #1b64be; --sel: #edf4fd; --on-grad: #ffffff;
+  --s1: #257de0; --s2: #f47230; --off: #e4e7eb;
+  --c-caz: #00b894; --c-tc: #f47230; --c-oth: #6a4ce2; --yes: #0a8a1f; --x: #d24b2a;
+  --grad: linear-gradient(100deg, #1b64be 0%, #2b8bd8 48%, #00a888 100%);
+  --g1: rgba(37,125,224,.17); --g2: rgba(0,184,148,.13); --g3: rgba(244,114,48,.08);
+  --nav: rgba(246,247,249,.8);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0c0d10; --surface: #16181c; --ink: #eef0f3; --ink2: #a3a8b0; --ink3: #6f757d;
+    --grid: #25282e; --axis: #3b4048; --border: rgba(255,255,255,.08); --hover: rgba(255,255,255,.045); --shadow: none;
+    --accent: #6aabf1; --sel: #172231; --on-grad: #0c0d10;
+    --s1: #338ced; --s2: #e76624; --off: #2a2e35;
+    --c-caz: #00a888; --c-tc: #e76624; --c-oth: #9887ef; --yes: #53c556; --x: #ef7a5a;
+    --grad: linear-gradient(100deg, #6aabf1 0%, #4db4ea 48%, #2fd1a8 100%);
+    --g1: rgba(51,140,237,.2); --g2: rgba(0,168,136,.14); --g3: rgba(231,102,36,.09);
+    --nav: rgba(12,13,16,.74);
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 76px; }
+html, body { margin: 0; background: var(--page); color: var(--ink); font: 14.5px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+p { margin: 0; }
+a { color: var(--accent); text-underline-offset: 2px; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+[hidden] { display: none !important; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; }
+.muted { color: var(--ink2); }
+.tab { font-variant-numeric: tabular-nums; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.wrapx { max-width: 1160px; margin: 0 auto; padding: 0 28px; }
+.wrapx.wide, body.wide .nav .wrapx { max-width: 1360px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; box-shadow: var(--shadow); }
+
+/* ---------------------------------------------------------------- nav */
+.nav { position: sticky; top: 0; z-index: 20; background: var(--nav); backdrop-filter: saturate(1.6) blur(14px); -webkit-backdrop-filter: saturate(1.6) blur(14px); border-bottom: 1px solid var(--border); }
+.nav .wrapx { display: flex; align-items: center; gap: 16px; height: 60px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.brand .logo { width: 22px; height: 22px; border-radius: 7px; background: var(--grad); box-shadow: inset 0 0 0 1px rgba(255,255,255,.25); }
+.brand .x { color: var(--ink3); font-weight: 500; }
+.tabs { position: relative; margin-left: auto; display: flex; padding: 4px; border-radius: 12px; background: var(--hover); border: 1px solid var(--border); }
+.tabs button { position: relative; z-index: 1; border: 0; background: none; padding: 7px 16px; border-radius: 9px; cursor: pointer; font-weight: 600; font-size: 13.5px; color: var(--ink2); white-space: nowrap; transition: color .2s; }
+.tabs button[aria-selected="true"] { color: var(--ink); }
+.tabs .ink { position: absolute; top: 4px; bottom: 4px; left: 0; border-radius: 9px; background: var(--surface); box-shadow: 0 1px 3px rgba(0,0,0,.08); transition: transform .32s cubic-bezier(.2,.8,.2,1), width .32s cubic-bezier(.2,.8,.2,1); }
+
+/* ---------------------------------------------------------------- hero */
+.hero { position: relative; padding: 76px 0 30px; overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: -30% -10% auto; height: 640px; z-index: -1; pointer-events: none;
+  background: radial-gradient(46% 52% at 18% 30%, var(--g1), transparent 70%), radial-gradient(40% 46% at 82% 18%, var(--g2), transparent 70%), radial-gradient(36% 40% at 60% 70%, var(--g3), transparent 70%);
+  filter: blur(8px); animation: drift 22s ease-in-out infinite alternate; }
+@keyframes drift { from { transform: translate3d(-2%, -1%, 0) scale(1); } to { transform: translate3d(2%, 2%, 0) scale(1.06); } }
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--accent); }
+.hero h1 { margin: 14px 0 0; font-weight: 760; letter-spacing: -0.03em; line-height: 1.02; }
+.hero .big { display: block; font-size: clamp(64px, 11vw, 124px); letter-spacing: -0.055em; font-variant-numeric: tabular-nums;
+  background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: 6px; }
+.hero .h1t { display: block; font-size: clamp(26px, 3.6vw, 40px); }
+.hero .bigsub { color: var(--ink3); font-size: 13.5px; margin-top: 10px; }
+.hero .lede { color: var(--ink2); font-size: 17px; max-width: 700px; margin-top: 20px; line-height: 1.6; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 36px; }
+.stat { padding: 22px 24px; }
+.stat .v { font-size: 40px; font-weight: 760; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+.stat .k { font-weight: 650; margin-top: 10px; }
+.stat .d { color: var(--ink2); font-size: 13px; margin-top: 4px; }
+.cta { display: inline-flex; align-items: center; gap: 8px; margin-top: 28px; padding: 11px 20px; border-radius: 12px; background: var(--ink); color: var(--page); font-weight: 650; text-decoration: none; transition: transform .15s; }
+.cta:hover { transform: translateY(-1px); }
+
+/* ---------------------------------------------------------------- sections */
+.sec { padding: 64px 0 0; }
+.sec-h { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; margin-bottom: 24px; }
+.sec-h .num { font-size: 13px; font-weight: 750; color: var(--accent); letter-spacing: .06em; padding-top: 9px; }
+.sec-h h2 { font-size: clamp(24px, 3vw, 31px); font-weight: 740; letter-spacing: -0.025em; line-height: 1.15; margin: 0; }
+.sec-h p { grid-column: 2; color: var(--ink2); font-size: 15.5px; max-width: 720px; }
+.take { grid-column: 2; color: var(--ink2); font-size: 14px; max-width: 820px; margin: 18px 0 0; padding-left: 14px; border-left: 3px solid var(--axis); }
+.take b { color: var(--ink); font-weight: 650; }
+.take .tl { display: block; } .take .tl + .tl { margin-top: 6px; }
+
+.steps { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.steps li { position: relative; padding: 20px 22px; }
+.steps li:not(:last-child)::after { content: "→"; position: absolute; right: -14px; top: 50%; translate: 0 -50%; z-index: 1; width: 24px; height: 24px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--page); color: var(--ink3); font-size: 13px; border: 1px solid var(--border); }
+.steps .n { width: 30px; height: 30px; border-radius: 50%; background: var(--grad); color: var(--on-grad); display: grid; place-items: center; font-weight: 750; font-size: 13px; }
+.steps .k { font-size: 21px; font-weight: 740; margin-top: 14px; letter-spacing: -0.02em; }
+.steps .d { color: var(--ink2); font-size: 13.5px; margin-top: 3px; }
+
+.cmp { padding: 10px 22px 8px; overflow-x: auto; }
+table.cut { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14px; min-width: 720px; }
+.cut th { font-size: 12px; font-weight: 600; color: var(--ink2); text-align: left; padding: 10px 12px 6px; white-space: nowrap; }
+.cut thead tr:first-child th { color: var(--ink); font-size: 13px; padding-top: 14px; }
+.cut thead tr:last-child th { border-bottom: 1px solid var(--grid); padding-top: 0; font-weight: 500; }
+.cut th.grp { border-bottom: 0; }
+.cut td { padding: 15px 12px; border-bottom: 1px solid var(--grid); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.cut tbody tr:last-child td { border-bottom: 0; }
+.cut td.nm { white-space: normal; min-width: 210px; }
+.cut td.nm b { font-weight: 680; }
+.cut td.nm span { display: block; color: var(--ink2); font-size: 12.5px; }
+.cut td.r { font-weight: 720; font-size: 15px; }
+.cut td.h { font-weight: 650; }
+.cut tr.rec td { background: var(--sel); }
+.cut tr.rec td:first-child { border-radius: 14px 0 0 14px; box-shadow: inset 3px 0 0 var(--accent); }
+.cut tr.rec td:last-child { border-radius: 0 14px 14px 0; }
+.cut tr.rec td, .cut tr:has(+ tr.rec) td { border-bottom-color: transparent; }
+.cut td.nm .badge, .badge { display: inline-block; font-size: 10.5px; font-weight: 750; letter-spacing: .05em; text-transform: uppercase; color: var(--on-grad); background: var(--accent); border-radius: 99px; padding: 1px 8px; margin-left: 8px; vertical-align: 2px; }
+.cut th.sep, .cut td.sep { border-left: 1px solid var(--grid); }
+.meter { display: inline-block; width: 64px; height: 6px; border-radius: 99px; background: var(--off); vertical-align: middle; margin-right: 9px; overflow: hidden; }
+.meter i { display: block; height: 100%; border-radius: 99px; background: var(--s1); width: 0; transition: width 1s cubic-bezier(.2,.7,.2,1); }
+.in .meter i { width: var(--w); }
+
+/* section 2 */
+.vs { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 16px; align-items: center; }
+.dcard { padding: 24px 26px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 24px; align-items: center; }
+.dots { display: grid; grid-template-columns: repeat(10, 13px); gap: 5px; }
+.dots i { width: 13px; height: 13px; border-radius: 50%; background: var(--off); transition: background-color .35s ease; }
+.in .dots i.lit { background: var(--c); transition-delay: calc(var(--k) * 11ms); }
+.dcard .who { display: flex; align-items: center; gap: 8px; font-weight: 650; }
+.dcard .who i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
+.dcard .whosub { color: var(--ink3); font-size: 13px; margin: 1px 0 0 18px; }
+.dcard .v { font-size: 46px; font-weight: 770; letter-spacing: -0.045em; line-height: 1; margin-top: 14px; font-variant-numeric: tabular-nums; }
+.dcard .v small { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; color: var(--ink2); margin-left: 6px; }
+.dcard .f { color: var(--ink2); font-size: 13.5px; margin-top: 8px; }
+.same { font-size: 12px; font-weight: 650; color: var(--ink2); background: var(--surface); border: 1px solid var(--border); border-radius: 99px; padding: 6px 12px; white-space: nowrap; }
+.why { margin-top: 16px; padding: 24px 26px 18px; }
+.why h3 { margin: 0; font-size: 16px; font-weight: 680; letter-spacing: -0.01em; }
+.legend { display: flex; gap: 18px; font-size: 12.5px; color: var(--ink2); margin: 6px 0 16px; flex-wrap: wrap; }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.legend i { width: 10px; height: 10px; border-radius: 3px; background: var(--c); }
+.prow { display: grid; grid-template-columns: minmax(180px, 300px) minmax(0, 1fr); gap: 8px 22px; align-items: center; padding: 12px 0; border-top: 1px solid var(--grid); }
+.prow .lbl { font-size: 14px; font-weight: 550; }
+.pbars { display: grid; gap: 2px; }
+.pb { display: grid; grid-template-columns: minmax(0, 1fr) 52px; align-items: center; gap: 10px; }
+.pb .track { height: 12px; background: var(--grid); border-radius: 0 4px 4px 0; }
+.pb .track i { display: block; height: 100%; width: 0; background: var(--c); border-radius: 0 4px 4px 0; transition: width 1.05s cubic-bezier(.2,.7,.2,1); }
+.in .pb .track i { width: var(--w); }
+.pb span { font-size: 13px; font-variant-numeric: tabular-nums; font-weight: 650; text-align: right; }
+
+/* section 3 */
+.lits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.lcard { padding: 22px 24px; }
+.lcard .who { font-weight: 650; display: flex; align-items: center; gap: 8px; }
+.lcard .who i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
+.lcard .v { font-size: 40px; font-weight: 760; letter-spacing: -0.04em; line-height: 1; margin-top: 14px; font-variant-numeric: tabular-nums; }
+.lcard .bar { height: 8px; border-radius: 99px; background: var(--off); margin-top: 14px; overflow: hidden; }
+.lcard .bar i { display: block; height: 100%; border-radius: 99px; background: var(--c); width: 0; transition: width 1s cubic-bezier(.2,.7,.2,1); }
+.in .lcard .bar i { width: var(--w); }
+.lcard .d { color: var(--ink2); font-size: 13px; margin-top: 10px; }
+.sgs { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-bottom: 6px; }
+.sg { display: inline-flex; align-items: center; gap: 6px; }
+.sg .lt { font-size: 11.5px; font-weight: 650; color: var(--yes); }
+
+/* footer */
+footer { margin-top: 72px; padding: 30px 0 60px; border-top: 1px solid var(--border); font-size: 13px; color: var(--ink2); }
+footer .cols { display: grid; grid-template-columns: 1.3fr 1fr; gap: 28px; }
+footer h4 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .07em; color: var(--ink); }
+footer dl { margin: 0; display: grid; gap: 6px; }
+footer dt { display: inline; font-weight: 650; color: var(--ink); }
+footer dd { display: inline; margin: 0; }
+footer .links { display: grid; gap: 6px; }
+footer .fine { margin-top: 22px; color: var(--ink3); font-size: 12px; }
+
+/* ---------------------------------------------------------------- browse */
+.bhead { display: flex; align-items: flex-end; gap: 16px; flex-wrap: wrap; padding: 44px 0 20px; }
+.bhead h2 { margin: 0; font-size: 30px; font-weight: 750; letter-spacing: -0.03em; }
+.bhead p { color: var(--ink2); margin-top: 4px; }
+.bhead .spacer { flex: 1; }
+.btn { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--border); background: var(--surface); border-radius: 11px; padding: 8px 14px; cursor: pointer; font-size: 13.5px; font-weight: 600; box-shadow: var(--shadow); }
+.btn:hover { background: var(--hover); }
+.btn:disabled { opacity: .5; cursor: default; }
+.search { position: relative; }
+.search svg { position: absolute; left: 16px; top: 50%; translate: 0 -50%; color: var(--ink3); }
+.search input { width: 100%; font: inherit; font-size: 15.5px; color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 13px 16px 13px 46px; box-shadow: var(--shadow); }
+.search input:focus { outline: 2px solid var(--accent); outline-offset: 0; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: center; margin: 14px 0 12px; }
+.seg { display: inline-flex; background: var(--hover); border: 1px solid var(--border); border-radius: 11px; padding: 3px; }
+.seg button { border: 0; background: none; padding: 6px 12px; border-radius: 8px; cursor: pointer; color: var(--ink2); white-space: nowrap; font-size: 13px; font-weight: 550; }
+.seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); font-weight: 650; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.glabel { font-size: 12.5px; font-weight: 600; color: var(--ink2); margin-right: -4px; }
+.seg .n { color: var(--ink3); margin-left: 6px; font-variant-numeric: tabular-nums; font-weight: 500; }
+.chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 16px; }
+.chip { border: 1px solid var(--border); background: var(--surface); border-radius: 99px; padding: 5px 12px; cursor: pointer; font-size: 13px; font-weight: 550; white-space: nowrap; transition: background-color .15s, border-color .15s; }
+.chip:hover { border-color: var(--axis); }
+.chip .n { color: var(--ink3); margin-left: 6px; font-variant-numeric: tabular-nums; font-weight: 500; }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--page); }
+.chip[aria-pressed="true"] .n { color: inherit; opacity: .7; }
+.chip.zero { opacity: .45; }
+.bar2 { display: flex; align-items: center; gap: 10px; color: var(--ink2); font-size: 13px; margin: 0 4px 8px; }
+.tablecard { overflow-x: auto; }
+table.t { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+table.t th { text-align: left; font-weight: 600; color: var(--ink2); font-size: 12px; border-bottom: 1px solid var(--grid); padding: 0; white-space: nowrap; }
+table.t th button { border: 0; background: none; padding: 13px 12px; width: 100%; text-align: inherit; cursor: pointer; font-weight: 600; color: inherit; }
+table.t th button:hover { color: var(--ink); }
+table.t th > span { display: inline-block; padding: 13px 12px; }
+table.t th.r, table.t td.r { text-align: right; }
+table.t > tbody > tr > td { padding: 11px 12px; border-bottom: 1px solid var(--grid); white-space: nowrap; vertical-align: middle; }
+table.t > tbody > tr:last-child > td { border-bottom: 0; }
+tr.row { cursor: pointer; transition: background-color .12s; }
+tr.row:hover > td { background: var(--hover); }
+tr.row.open > td { background: var(--sel); border-bottom-color: transparent; }
+.caret { display: inline-block; color: var(--ink3); transition: transform .15s; width: 10px; font-size: 11px; }
+tr.row.open .caret { transform: rotate(90deg); color: var(--accent); }
+.gl { display: inline-block; max-width: 320px; overflow: hidden; text-overflow: ellipsis; vertical-align: bottom; }
+.g-k { color: var(--ink); } .g-n { color: var(--ink3); } .g-0 { color: var(--ink3); font-style: italic; opacity: .65; } .g-s { color: var(--ink3); }
+.pm { display: inline-block; width: 42px; height: 5px; border-radius: 99px; background: var(--off); vertical-align: middle; margin-right: 9px; overflow: hidden; }
+.pm i { display: block; height: 100%; border-radius: 99px; background: var(--ink3); }
+.pm i.y { background: var(--s1); }
+.st { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; font-weight: 600; }
+.st i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.st.y i { background: var(--s1); } .st.n { color: var(--ink2); font-weight: 500; } .st.n i { background: var(--axis); }
+.tag { font-size: 10.5px; color: var(--ink2); border: 1px solid var(--border); border-radius: 99px; padding: 0 7px; margin-left: 7px; font-weight: 600; }
+.empty { padding: 56px 20px; text-align: center; color: var(--ink2); }
+.spin { display: inline-block; width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--off); border-top-color: var(--accent); animation: spin .8s linear infinite; vertical-align: -3px; margin-right: 10px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.pager { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin-top: 14px; font-size: 13px; color: var(--ink2); }
+.pager input { font: inherit; width: 70px; color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 5px 8px; }
+
+tr.detail > td { padding: 0 !important; background: var(--sel); border-bottom: 1px solid var(--grid); }
+.dbox { position: sticky; left: 0; width: var(--wrapw, 100%); padding: 6px 26px 26px 36px; white-space: normal; }
+.dh { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; }
+.dh .s { font-size: 21px; font-weight: 740; letter-spacing: -0.02em; }
+.dh a { font-size: 12.5px; font-weight: 600; text-decoration: none; }
+.dh a:hover { text-decoration: underline; }
+.dg { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px; margin-top: 16px; }
+.dg h4 { font-size: 11.5px; margin: 0 0 9px; font-weight: 650; color: var(--ink2); text-transform: uppercase; letter-spacing: .06em; }
+.checks { list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 4px; font-size: 13.5px; }
+.checks li { display: grid; grid-template-columns: 22px 1fr; }
+.checks .y { color: var(--yes); font-weight: 800; } .checks .n { color: var(--x); font-weight: 800; }
+.genes { display: flex; flex-wrap: wrap; gap: 6px; }
+.gene { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; border-radius: 7px; padding: 2px 8px; color: var(--ink);
+  border: 1px solid color-mix(in srgb, var(--gc) 55%, transparent); background: color-mix(in srgb, var(--gc) 19%, var(--surface)); }
+.gene.caz { --gc: var(--c-caz); } .gene.tc { --gc: var(--c-tc); } .gene.oth { --gc: var(--c-oth); }
+.gene.n { color: var(--ink3); border-color: var(--grid); background: var(--hover); }
+.gene.z { color: var(--ink3); border-color: transparent; background: transparent; font-style: italic; }
+.gkey { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--ink2); margin-top: 10px; }
+.gkey span { display: inline-flex; align-items: center; gap: 6px; }
+.gkey i { width: 10px; height: 10px; border-radius: 3px; background: var(--gc); }
+.gkey i.n { background: var(--axis); }
+.small { font-size: 12px; color: var(--ink2); margin-top: 9px; }
+.near { margin-top: 18px; font-size: 13px; color: var(--ink2); }
+.near b { color: var(--ink); font-weight: 650; }
+.subs { width: 100%; border-collapse: collapse; font-size: 13px; }
+.subs td { padding: 4px 8px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+.subs td:first-child { padding-left: 0; }
+.subs tr.on td { font-weight: 700; }
+.sbar { height: 8px; border-radius: 0 4px 4px 0; min-width: 2px; background: var(--axis); }
+.sbar.y { background: var(--s1); }
+.link { background: none; border: 0; padding: 0; font: inherit; color: var(--accent); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+
+@media (max-width: 860px) {
+  .wrapx { padding: 0 18px; }
+  .stats, .steps, .lits { grid-template-columns: minmax(0, 1fr); }
+  .steps li:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -14px; translate: -50% 0; }
+  .vs { grid-template-columns: minmax(0, 1fr); }
+  .same { justify-self: center; }
+  .prow { grid-template-columns: minmax(0, 1fr); }
+  .dg, footer .cols { grid-template-columns: minmax(0, 1fr); }
+  .sec-h { grid-template-columns: minmax(0, 1fr); }
+  .sec-h p, .take { grid-column: 1; }
+  .hero { padding-top: 48px; }
+  .gl { max-width: 190px; }
+}
+@media (max-width: 700px) {
+  .cmp { padding: 6px 16px; }
+  table.cut { min-width: 0; }
+  .cut thead { display: none; }
+  .cut, .cut tbody { display: block; }
+  .cut tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 5px 12px; padding: 14px 0; border-bottom: 1px solid var(--grid); }
+  .cut tbody tr:last-child { border-bottom: 0; }
+  .cut td { display: block; padding: 0; border: 0 !important; background: none !important; box-shadow: none !important; border-radius: 0 !important; }
+  .cut td.nm { grid-column: 1 / -1; min-width: 0; margin-bottom: 6px; }
+  .cut td.h { grid-column: 1 / -1; }
+  .cut td.r { text-align: right; }
+  .cut td .meter { display: none; }
+  .cut td[data-l]::before { content: attr(data-l); display: inline-block; width: 122px; color: var(--ink2); font-size: 13px; font-weight: 500; }
+  .cut td[data-l]::after { content: " pass"; color: var(--ink2); font-size: 12.5px; font-weight: 400; }
+  .cut td.r::after { content: " right"; color: var(--ink2); font-size: 12.5px; font-weight: 400; }
+  .cut tr.rec { background: var(--sel); border-radius: 14px; padding: 14px 12px; margin: 0 -12px; box-shadow: inset 3px 0 0 var(--accent); }
+  .seg button { padding: 6px 8px; font-size: 12.5px; }
+}
+@media (max-width: 560px) {
+  .brand .full { display: none; }
+}
+@media (max-width: 420px) {
+  .dcard { grid-template-columns: minmax(0, 1fr); }
+  .tabs button { padding: 7px 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrapx">
+    <a class="brand" href="#overview"><span class="logo" aria-hidden="true"></span><span>subFinder<span class="full"> <span class="x">×</span> dbCAN-HGM</span></span></a>
+    <div class="tabs" role="tablist" aria-label="Sections">
+      <span class="ink" aria-hidden="true"></span>
+      <button role="tab" id="t-overview" aria-controls="overview" aria-selected="true" type="button">Overview</button>
+      <button role="tab" id="t-browse" aria-controls="browse" aria-selected="false" tabindex="-1" type="button">Browse clusters</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============================================================ OVERVIEW -->
+<div id="overview" role="tabpanel" aria-labelledby="t-overview">
+  <div class="wrapx">
+    <div class="hero">
+      <p class="eyebrow">Substrate predictions · human-gut CAZyme gene clusters</p>
+      <h1><span class="big" id="big"></span><span class="h1t">dbCAN-HGM predictions pass the cutoff</span></h1>
+      <p class="bigsub" id="bigsub"></p>
+      <p class="lede" id="lede"></p>
+      <div class="stats" id="stats"></div>
+      <a class="cta" href="#browse">Browse every cluster <span aria-hidden="true">→</span></a>
+    </div>
+
+    <section class="sec" aria-labelledby="h1s">
+      <div class="sec-h">
+        <span class="num">01</span>
+        <h2 id="h1s">Three checks, chosen on cross-validation</h2>
+        <p>A prediction passes the cutoff only when all three hold. Every candidate cutoff was scored on clusters with known answers.</p>
+      </div>
+      <ol class="steps" id="steps"></ol>
+      <div class="card cmp reveal"><table class="cut" id="cuts"></table></div>
+      <div class="sec-h" style="margin:0"><span></span><p class="take" id="take1"></p></div>
+    </section>
+
+    <section class="sec" aria-labelledby="h2s">
+      <div class="sec-h">
+        <span class="num">02</span>
+        <h2 id="h2s">Far fewer dbCAN-HGM predictions pass the same cutoff</h2>
+        <p id="intro2"></p>
+      </div>
+      <div class="vs reveal" id="vs"></div>
+      <div class="card why reveal">
+        <h3>Because the model recognises much less of each cluster</h3>
+        <div class="legend" id="legend"></div>
+        <div id="pairs"></div>
+      </div>
+      <div class="sec-h" style="margin:0"><span></span><p class="take" id="take2"></p></div>
+    </section>
+
+    <section class="sec" aria-labelledby="h3s">
+      <div class="sec-h">
+        <span class="num">03</span>
+        <h2 id="h3s">Do the predictions rest on the right genes?</h2>
+        <p id="intro3"></p>
+      </div>
+      <div class="lits reveal" id="lits"></div>
+      <div class="sec-h" style="margin:0"><span></span><p class="take" id="take3"></p></div>
+    </section>
+  </div>
+</div>
+
+<!-- ============================================================ BROWSE -->
+<div id="browse" role="tabpanel" aria-labelledby="t-browse" hidden>
+  <div class="wrapx wide">
+    <div class="bhead">
+      <div><h2>Every cluster</h2><p>Each has a predicted substrate and its probability. Open a row for its genes, the three checks and all 13 substrates.</p></div>
+      <span class="spacer"></span>
+      <button class="btn" id="csv" type="button" disabled>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+        Download these rows</button>
+    </div>
+    <div class="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <label class="vh" for="q">Search</label>
+      <input id="q" type="search" placeholder="Search a cluster or genes, for example GH13 GT35" autocomplete="off" spellcheck="false" disabled>
+    </div>
+    <div class="controls">
+      <span class="glabel">Cutoff</span><div class="seg" id="f-show" role="group" aria-label="Cutoff"></div>
+      <div class="seg" id="f-ds" role="group" aria-label="Which clusters"></div>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Predicted substrate"></div>
+    <div class="bar2"><span id="count" aria-live="polite"></span></div>
+    <div class="card tablecard">
+      <table class="t">
+        <thead><tr id="thead"></tr></thead>
+        <tbody id="tbody"><tr><td colspan="8" class="empty"><span class="spin"></span>Loading the clusters…</td></tr></tbody>
+      </table>
+    </div>
+    <div class="pager" id="pager"></div>
+  </div>
+</div>
+</main>
+
+<div class="wrapx"><footer id="foot"></footer></div>
+
+<script id="meta" type="application/json">__META_JSON__</script>
+<script id="payload" type="application/octet-stream">__PAYLOAD_B64__</script>
+<script>
+'use strict';
+const $ = (s, r = document) => r.querySelector(s);
+const META = JSON.parse($('#meta').textContent);
+const ARG = META.argument, SUM = META.summary, REC = META.recommended, DB = META.dbcan_hgm;
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fmtInt = n => Number(n).toLocaleString('en-US');
+const pc = (x, d = 0) => (x == null || isNaN(x) ? '–' : (100 * x).toFixed(d) + '%');
+const SUP = { '-': '⁻', '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹' };
+function fmtP(p) {
+  if (p >= 0.995) return '1';
+  if (p >= 0.01) return p.toFixed(2);
+  const [m, e] = p.toExponential(1).split('e');
+  return m + ' × 10' + String(parseInt(e, 10)).split('').map(c => SUP[c]).join('');
+}
+const fmtPr = x => (x >= 0.9995 ? '> 0.999' : (Math.floor(x * 1000 + 1e-6) / 1000).toFixed(3));
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  if (attrs) for (const [k, v] of Object.entries(attrs)) {
+    if (v === false || v == null) continue;
+    if (k === 'class') e.className = v; else if (k === 'text') e.textContent = v; else if (k === 'style') e.style.cssText = v;
+    else if (k.startsWith('on')) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v === true ? '' : v);
+  }
+  for (const k of kids.flat()) if (k != null && k !== false) e.append(k instanceof Node ? k : String(k));
+  return e;
+}
+function countUp(node, to, fmt, ms = 1200) {
+  if (RM) { node.textContent = fmt(to); return; }
+  const t0 = performance.now();
+  const step = now => { const k = Math.min(1, (now - t0) / ms); node.textContent = fmt(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
+  node.textContent = fmt(0); requestAnimationFrame(step);
+}
+
+/* ============================================================ tabs */
+const TABS = ['overview', 'browse'];
+let current = null;
+function moveInk() {
+  const b = $('.tabs [aria-selected="true"]'), ink = $('.tabs .ink');
+  ink.style.width = b.offsetWidth + 'px'; ink.style.transform = `translateX(${b.offsetLeft}px)`;
+}
+function show(t) {
+  if (t === current) return;
+  current = t; document.body.classList.toggle('wide', t === 'browse');
+  for (const k of TABS) {
+    const on = k === t, b = $('#t-' + k);
+    b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; $('#' + k).hidden = !on;
+  }
+  moveInk();
+}
+function route(scroll) { show(location.hash === '#browse' ? 'browse' : 'overview'); if (scroll) scrollTo({ top: 0 }); }
+addEventListener('hashchange', () => route(true));
+addEventListener('resize', moveInk);
+for (const k of TABS) $('#t-' + k).addEventListener('click', () => { if (current !== k) location.hash = k; });
+$('.tabs').addEventListener('keydown', e => {
+  if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+  const k = TABS[(TABS.indexOf(current) + 1) % 2]; location.hash = k; $('#t-' + k).focus();
+});
+route(false);
+
+/* ============================================================ overview */
+const F = SUM.filtered, A = SUM.full, C = ARG.cutoffs;
+const R0 = C.find(c => c.role === 'recommended'), HI = C.find(c => c.role === 'high'), NOP = C.find(c => c.rule.includes('no p-value'));
+const LT = ARG.literature, W = ARG.why, val = k => ARG.distance.rows.find(r => r.label.startsWith(k)).values;
+
+countUp($('#big'), F.labelled, v => fmtInt(Math.round(v)), 1500);
+$('#bigsub').textContent = `out of ${fmtInt(F.n)} clusters, leaving out GT-only ones · ${fmtInt(A.labelled)} of all ${fmtInt(A.n)}`;
+$('#lede').textContent = `dbCAN-HGM lists ${fmtInt(DB.cgcs)} CAZyme gene clusters from ${fmtInt(DB.genomes)} human-gut genomes, and ${fmtInt(DB.with_substrate)} of them have a substrate. ` +
+  `subFinder predicted one, with a probability, for ${fmtInt(A.n)} of the others. The predictions to trust are the ones that pass a cutoff chosen on cross-validation.`;
+[
+  [R0.cv_right, v => pc(v, 1), 'right in cross-validation', `${pc(R0.cv_labelled)} of ${fmtInt(META.rule.n_cv_loci)} training PULs pass, each predicted by a model that never saw it`],
+  [R0.test_right, v => pc(v, 1), 'right on the independent test', `${pc(R0.test_labelled)} of ${fmtInt(META.rule.n_test)} gut clusters with a known substrate pass`],
+  [LT.hgm_filtered, v => pc(v), 'rest on a literature-listed gene', `of the dbCAN-HGM predictions that pass (cross-validation ${pc(LT.cv)}, test ${pc(LT.test)})`],
+].forEach(([v, f, k, d]) => {
+  const n = el('div', { class: 'v' });
+  $('#stats').append(el('div', { class: 'card stat' }, n, el('div', { class: 'k', text: k }), el('div', { class: 'd', text: d })));
+  countUp(n, v, f, 1300);
+});
+
+[[`${REC.kg}+ known genes`, 'At least two genes carry an annotation the model saw in training.'],
+ [`p < ${REC.p}`, "The predicted substrate's 500 trees vote yes more often than chance would."],
+ [`probability ≥ ${REC.prob}`, 'The model is confident in its top substrate.']]
+  .forEach(([k, d], i) => $('#steps').append(el('li', { class: 'card' }, el('span', { class: 'n', text: i + 1 }), el('div', { class: 'k', text: k }), el('div', { class: 'd', text: d }))));
+
+const meterTd = (x, l) => el('td', { class: 'sep', 'data-l': l }, el('span', { class: 'meter' }, el('i', { style: `--w:${(100 * x).toFixed(1)}%` })), pc(x));
+$('#cuts').append(
+  el('thead', null,
+    el('tr', null, el('th', { rowspan: 2, style: 'vertical-align:bottom' }, 'Cutoff'), el('th', { colspan: 2, class: 'grp sep' }, 'Cross-validation'),
+      el('th', { colspan: 2, class: 'grp sep' }, 'Independent test'), el('th', { class: 'grp sep' }, 'dbCAN-HGM')),
+    el('tr', null, el('th', { class: 'sep', text: 'pass' }), el('th', { text: 'right' }), el('th', { class: 'sep', text: 'pass' }), el('th', { text: 'right' }), el('th', { class: 'sep', text: 'pass' }))),
+  el('tbody', null, [
+    [NOP, 'Without the p-value', `${REC.kg}+ known genes, probability ≥ ${REC.prob}`],
+    [R0, 'All three checks', `${REC.kg}+ known genes, p < ${REC.p}, probability ≥ ${REC.prob}`],
+    [HI, 'Stricter', `also p < 10⁻⁵ and probability ≥ ${META.high.prob}`],
+  ].map(([c, name, sub]) => el('tr', { class: c === R0 ? 'rec' : '' },
+    el('td', { class: 'nm' }, el('b', { text: name }), c === R0 ? el('span', { class: 'badge', text: 'Used' }) : null, el('span', { text: sub })),
+    meterTd(c.cv_labelled, 'Cross-validation'), el('td', { class: 'r', text: pc(c.cv_right, 1) }),
+    meterTd(c.test_labelled, 'Independent test'), el('td', { class: 'r', text: pc(c.test_right, 1) }),
+    el('td', { class: 'sep h', 'data-l': 'dbCAN-HGM', text: fmtInt(c.hgm_filtered) })))));
+const line = (lead, ...rest) => el('span', { class: 'tl' }, el('b', { text: lead }), ...rest);
+$('#take1').append(
+  line('Why the p-value: ', `without it, ${fmtInt(NOP.hgm_filtered - R0.hgm_filtered)} more dbCAN-HGM predictions would pass, but predictions that fail it were right only ` +
+    `${pc(W.not_sig_prob_07.cv)} in cross-validation and ${pc(W.not_sig_prob_07.test)} on test.`),
+  line('Why not stricter: ', `${((HI.cv_right - R0.cv_right) * 100).toFixed(1)} points more accurate, but ${pc(1 - HI.hgm_filtered / R0.hgm_filtered)} fewer predictions pass.`),
+  line('GT-only clusters ', `(glycosyltransferases, which build sugar chains, but no GH, PL, CE or AA to break them down): of ${fmtInt(A.n - F.n)}, ` +
+    `${fmtInt(NOP.hgm_full - NOP.hgm_filtered)} would pass without the p-value and ${fmtInt(A.labelled - F.labelled)} pass with it.`));
+
+$('#intro2').textContent = 'As far as we can tell, the test clusters are ones dbCAN-HGM already gives a substrate, through a CGC family that contains a characterised PUL, so they look like the training data. The clusters here are the ones it could not.';
+const dotCard = (who, sub, share, color, foot) => {
+  const n = Math.round(share * 100);
+  return el('div', { class: 'card dcard', style: `--c:var(${color})` },
+    el('div', { class: 'dots', role: 'img', 'aria-label': `${n} of 100 dots filled` }, Array.from({ length: 100 }, (_, k) => el('i', { class: k < n ? 'lit' : '', style: `--k:${k}` }))),
+    el('div', null, el('div', { class: 'who' }, el('i'), who), el('div', { class: 'whosub', text: sub }),
+      el('div', { class: 'v' }, String(n), el('small', { text: 'in 100 pass' })), el('div', { class: 'f', text: foot })));
+};
+$('#vs').append(
+  dotCard('Independent test', `${fmtInt(META.rule.n_test)} clusters`, R0.test_labelled, '--s1', `${pc(R0.test_right, 1)} of them right`),
+  el('span', { class: 'same', text: 'same cutoff' }),
+  dotCard('dbCAN-HGM', `${fmtInt(F.n)} clusters, no GT-only`, F.labelled / F.n, '--s2', `${fmtInt(F.labelled)} predictions`));
+$('#legend').append(el('span', { style: '--c:var(--s1)' }, el('i'), 'Independent test'), el('span', { style: '--c:var(--s2)' }, el('i'), 'dbCAN-HGM'));
+[
+  ['Annotated genes the model saw in training', val('Annotated genes').test, val('Annotated genes').hgm_filtered],
+  ['Clusters with 2 or more known genes', 1 - val('CGCs with fewer').test, 1 - val('CGCs with fewer').hgm_filtered],
+  ['Clusters with a similar training PUL (similarity ≥ 0.5)', val('CGCs with a close').test, val('CGCs with a close').hgm_filtered],
+].forEach(([label, t, h]) => $('#pairs').append(el('div', { class: 'prow' }, el('div', { class: 'lbl', text: label }),
+  el('div', { class: 'pbars' }, [[t, '--s1', 'Independent test'], [h, '--s2', 'dbCAN-HGM']].map(([x, c, who]) =>
+    el('div', { class: 'pb', style: `--c:var(${c})`, title: `${who}: ${pc(x, 1)}` },
+      el('div', { class: 'track' }, el('i', { style: `--w:${(100 * x).toFixed(1)}%` })), el('span', { text: pc(x) })))))));
+const low = ARG.by_similarity.filter(b => b.hi <= 0.5);
+const lowShare = low.reduce((s, b) => s + b.hgm_filtered.n_labelled, 0) / F.labelled, lowRight = low.map(b => b.cv.right);
+$('#take2').append(el('b', { text: 'Similarity ' }), 'is the share of annotations a cluster has in common with its closest training PUL. ',
+  `${pc(lowShare)} of the dbCAN-HGM predictions that pass sit below 0.5, where the passing cross-validation predictions were right ${(100 * Math.min(...lowRight)).toFixed(0)}–${pc(Math.max(...lowRight))}: ` +
+  `expect slightly less than the headline ${pc(R0.cv_right)} there.`);
+
+const revealIO = new IntersectionObserver((es, io) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.2 });
+document.querySelectorAll('.reveal').forEach(n => revealIO.observe(n));
+
+$('#intro3').textContent = "A prediction's signature genes are the three genes whose removal lowers that substrate's probability most. " +
+  'For the predictions that pass, how often is one of them a CAZy family that the curated literature table lists for the predicted substrate?';
+[['Cross-validation', LT.cv, '--ink3', `of the ${pc(R0.cv_labelled)} that pass`], ['Independent test', LT.test, '--s1', `of the ${pc(R0.test_labelled)} that pass`],
+ ['dbCAN-HGM', LT.hgm_filtered, '--s2', `of the ${fmtInt(F.labelled)} that pass`]].forEach(([who, x, c, d]) =>
+  $('#lits').append(el('div', { class: 'card lcard', style: `--c:var(${c})` }, el('div', { class: 'who' }, el('i'), who), el('div', { class: 'v', text: pc(x) }),
+    el('div', { class: 'bar' }, el('i', { style: `--w:${(100 * x).toFixed(1)}%` })), el('div', { class: 'd', text: d }))));
+$('#take3').append(el('span', { class: 'tl' }, el('b', { text: 'A sanity check, not part of the cutoff: ' }),
+    `passing predictions were right about as often without such a gene as with one (cross-validation ${pc(LT.cv_right_without, 1)} vs ${pc(LT.cv_right_with, 1)}, ` +
+    `test ${pc(LT.test_right_without, 1)} vs ${pc(LT.test_right_with, 1)}).`),
+  el('span', { class: 'tl' }, el('b', { text: 'The table lists CAZy families only, ' }), 'so a transporter or regulator that drives a prediction never counts as a match.'));
+
+/* footer */
+$('#foot').append(el('div', { class: 'cols' },
+  el('div', null, el('h4', { text: 'Definitions' }), el('dl', null,
+    el('div', null, el('dt', { text: 'Known gene. ' }), el('dd', { text: 'A gene with at least one annotation (CAZy family, TC number or other domain) that appears in the training data.' })),
+    el('div', null, el('dt', { text: 'p-value. ' }), el('dd', { text: 'Each substrate has 500 trees voting yes or no. The p-value is the chance of at least that many yes votes if every tree flipped a fair coin, times 13 substrates, as on the subFinder web server.' })),
+    el('div', null, el('dt', { text: 'Probability. ' }), el('dd', { text: `Temperature-scaled model confidence (T = ${META.T}); the 13 probabilities sum to 1.` })),
+    el('div', null, el('dt', { text: 'GT-only. ' }), el('dd', { text: `A cluster with glycosyltransferases (sometimes a CBM) but no GH, PL, CE or AA. The ${fmtInt(F.n)}-cluster file leaves them out, and the overview counts use it.` })))),
+  el('div', null, el('h4', { text: 'Data and code' }), el('div', { class: 'links' },
+    el('a', { href: 'data/hgm_predictions.tsv.gz', download: '' }, 'Every prediction (TSV, 117,185 clusters, all 13 substrates each)'),
+    el('a', { href: META.repo + '/tree/main/scripts/dec2026/application' }, 'Code and documentation'),
+    el('a', { href: META.space }, 'subFinder web server: try a gene list'),
+    el('span', null, el('a', { href: DB.url }, 'dbCAN-HGM'), ': ', DB.cite, ' ', el('a', { href: 'https://doi.org/' + DB.doi }, 'doi:' + DB.doi))))),
+  el('p', { class: 'fine', text: `Model ${META.model} · built ${META.generated}` }));
+
+/* ============================================================ browse */
+let D = null, CL, K, NU, NL, PROB, VOTES, TOP, KG, NG, PADJ, SIM, UTOK, VOC, WHY, ORDER, KEY, LIT;
+const L = {};
+const state = { q: '', show: 'pass', sub: -1, ds: 'filtered', sort: 'prob', dir: -1, page: 0, per: 50, open: new Set(), rows: [] };
+const REASON = ['', `fewer than ${REC.kg} known genes`, `not significant (p >= ${REC.p})`, `probability below ${REC.prob}`];
+const SHORT = ['', `< ${REC.kg} known genes`, 'not significant', `probability < ${REC.prob}`];
+function renderToggles() {
+  const n = state.ds === 'filtered' ? F : A;
+  $('#f-show').replaceChildren(...[['pass', 'Pass', n.labelled], ['fail', 'Fail', n.n - n.labelled], ['all', 'All', n.n]].map(([k, t, c]) =>
+    el('button', { type: 'button', 'aria-pressed': String(state.show === k), disabled: !D, onclick: () => { state.show = k; renderToggles(); applyFilters(); } },
+      t, el('span', { class: 'n', text: fmtInt(c) }))));
+  $('#f-ds').replaceChildren(...[['filtered', 'Without GT-only'], ['full', 'All clusters']].map(([k, t]) =>
+    el('button', { type: 'button', 'aria-pressed': String(state.ds === k), disabled: !D,
+      title: k === 'filtered' ? 'Leaves out clusters whose only CAZymes are glycosyltransferases' : 'Includes GT-only clusters',
+      onclick: () => { state.ds = k; renderToggles(); applyFilters(); } }, t)));
+}
+renderToggles();
+const COLS = [
+  { key: null, label: '' }, { key: null, label: 'Cluster' }, { key: null, label: 'Genes, in order' },
+  { key: null, label: 'Prediction' }, { key: 'prob', label: 'Probability', first: -1 }, { key: 'p', label: 'p-value', first: 1, r: 1 },
+  { key: 'kg', label: 'Known genes', first: -1, r: 1 }, { key: null, label: 'Cutoff' },
+];
+function renderHead() {
+  $('#thead').replaceChildren(...COLS.map(c => {
+    const th = el('th', { class: c.r ? 'r' : '', scope: 'col' });
+    if (!c.key) { th.append(el('span', { text: c.label })); return th; }
+    const on = state.sort === c.key;
+    th.setAttribute('aria-sort', on ? (state.dir > 0 ? 'ascending' : 'descending') : 'none');
+    th.append(el('button', { type: 'button', onclick: () => { if (!D) return; if (on) state.dir = -state.dir; else { state.sort = c.key; state.dir = c.first; }
+      renderHead(); sortRows(); state.page = 0; renderTable(); } }, c.label, on ? (state.dir > 0 ? ' ↑' : ' ↓') : ''));
+    return th;
+  }));
+}
+renderHead();
+const prob = (u, c) => PROB[u * K + c] / 10000, padj = (u, c) => PADJ[VOTES[u * K + c]];
+const isGeneTok = t => t !== 'null' && t !== '' && !/^\d+$/.test(t);
+const known = g => g.split(/[|_]/).some(t => isGeneTok(t) && VOC.has(t));
+const CAZ = /^(GH|GT|PL|CE|AA|CBM)\d/, TCID = /^\d+\.[A-Z]\.\d/;
+const gtype = g => { const p = g.split('|'); return p.some(x => CAZ.test(x)) ? 'caz' : p.some(x => TCID.test(x)) ? 'tc' : 'oth'; };
+function matcher() {
+  const terms = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  if (!terms.length) return null;
+  return (i, u) => terms.every(t => L.name[i].toLowerCase().includes(t) || UTOK[u].includes(',' + t.replace(/[|_]/g, ',') + ','));
+}
+function applyFilters(keepPage) {
+  if (!D) return;
+  const m = matcher(), res = [], cnt = new Uint32Array(K); let tot = 0;
+  for (let i = 0; i < NL; i++) {
+    if (state.ds === 'filtered' && !L.filt[i]) continue;
+    const u = L.u[i];
+    if (state.show === 'pass' ? WHY[u] : state.show === 'fail' ? !WHY[u] : false) continue;
+    if (m && !m(i, u)) continue;
+    cnt[TOP[u]]++; tot++;
+    if (state.sub >= 0 && TOP[u] !== state.sub) continue;
+    res.push(i);
+  }
+  state.rows = res; if (!keepPage) state.page = 0; state.open.clear();
+  renderChips(cnt, tot); sortRows(); renderTable();
+}
+function renderChips(cnt, tot) {
+  const had = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.c : undefined;
+  const chip = (c, label, n) => el('button', { type: 'button', class: 'chip' + (n ? '' : ' zero'), 'data-c': c, 'aria-pressed': String(state.sub === c),
+    onclick: () => { state.sub = state.sub === c && c >= 0 ? -1 : c; applyFilters(); } }, label, el('span', { class: 'n', text: fmtInt(n) }));
+  $('#chips').replaceChildren(chip(-1, 'All substrates', tot), ...ORDER.map(c => chip(c, CL[c], cnt[c])));
+  if (had !== undefined) { const b = $(`#chips [data-c="${had}"]`); if (b) b.focus(); }
+}
+function sortRows() {
+  const d = state.dir, U = i => L.u[i], P = i => PROB[U(i) * K + TOP[U(i)]], V = i => VOTES[U(i) * K + TOP[U(i)]];
+  const nm = (a, b) => (L.name[a] < L.name[b] ? -1 : L.name[a] > L.name[b] ? 1 : 0);
+  state.rows.sort({
+    name: (a, b) => d * nm(a, b),
+    sub: (a, b) => d * (TOP[U(a)] - TOP[U(b)]) || (P(b) - P(a)) || nm(a, b),
+    prob: (a, b) => d * ((P(a) - P(b)) || (V(a) - V(b))) || nm(a, b),
+    p: (a, b) => d * ((V(b) - V(a)) || (P(b) - P(a))) || nm(a, b),
+    kg: (a, b) => d * ((KG[U(a)] - KG[U(b)]) || (P(a) - P(b))) || nm(a, b),
+    why: (a, b) => d * (WHY[U(a)] - WHY[U(b)]) || (P(b) - P(a)) || nm(a, b),
+  }[state.sort]);
+}
+let qT;
+$('#q').addEventListener('input', e => { clearTimeout(qT); qT = setTimeout(() => { state.q = e.target.value; applyFilters(); }, 160); });
+function genesLine(u) {
+  const out = [];
+  D.u.seq[u].split(',').forEach((g, k) => {
+    if (k) out.push(el('span', { class: 'g-s', text: ', ' }));
+    out.push(el('span', { class: g === 'null' ? 'g-0' : known(g) ? 'g-k' : 'g-n', text: g }));
+  });
+  return out;
+}
+const statusEl = u => WHY[u] ? el('span', { class: 'st n', title: REASON[WHY[u]] }, el('i'), SHORT[WHY[u]]) : el('span', { class: 'st y' }, el('i'), 'Passes');
+function rowEl(i) {
+  const u = L.u[i], t = TOP[u], open = state.open.has(i), p = prob(u, t);
+  return el('tr', { class: 'row' + (open ? ' open' : ''), tabindex: 0, 'aria-expanded': String(open), 'data-i': i },
+    el('td', null, el('span', { class: 'caret', 'aria-hidden': 'true', text: '▶' })),
+    el('td', null, el('span', { class: 'mono', text: L.name[i] }), L.filt[i] ? null : el('span', { class: 'tag', text: 'GT-only' })),
+    el('td', null, el('span', { class: 'mono gl', title: D.u.seq[u] }, genesLine(u))),
+    el('td', { style: 'font-weight:600', text: CL[t] }),
+    el('td', { class: 'tab' }, el('span', { class: 'pm' }, el('i', { class: WHY[u] ? '' : 'y', style: `width:${(100 * p).toFixed(1)}%` })), fmtPr(p)),
+    el('td', { class: 'r tab', text: fmtP(padj(u, t)) }),
+    el('td', { class: 'r tab' }, String(KG[u]), el('span', { class: 'muted', text: ` / ${NG[u]}` })),
+    el('td', null, statusEl(u)));
+}
+function renderTable() {
+  const tb = $('#tbody'), n = state.rows.length, pages = Math.max(1, Math.ceil(n / state.per));
+  state.page = Math.min(state.page, pages - 1);
+  const a = state.page * state.per, b = Math.min(n, a + state.per);
+  tb.replaceChildren();
+  for (let r = a; r < b; r++) { const i = state.rows[r]; tb.append(rowEl(i)); if (state.open.has(i)) tb.append(detailEl(i)); }
+  if (!n) tb.append(el('tr', null, el('td', { colspan: COLS.length, class: 'empty', text: 'Nothing matches. Try another search or filter.' })));
+  $('#count').textContent = n ? `${fmtInt(a + 1)}–${fmtInt(b)} of ${fmtInt(n)} clusters` : '0 clusters';
+  const p = $('#pager'); p.replaceChildren();
+  if (n > state.per) {
+    const goto = k => { state.page = Math.max(0, Math.min(pages - 1, k)); state.open.clear(); renderTable(); $('.bar2').scrollIntoView({ block: 'nearest' }); };
+    p.append(el('button', { class: 'btn', type: 'button', 'aria-label': 'Previous page', disabled: state.page === 0, onclick: () => goto(state.page - 1) }, '←'),
+      el('span', null, 'Page ', el('input', { type: 'number', min: 1, max: pages, value: state.page + 1, 'aria-label': 'Page', onchange: e => goto((Number(e.target.value) || 1) - 1) }), ` of ${fmtInt(pages)}`),
+      el('button', { class: 'btn', type: 'button', 'aria-label': 'Next page', disabled: state.page >= pages - 1, onclick: () => goto(state.page + 1) }, '→'));
+  }
+}
+function toggle(i) { state.open.has(i) ? state.open.delete(i) : state.open.add(i); renderTable(); const tr = $(`tr.row[data-i="${i}"]`); if (tr) tr.focus({ preventScroll: true }); }
+$('#tbody').addEventListener('click', e => { const tr = e.target.closest('tr.row'); if (tr) toggle(Number(tr.dataset.i)); });
+$('#tbody').addEventListener('keydown', e => { const tr = e.target.closest('tr.row'); if (tr && e.target === tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(Number(tr.dataset.i)); } });
+new ResizeObserver(() => document.documentElement.style.setProperty('--wrapw', $('.tablecard').clientWidth + 'px')).observe($('.tablecard'));
+
+function detailEl(i) {
+  const u = L.u[i], t = TOP[u], v = VOTES[u * K + t], pv = padj(u, t), pt = prob(u, t), nr = D.u.near[u];
+  const ck = (ok, txt) => el('li', null, el('span', { class: ok ? 'y' : 'n', text: ok ? '✓' : '✕' }), el('span', { text: txt }));
+  const box = el('div', { class: 'dbox' },
+    el('div', { class: 'dh' }, el('span', { class: 's', text: CL[t] }), statusEl(u),
+      el('a', { href: `${DB.url}/clusters/${encodeURIComponent(L.name[i])}`, target: '_blank', rel: 'noopener' }, 'dbCAN-HGM page ↗')),
+    el('div', { class: 'dg' },
+      el('div', null,
+        el('h4', { text: "The cutoff's three checks" }),
+        el('ul', { class: 'checks' },
+          ck(KG[u] >= REC.kg, `${KG[u]} of ${NG[u]} genes known to the model (needs ${REC.kg})`),
+          ck(pv < REC.p, `p = ${fmtP(pv)}: ${v} of 500 trees vote yes (needs p < ${REC.p})`),
+          ck(PROB[u * K + t] >= Math.round(REC.prob * 10000), `probability ${fmtPr(pt)} (needs ${REC.prob})`)),
+        el('h4', { text: `Signature genes for ${CL[t]}` }),
+        KEY[u].length ? el('div', { class: 'sgs' }, KEY[u].map((v, j) => el('span', { class: 'sg' },
+          el('span', { class: 'gene ' + gtype(D.vocab[v]), text: D.vocab[v] }), LIT[u] >> j & 1 ? el('span', { class: 'lt', text: '✓ literature' }) : null)))
+          : el('p', { class: 'small', text: 'None: the model knows none of these genes.' }),
+        el('p', { class: 'small', style: 'margin:0 0 20px', text: `The genes whose removal lowers the probability of ${CL[t]} most. ✓ literature: the curated table lists that family for ${CL[t]}.` }),
+        el('h4', { text: 'Genes, in order' }),
+        el('div', { class: 'genes' }, D.u.seq[u].split(',').map(g => el('span', { class: 'gene ' + (g === 'null' ? 'z' : known(g) ? gtype(g) : 'n'), text: g }))),
+        el('div', { class: 'gkey' }, [['caz', 'CAZyme'], ['tc', 'Transporter'], ['oth', 'Other annotation']].map(([c, t]) => el('span', { style: `--gc:var(--c-${c})` }, el('i'), t)),
+          el('span', null, el('i', { class: 'n' }), 'Grey: new to the model, so it is ignored')),
+        el('p', { class: 'near' }, 'Closest training PUL: ', el('b', { text: D.train.name[nr] }), ` (${CL[D.train.sub[nr]]}), similarity ${(SIM[u] / 10000).toFixed(2)}`),
+        el('button', { class: 'btn', type: 'button', style: 'margin-top:14px', onclick: e => {
+          e.stopPropagation(); const b = e.currentTarget;
+          navigator.clipboard.writeText(D.u.seq[u]).then(() => { b.textContent = 'Copied'; }, () => { b.textContent = 'Copy failed'; }); } }, 'Copy gene list')),
+      subsTable(u, t)));
+  box.addEventListener('click', e => e.stopPropagation());
+  return el('tr', { class: 'detail' }, el('td', { colspan: COLS.length }, box));
+}
+function subsTable(u, t) {
+  const order = [...Array(K).keys()].sort((a, c) => PROB[u * K + c] - PROB[u * K + a]);
+  const box = el('div');
+  const draw = all => {
+    const shown = all ? order : order.filter(c => prob(u, c) >= 0.01 || c === t);
+    box.replaceChildren(el('h4', { text: 'All 13 substrates' }), el('table', { class: 'subs' }, el('tbody', null, shown.map(c => el('tr', { class: c === t ? 'on' : '' },
+      el('td', { text: CL[c] }), el('td', { style: 'width:46%' }, el('div', { class: 'sbar' + (padj(u, c) < REC.p ? ' y' : ''), style: `width:${Math.max(0.5, 100 * prob(u, c)).toFixed(1)}%` })),
+      el('td', { class: 'tab', style: 'text-align:right', text: fmtPr(prob(u, c)) }), el('td', { class: 'tab muted', style: 'text-align:right', text: 'p ' + fmtP(padj(u, c)) }))))),
+      el('p', { class: 'small' }, `Blue: p < ${REC.p}. `, K - shown.length > 0 ? [`${K - shown.length} more below 0.01. `, el('button', { class: 'link', type: 'button', onclick: () => draw(true) }, 'Show all')] : null));
+  };
+  draw(false); return box;
+}
+
+$('#csv').addEventListener('click', () => {
+  const esc = v => /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+  const head = ['cgc_name', 'gt_only', 'prediction', 'passes_cutoff', 'why_not', 'probability', 'p_value', 'known_genes', 'n_genes',
+    'closest_training_pul', 'similarity', 'signature_genes', 'signature_genes_in_literature', 'gene_list', ...CL.map(c => 'prob_' + c.replace(/ /g, '_'))];
+  const lines = [head.join(',')];
+  for (const i of state.rows) {
+    const u = L.u[i], t = TOP[u];
+    lines.push([L.name[i], L.filt[i] ? 'no' : 'yes', CL[t], WHY[u] ? 'no' : 'yes', REASON[WHY[u]], prob(u, t).toFixed(4),
+      padj(u, t).toExponential(3), KG[u], NG[u], D.train.name[D.u.near[u]], (SIM[u] / 10000).toFixed(4), KEY[u].map(v => D.vocab[v]).join(' '), KEY[u].filter((v, j) => LIT[u] >> j & 1).map(v => D.vocab[v]).join(' '), D.u.seq[u], ...CL.map((c, k) => prob(u, k).toFixed(4))]
+      .map(x => esc(String(x))).join(','));
+  }
+  const a = el('a', { href: URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv' })), download: `subfinder_dbcan_hgm_${state.ds}_${state.show}.csv` });
+  document.body.append(a); a.click(); a.remove();
+});
+
+async function unpack() {
+  const bin = atob($('#payload').textContent.trim()); const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return JSON.parse(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+}
+unpack().then(d => {
+  D = d; CL = D.classes; K = CL.length; NU = D.u.seq.length; NL = D.loci.u.length;
+  PROB = Uint16Array.from(D.u.prob); VOTES = Uint16Array.from(D.u.votes); PADJ = Float64Array.from(D.padj); SIM = Uint16Array.from(D.u.sim);
+  TOP = Uint8Array.from(D.u.top); KG = Uint16Array.from(D.u.kg); VOC = new Set(D.vocab); KEY = D.u.key; LIT = Uint8Array.from(D.u.lit);
+  NG = new Uint16Array(NU); UTOK = new Array(NU); WHY = new Uint8Array(NU);
+  const q = Math.round(REC.prob * 10000);
+  for (let u = 0; u < NU; u++) {
+    const s = D.u.seq[u]; let n = 1; for (let k = 0; k < s.length; k++) if (s.charCodeAt(k) === 44) n++;
+    NG[u] = n; UTOK[u] = ',' + s.toLowerCase().replace(/[|_]/g, ',') + ',';
+    const j = u * K + TOP[u];
+    WHY[u] = KG[u] < REC.kg ? 1 : !(PADJ[VOTES[j]] < REC.p) ? 2 : PROB[j] < q ? 3 : 0;
+  }
+  L.u = Uint32Array.from(D.loci.u); L.filt = Uint8Array.from(D.loci.filt);
+  L.name = D.loci.genome.map((g, i) => D.genomes[g] + '_CGC' + D.loci.n[i]);
+  const c0 = new Uint32Array(K);
+  for (let i = 0; i < NL; i++) if (L.filt[i] && !WHY[L.u[i]]) c0[TOP[L.u[i]]]++;
+  ORDER = [...Array(K).keys()].sort((a, b) => c0[b] - c0[a] || (CL[a] < CL[b] ? -1 : 1));
+  for (const id of ['#q', '#csv']) $(id).disabled = false;
+  renderToggles(); applyFilters();
+}).catch(err => { $('#tbody').replaceChildren(el('tr', null, el('td', { colspan: COLS.length, class: 'empty', text: 'Could not load the data: ' + err.message }))); });
+</script>
+</body>
+</html>

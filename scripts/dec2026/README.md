@@ -109,3 +109,13 @@ pytest tests/verify_space_parity.py              # the web app and the CLI must 
 
 This refits nothing. The bundle carries the same pipeline and temperature, xz-compressed, plus
 provenance keys. The script checks that the bundle reproduces the source model's test predictions.
+
+## 4. Application: dbCAN-HGM
+
+[`application/`](application/) runs the deployed model on the 117,185 dbCAN-HGM clusters without a substrate
+(`data/HGM/`), picks the cutoff for trusting a prediction on the 5×5 CV held-out predictions, and builds the
+site that shows every prediction. See its [README](application/README.md).
+
+```bash
+bash scripts/dec2026/application/run_all.sh
+```

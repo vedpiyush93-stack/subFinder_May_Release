@@ -16,7 +16,7 @@ and which genes decided the call.**
 > **December 2026 release.** The model has been retrained on a new training set of 1,069 PULs
 > covering 13 substrates, and tested once on 3,203 independent gene clusters it never trained on.
 > All 25 benchmark configurations were rerun. [What changed](#what-changed-in-december-2026) ·
-> [the May 2026 release](#the-may-2026-release)
+> [predictions for dbCAN-HGM](#application-dbcan-hgm) · [the May 2026 release](#the-may-2026-release)
 
 ---
 
@@ -245,6 +245,19 @@ runs do differently from the May 2026 driver.
   and different numbers of substrates. The new release is also checked against an independent
   test set, which the May release did not have.
 
+## Application: dbCAN-HGM
+
+The deployed model, run on the 117,185 human-gut CAZyme gene clusters that have no substrate in
+[dbCAN-HGM](https://pro.unl.edu/dbCAN_HGM). A prediction passes a cutoff chosen on cross-validation
+when its cluster has 2 or more known genes, p < 0.05 and probability ≥ 0.7. Predictions that pass
+were right 96.4% ± 0.4 of the time in cross-validation and 97.4% on the independent test. Of the
+85,220 clusters that are not GT-only, 15,076 pass.
+
+**→ [Browse every prediction](https://vedpiyush93-stack.github.io/subFinder_May_Release/)**: in the
+browser, nothing to install. The code, how to rerun it and a guide to the prediction file are in
+[`scripts/dec2026/application/`](scripts/dec2026/application/); the input files are in
+[`data/HGM/`](data/HGM/).
+
 ---
 
 ## The web app is this repo
@@ -324,14 +337,17 @@ predictions by up to 0.251 without raising anything.
 ```
 data/       Data_6_Dec/: 1,069 labelled PULs + 3,203 independent test CGCs (Dec 2026)
             Train_data.csv: 1,030 labelled PULs (May 2026)
+            HGM/: 117,185 dbCAN-HGM clusters without a substrate (the application)
             curated CAZy-substrate table · unsupervised corpus (359,763 PULs)
 src/        library: preprocessing, embeddings, shallow, deep, calibration, ablation, inference
 scripts/    dec2026/: the December 2026 retraining and reproduction pipeline
+            dec2026/application/: the dbCAN-HGM predictions and their site
             01 through 15: numbered drivers of the May 2026 release
 notebooks/  dec2026_paper_artifacts.ipynb: the December 2026 results, table by table
             build_paper_artifacts.ipynb: the May 2026 release
 artifacts/  dec2026/: per-fold and independent-test predictions, leaderboards, calibration,
                       ablation, figures and generated tables of the December 2026 release
+            dec2026/application/: every dbCAN-HGM prediction, and the cutoff's record
             final_model_v3.pkl (Dec 2026, deployed) · final_model_v2.pkl and the rest (May 2026)
 spaces/     the deployed web app
 tests/      the six suites above
